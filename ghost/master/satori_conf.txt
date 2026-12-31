@@ -1,0 +1,17 @@
+＊初期化
+＄FavoritedList	~
+＄Mode_RandomTalk	全て
+＄NOTIFYの自動保存	有効
+＄PaymentMethod	ツケ
+＄PurchasedList	~
+＄RecentTalkNumber	~
+＄UnpaidBill	0
+＄さくらスクリプトによるスコープ切り換え時	
+＄スコープ切り換え時	
+＄デフォルトサーフェス0	0
+＄デフォルトサーフェス1	20
+＄トーク中のなでられ反応	無効
+＄会話時サーフェス戻し	有効
+＄喋り間隔	１８０秒
+＄喋り間隔誤差	１０％
+＄自動挿入ウェイトタイプ	無効

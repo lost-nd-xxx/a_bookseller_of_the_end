@@ -1,0 +1,4 @@
+readme2.txt
+shell/master/thumbnail.png
+ghost/master/satori_license.txt
+shell/master/surface9999.png

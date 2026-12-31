@@ -1,0 +1,112 @@
+＃起動と終了
+
+
+
+＃前回起動時と同じ時系列ではない（ユーザが）
+＃初回かどうかはユーザの雰囲気や表情で判断している
+＊起動
+（ｓ普）（起動の挨拶１）
+（ｓ笑）（起動の挨拶２）
+
+＠起動の挨拶１
+（choice,やあ,よう）、いらっしゃい。
+（choice,やあ,よう）、生きてた（choice,か,な）。
+ようこそ。
+
+＠起動の挨拶２
+また会ったか？
+また来てくれて、ありがとうな。
+店や本の説明が必要なら、呼んでくれな。
+俺は前回のお客サンの事を覚えていないが、\nまあ、よろしくな。
+
+
+
+＃次起動する時は別の時系列になっている（ユーザが）
+＊終了
+（ｓ笑）じゃあな。\w9
+
+＊終了
+（ｓ笑）達者でな。\w9
+
+＊終了
+（ｓ笑）ねんねんころり、おころりよ。\w9
+
+＊終了
+（ｓ笑）次に会う俺は今回のお客サンの事を覚えていないが、
+まあ、よろしくな。\w9
+
+
+
+＊初回
+（１８）ん……、（１７）いらっしゃい。ウチの店は初めてか？
+（１５）店や本の説明が必要だったら、
+俺をつつくなり何なりして呼んでくれ。
+（１６）じゃ、まあ、よろしくな。
+
+
+＊OnFirstBoot
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+\1\s[10]\0\s[0]\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\1\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\![set,sticky-window,0,1]（初回）
+＃「一体化」後の座標が￥１に合わさってしまうので、初回のみ強制移動しておく
+
+＊OnBoot
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+（一体化）（起動）
+
+＊OnGhostChanged
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+（一体化）（他のゴーストから交代）
+
+＊他のゴーストから交代
+＞（R0）から変更
+＞起動
+
+＊OnSatoriLoad
+＄文「＊」の重複回避	有効、起動中
+＄単語群「＊」の重複回避	有効、起動中
+＄単語群「ｓ普」の重複回避	直前、起動中
+＄単語群「ｓ笑」の重複回避	無効
+＄単語群「ｓ怒」の重複回避	直前、起動中
+＄単語群「ｓ哀」の重複回避	直前、起動中
+＄デフォルトサーフェス1	20
+＃２個しかない「ｓ笑」を重複回避有効にするとやや違和感がある
+
+
+＊OnClose
+＄_tmp	（nop,（EraseValues））
+（終了）
+
+＊OnGhostChanging
+＄_tmp	（nop,（EraseValues））
+（他のゴーストへ変更）
+
+＊他のゴーストへ変更
+＞（R0）へ変更
+＞終了
+
+
+＊EraseValues
+＄CurrentBalloonCharWidth	
+＄CurrentBalloonMaxHeight	
+＄CurrentBalloonMaxLength	
+＄CurrentBalloonMaxLines	
+＄CurrentBalloonValidHeight	
+＄CurrentBalloonValidLength	
+＄CurrentBalloonValidLines	
+＄CurrentBalloonValidWidth	
+＄OnMenu_Sentence_Special	
+＄RecentTalkNumber	~
+＄_AvoidDuplicationTryCount	
+＄_CurrentTalkNumber	
+＄_Menu_Curennt	
+＄_StampCollectionInfo	
+＄スクリプトの一番頭	
+＄選択ラベル	
+＄選択番号	
+＄選択ＩＤ	
+＄_tmp	（nop,（Pagination_EraseVar））
+＃「スクリプトの一番頭」は消さなくても正常に動作している気がするが、取っておく必要もない
+＃CurrentBalloonMax～～の3つは廃止済み

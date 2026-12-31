@@ -1,0 +1,291 @@
+＃　以下開発系の備忘
+
+＃　Q. なんで本売りを￥１に表示してるの？
+＃　A. SSPデフォルト＋基準のバルーン０番を使う想定で、
+＃　本をデカめ、本売りを小さめにしたかったんですよ
+
+＃　！？　や　！！　など、感嘆符が連続する場合は
+＃　末尾にのみウェイトを噛ませてほしいので、　φ！？　などとする
+＃　（ウェイトを噛ませている文字を忘れたら、replace_after.txtも確認すること）
+
+＃　また、そもそもウェイトを噛ませたくないが、φの使用ではうまくいかない、という場合
+＃　dic_pagenation.txtの＠ReplaceWaitCharactersを参照すること
+＃　要は同じ文字をユニコードで記述している　はず
+
+
+＠ｓ普
+（１０）
+（１４）
+（１７）
+（１８）
+（１９）
+＃普通っぽい表情
+
+＠ｓ笑
+（１５）
+（１６）
+＃笑っている表情
+
+＠ｓ怒
+（１２）
+（１３）
+（１７）
+＃怒っている表情
+
+＠ｓ哀
+（１１）
+（１６）
+＃哀しい表情
+
+
+
+＠LineBreakToEnd
+（when、（CurrentBalloonValidLines）>=（A0）、（LineBreakToEnd_Body）、\n）
+＃下端にカーソル位置を移動させたいが、スクロールが発生するであろう場合は普通に改行する
+＃マーカーの高さが文字より大きいとスクロール発生が回避できない
+
+＠LineBreakToEnd_Body
+\_l[0,（CurrentBalloonValidHeight）]\_l[,@-1em]
+＃カーソル位置を下端へ移動させる
+＃判定を飛ばす場合はこっち
+
+
+
+＠IsBalloonLarge
+（when,（CurrentBalloonValidLength）>18&&（CurrentBalloonValidLines）>7,1,0）
+＃バルーンが大きいかどうか
+＃数値はアバウト
+
+
+
+＊OnTalk
+＞（Ｒ１）	（Ｒ０）
+＄RecentTalkNumber	（when,（変数「_CurrentTalkNumber」の存在）==1,（RecentTalkNumber）（_CurrentTalkNumber）~,（RecentTalkNumber））
+＞OnTalk_New	（Mode_RandomTalk）==新規
+＞OnTalk_Favorited	（Mode_RandomTalk）==書架
+＄_AvoidDuplicationTryCount	0
+＞OnTalk_All_AvoidDuplication
+＃前のトーク番号を保存する
+
+＊OnTalk_All_AvoidDuplication
+＄_CurrentTalkNumber	（乱数1～（calc,（トークaの数）+（トークbの数）））
+＄_CurrentTalkNumber	（when,（_CurrentTalkNumber）<=（トークaの数）,a（_CurrentTalkNumber）,b（calc,（_CurrentTalkNumber）-（トークaの数）））
+＄_AvoidDuplicationTryCount＝（_AvoidDuplicationTryCount）+1
+＞OnTalk_All_Looped100Over	（_AvoidDuplicationTryCount）>99
+＞OnTalk_All_AvoidDuplication	（count,（RecentTalkNumber）,~（_CurrentTalkNumber）~）>0
+＞OnTalk_Execute
+＃トーク群AとBを個数に応じた確率で出したい
+＃なるべく重複を回避する
+＃100回ループしてもだめだったら諦める
+
+＊OnTalk_All_Looped100Over
+＄RecentTalkNumber	~
+＞OnTalk_Execute
+＃100回(以上)ループしたので諦める
+＃トーク履歴をリセットしておく
+＃直前のトークと被る可能性を排除できていない（トーク総数45で2.2％ぐらいの確率）
+
+＊OnTalk_Execute
+：（when、（IsBalloonLarge）==1、（call,FavoriteButton_RandomTalk,（_CurrentTalkNumber）,0））（（_CurrentTalkNumber））（when、（IsBalloonLarge）==0、（call,FavoriteButton_RandomTalk,（_CurrentTalkNumber）,last））
+＃トーク実行部
+
+＊OnTalk_New
+＞OnTalk_New_NotFound	（単語群「LatestTalkList」の数）==0
+＄_CurrentTalkNumber	（LatestTalkList）
+＞OnTalk_Execute
+＃新規の本をトーク
+
+＊OnTalk_New_NotFound
+＄Mode_RandomTalk	全て
+（ｓ哀）今は、新規入荷の本は無い。すまんな。
+全ての本の声が聞こえるように変更しておく。
+＃新規トークが無い場合
+
+＊OnTalk_Favorited
+＞OnTalk_Favorited_NotFound	（単語群「FavoritedList_ForAvoidDuplication」の数）==0
+＄_CurrentTalkNumber	（FavoritedList_ForAvoidDuplication）
+＞OnTalk_Execute
+＃書架にある本をトーク
+
+＊OnTalk_Favorited_NotFound
+＄Mode_RandomTalk	全て
+（ｓ哀）書架に一冊も本が無えぞ。
+本を並べ変えたい時は、その本の声が聞こえた時か、
+書架の背表紙を見ながら、こう……星に念じてくれ。
+ひとまず、全ての本の声が聞こえるように変更した。
+＃書架にひとつもない場合
+＃設定変更後にトークからお気に入り状態を変更できるのでこういう実装をしている
+＃作者は「人差し指に力を入れろ（Lボタンを押せ）」などの言い回しが大好き
+
+
+
+＠FavoriteButton_RandomTalk	（IsBalloonLarge）==1
+\0\_q\_l[0,0]\n[（calc,（calc,（CurrentBalloonValidLines）-1）*100）]\f[align,right]\_a[OnChangeBookStatus,（A0）,（A1）][（when,（count,（FavoritedList）,~（A0）~）>0,★,☆）]\_a\_q\_l[0,0]
+＃短文系なので右下までみっちり文字が詰まることは少ない、多分
+
+＠FavoriteButton_RandomTalk	（IsBalloonLarge）==0
+\0\_q\f[align,right]\_a[OnChangeBookStatus,（A0）,（A1）][（when,（count,（FavoritedList）,~（A0）~）>0,★,☆）]\_a\_q
+
+
+
+＊OnChangeBookStatus
+＄スクリプトの一番頭	\C
+＄_tmp	（nop,（when,（count,（FavoritedList）,~（R0）~）==0,（set,FavoritedList,（FavoritedList）（R0）~）（単語の追加,FavoritedList_ForAvoidDuplication,（R0））,（set,FavoritedList,（erase,（FavoritedList）,（R0）~））（追加単語の削除,FavoritedList_ForAvoidDuplication,（R0））））
+：\_q（when、（R1）==0、\c[line,1,0]、\c[line,1]\n）（call,FavoriteButton_RandomTalk,（R0）,last）\_q
+＞OnChangeBookStatus_FirstPurchase	（count,（PurchasedList）,~（R0）~）==0
+＃「FavoritedList」は存在判定用
+＃「FavoritedList_ForAvoidDuplication」は重複回避用
+
+＊OnChangeBookStatus_FirstPurchase
+＄スクリプトの一番頭	\C
+＄PurchasedList	（PurchasedList）（when,（count,（PurchasedList）,~（R0）~）==0,（R0）~,）
+＞OnChangeBookStatus_FirstPurchase_UnyuInvalid	（PaymentMethod）==UNYU&&（導入済みプラグイン「Wallet of Unyu」の存在）==0
+＞OnChangeBookStatus_FirstPurchase_UnyuValid	（PaymentMethod）==UNYU&&（導入済みプラグイン「Wallet of Unyu」の存在）==1
+\c（ｓ笑）毎度あり。お代はツケとくよ。（set,UnpaidBill,（calc,（UnpaidBill）+21））（sync,set,手動セーブ,実行）
+
+＊OnChangeBookStatus_FirstPurchase_UnyuInvalid
+＄UnpaidBill＝（UnpaidBill）+21
+＄手動セーブ	実行
+\c（ｓ笑）毎度あり。お代は……、（１７）おっと。
+UNYUが使えねえな。ツケとくぞ。
+＃支払い方法がUNYU、かつWallet of Unyuがそもそもないか無効になっている
+
+＊OnChangeBookStatus_FirstPurchase_UnyuValid
+\c（call,PurchaseByUnyu,-21,書籍代として）（ｓ笑）毎度あり。お代はWallet of Unyuから引き落としたぞ。
+＃支払い方法がUNYUで、プラグインが使える状態だった
+
+
+
+＠PurchaseByUnyu
+（when、（Aの数）==2&&（is_digit,（A0）,integer）==1&&（length,（A1））>0、\![embed,OnPurchaseByUnyu_Execution,（zen2han,（A0））,（A1）]、\f[italic,1][ERROR]引数が想定外の状態です\f[italic,default]）
+＃プラグインが有効かどうかはこの前段階で判断しておく
+
+＠OnPurchaseByUnyu_Execution
+\![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,（R0）,（R1）]（set,手動セーブ,実行）
+
+
+
+＊OnUserInput
+＄_tmp	（vncall,EscapeSakuraScript,R1）
+＞（R0）を空打ちされた	（vncall,is_empty,_tmp）==1
+＄（R0）	（_tmp）
+＞（R0）を教えてもらった
+＃今のところユーザに文字入力をさせる動作はないが、念のためPart1
+
+＊OnUserInputCancel
+＞（R0）を空打ちされた	（equal,（R1）,close）
+＃今のところユーザに文字入力をさせる動作はないが、念のためPart2
+
+＃---------------- さくらスクリプトをエスケープする ----------------
+＃（vncall,EscapeSakuraScript,【文字列の入っている変数/単語群の名前】）
+＠EscapeSakuraScript
+（vncall,replace,A0,EscapeSakuraScript_Before,EscapeSakuraScript_After）
+＠EscapeSakuraScript_Before
+\
+＠EscapeSakuraScript_After
+\\
+
+
+＊OnKeyPress
+＞（R0）が押された
+
+＊rが押された
+＄辞書リロード	実行
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+＄手動セーブ	実行
+：\_q※shiori reloaded\_q
+
+＊tが押された
+＞OnTalk
+
+＊mが押された
+＞OnMenu
+
+
+
+＊OnBalloonInfoGet
+＄CurrentBalloonValidLines	（get_property,currentghost.balloon.scope(0).lines.initial）
+＄CurrentBalloonCharWidth	（get_property,currentghost.balloon.scope(0).char_width）
+＄CurrentBalloonValidHeight	（get_property,currentghost.balloon.scope(0).validheight.initial）
+＄CurrentBalloonValidWidth	（get_property,currentghost.balloon.scope(0).validwidth.initial）
+＄CurrentBalloonValidLength	（calc,（CurrentBalloonValidWidth）/（CurrentBalloonCharWidth））
+＃バルーン情報を取得する
+＃短時間に何十回もget_propertyすると処理時間が少しかさむ（書架のリスト表示など）
+＃ので、キャッシュ（？）しておく
+
+＊OnBalloonChange
+＄_tmp	（nop,（OnBalloonInfoGet））
+
+
+
+＊OnStampInfo
+＄_StampCollectionInfo	（sprintf,%c,2）（R3）
+
+＠IsStampInStampCollection	（変数「_StampCollectionInfo」の存在）==1
+（set、引数区切り追加、（sprintf,%c,3））（count（sprintf,%c,3）（_StampCollectionInfo）（sprintf,%c,3）（sprintf,%c,2）本売りは酔いもせず（sprintf,%c,1））（set、引数区切り削除、（sprintf,%c,3））
+＃プラグイン側の動作が「スタンプはゴースト1体につき1個まで」
+＃なので、この関数の結果は0か1のどちらかのみ
+＃それ以外だったら何かがおかしい
+
+＠IsStampInStampCollection	（変数「_StampCollectionInfo」の存在）==0
+0
+＃実行タイミングなどで変数が来ていないので無いものとする
+＃プラグイン側のセーブデータに既にあるスタンプと同じものを送ると何も変更されない
+
+
+＊OnUpdateComplete
+＞OnUpdateComplete_None	（R0）==none
+＄辞書リロード	実行
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+＄手動セーブ	実行
+：\_q※更新成功φ、完了\_q
+
+＊OnUpdateComplete_None
+：\_q※確認完了φ、更新無し\_q
+
+＊OnUpdateFailure
+：\_q※確認失敗φ、「（R0）」\_q
+
+
+＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃
+＃ソロゴースト向けスクリプト。解説は以下URL
+＃http://earlduant.blog.fc2.com/blog-entry-230.html
+
+＠一体化
+\1\s[10]\0\s[0]\![move,--X=0,--Y=0,--time=0,--base=1,--base-offset=left.top,--move-offset=left.top]\_w[10]\![set,sticky-window,0,1]
+＠一体化解除
+\![reset,sticky-window]
+
+＃＃＃一体化する場合、起動イベントで行うのが良いです。
+＃＃＃dic_boot_and_end.txtを以下のように書き換えてください。
+＃＊OnFirstBoot
+＃（一体化）（初回）
+＃＊初回
+＃はじめまして。
+＃
+＃＊OnBoot
+＃（一体化）（起動）
+＃＊起動
+＃こんにちは。
+＃
+＃＃＃もし、ゴースト交代イベントをつけるならこのようにしてください。
+＃＊OnGhostChanged
+＃（一体化）（交代）
+＃＊交代
+＃＞（R0）から交代
+＃＞通常交代
+＃
+＃＃＃もし、シェル変更イベントを書くなら以下のようにしてください。
+＃＊OnShellChanging
+＃（一体化解除）（シェル変更前トーク）
+＃＊シェル変更前トーク
+＃：今の（R1）ってシェルから、（R0）ってシェルへ変更するよ。
+＃
+＃＊OnShellChanged
+＃（一体化）（シェル変更後トーク）
+＃＊シェル変更後トーク
+＃：（R0）ってシェルに変わったよ。
+＃
+＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃＃

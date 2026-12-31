@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+
+name,–{”„‚è‚ÍŒ‚¢‚à‚¹‚¸
+directory,a_bookseller_of_the_end_gmqr5

@@ -1,0 +1,300 @@
+＃メニュー
+
+＠balloon_tooltip
+（when,（単語群「（R1）_tooltip」の存在）==1,（（R1）_tooltip）,）
+
+＊OnMenu
+＄OnMenu_Sentence_Special	（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,），（OnMenu_Sentence_Default））
+＞（_Menu_Curennt）	（変数「_Menu_Curennt」の存在）==1
+＞OnMenu_AboutTalk
+
+＠MenuHeader
+\![set,autoscroll,disable]\f[name,"游ゴシック体",YuGothic,"游ゴシック Medium","Yu Gothic Medium","游ゴシック","Yu Gothic"]\f[valign,center]\f[height,175%]φ
+（when、（_Menu_Curennt）==OnMenu_AboutTalk、（不可）（MenuIcon_Talk）（不可戻）、\__q[OnMenu_AboutTalk]（MenuIcon_Talk）\__q）φ
+（when、（_Menu_Curennt）==OnMenu_AboutBookShelf、（不可）（MenuIcon_BookShelf）（不可戻）、\__q[OnMenu_AboutBookShelf]（MenuIcon_BookShelf）\__q）φ
+（when、（_Menu_Curennt）==OnMenu_AboutPaymant、（不可）（MenuIcon_Paymant）（不可戻）、\__q[OnMenu_AboutPaymant]（MenuIcon_Paymant）\__q）φ
+（when、（_Menu_Curennt）==OnMenu_AboutBookseller、（不可）（MenuIcon_Bookseller）（不可戻）、\__q[OnMenu_AboutBookseller]（MenuIcon_Bookseller）\__q）φ
+（when、（CurrentBalloonValidLength）>=20、\_l[,]\f[align,right]）φ
+\__q[OnMenu_Close]（MenuIcon_Close）\__q\f[default]\n\f[valign,bottom]
+
+
+＠不可
+\f[color,disable]\f[shadowcolor,none]
+＠不可戻
+\f[color,default]\f[shadowcolor,default]
+
+＠MenuIcon_Talk
+\_u[0x1F4AD]
+＠MenuIcon_BookShelf
+\_u[0x1F4DA]
+＠MenuIcon_Paymant
+\_u[0x1F48E]
+＠MenuIcon_Bookseller
+\_u[0x2753]
+＠MenuIcon_Close
+\_u[0x274E]
+
+
+＊OnMenu_AboutTalk
+＄_Menu_Curennt	OnMenu_AboutTalk
+：\_q（MenuHeader）
+\![*]\__q[OnTalk]本の声を聴く　　　　\__q
+\![*]\__q[OnMenu_TalkInterval]本の声の頻度を変える(現:（when,（喋り間隔）==０秒,沈黙中,（喋り間隔））)\__q
+\![*]\__q[OnMenu_TalkMode]聴きたい本を選ぶ　　(現:（Mode_RandomTalk）)\__q\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,））
+
+＠OnMenu_AboutTalk_tooltip
+本の声について
+
+
+＊OnMenu_AboutBookShelf
+＄_Menu_Curennt	OnMenu_AboutBookShelf
+＄_tmp	（calc,(（トークaの数）+（トークbの数）)>(（count,（PurchasedList）,~）-1)）
+：\_q（MenuHeader）
+\![*]\__q[OnMenu_BookShelf]専用書架を見る　　\__q
+\![*]（when、（_tmp）==1、\__q[OnMenu_AllPurchase]既刊を全て購入する\__q、（不可）既刊を全購入する\f[degault]）\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,））
+
+＠OnMenu_AboutBookShelf_tooltip
+書架について
+
+＊OnMenu_AllPurchase
+＄_tmp	（calc,（トークaの数）+（トークbの数）-(（count,（PurchasedList）,~）-1)）
+：\_q（MenuHeader）
+既刊を全て購入するかどうか...
+\![*]\__q[OnMenu_AllPurchase_Set]購入する　\__q
+\![*]\__q[OnMenu]購入しない\__q\_q
+：未購入の本は\f[bold,1]（calc,（_tmp））冊\f[bold,default](（calc,（トークaの数）+（トークbの数））冊中)、総額\f[bold,1]（calc,（_tmp）*21）縺九?\f[bold,default]だ。
+
+＊OnMenu_AllPurchase_Set
+＄_tmp	（calc,（トークaの数）+（トークbの数）-(（count,（PurchasedList）,~）-1)）
+＄_tmp	（calc,（_tmp）*21）
+＄PurchasedList	~（times,（トークaの数）,1,a（C0）~）（times,（トークbの数）,1,b（C0）~）
+＄UnpaidBill	（when,（PaymentMethod）==ツケ,（calc,（UnpaidBill）+（_tmp））,（UnpaidBill））
+：\_q\![*]\__q[OnMenu_AllPurchase_FavSet]念じておく(全てに星マークを付ける)　\__q
+\![*]\__q[OnMenu]念じない(星マークの状態を変更しない)\__q\_q
+：（when、（PaymentMethod）==UNYU、（call,PurchaseByUnyu,-（_tmp）,書籍代として）、）（ｓ笑）（OkayWords）、（choice,お買い上げどうも,毎度あり）。
+ついでに、星に念じておくか？
+
+＊OnMenu_AllPurchase_FavSet
+＄_tmp	（nop,（追加単語の全削除,FavoritedList_ForAvoidDuplication））
+＄_tmp	（times、（トークaの数）、1、（単語の追加,FavoritedList_ForAvoidDuplication,a（C0）））
+＄_tmp	（times、（トークbの数）、1、（単語の追加,FavoritedList_ForAvoidDuplication,b（C0）））
+＄FavoritedList	~（times,（トークaの数）,1,a（C0）~）（times,（トークbの数）,1,b（C0）~）
+＄OnMenu_Sentence_Special	（ｓ笑）よくわからんが、完了したぞ。
+＞OnMenu
+
+
+
+＊OnMenu_AboutPaymant
+＄_Menu_Curennt	OnMenu_AboutPaymant
+：\_q（MenuHeader）
+\![*]\__q[OnMenu_Payment]支払方法を変更する　(現:（PaymentMethod）)\__q
+\![*]（whenlist、1==、(（PaymentMethod）==UNYU&&（導入済みプラグイン「Wallet of Unyu」の存在）==1&&（UnpaidBill）>0)、\__q[OnMenu_Payment_ClearBill]UNYUでツケを清算する(総:（zen2han,（UnpaidBill））縺九?)\__q、（不可）UNYUでツケを清算する(総:（when,（UnpaidBill）!=0,（zen2han,（UnpaidBill））縺九?,無）)\f[default]）\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,））
+
+＠OnMenu_AboutPaymant_tooltip
+支払い方法について
+
+
+＊OnMenu_AboutBookseller
+＄_Menu_Curennt	OnMenu_AboutBookseller
+：\_q（MenuHeader）
+\![*]\__q[OnMenu_Synopsis]店や本について訊く\__q
+\![*]\__q[OnMenu_OpenReadMe]取扱説明書を読む　\__q\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,））
+
+＠OnMenu_AboutBookseller_tooltip
+取説と質疑応答など
+
+
+＠OnMenu_Close_tooltip
+このメニューを閉じる
+
+
+＠OnMenu_Sentence_Default
+（ｓ笑）（ResponseInterjection）、何（choice,かな,だ）。
+（ｓ笑）どうかしたか。
+（ｓ笑）（choice,はいよ,あいよ,おうよ,おう）。
+
+＠ResponseInterjection
+ああ
+おう
+はいよ
+あいよ
+おうよ
+ん
+＃ここには表情指定や末尾の句読点を入れない
+
+＠OkayWords
+ああ
+おう
+はいよ
+あいよ
+おうよ
+承知
+了解
+＃ここには表情指定や末尾の句読点を入れない
+
+
+＊OnMenu_Close
+＄OnMenu_Sentence_Special	
+＄_Menu_Curennt	
+（１６）（OkayWords）。
+
+
+＠CountPurchasedBooks
+（zen2han,（calc,（count,（PurchasedList）,~）-1））
+
+
+＊OnMenu_OpenReadMe
+＄スクリプトの一番頭	\C
+\![open,readme]
+
+
+＊OnMenu_TalkInterval
+＄_Menu_Curennt	OnMenu_TalkInterval
+：\_q（MenuHeader）
+本の声の聴こえる頻度を...
+\![*]（when、（喋り間隔）==６０秒、（不可）６０秒にする\f[default]、\__q[OnMenu_TalkInterval_Set,６０]６０秒にする\__q）
+\![*]（when、（喋り間隔）==１２０秒、（不可）（不可）１２０秒にする\f[default]、\__q[OnMenu_TalkInterval_Set,１２０]１２０秒にする\__q）
+\![*]（when、（喋り間隔）==１８０秒、（不可）１８０秒にする\f[default]、\__q[OnMenu_TalkInterval_Set,１８０]１８０秒にする\__q）
+\![*]（when、（喋り間隔）==３００秒、（不可）３００秒にする\f[default]、\__q[OnMenu_TalkInterval_Set,３００]３００秒にする\__q）
+\![*]（when、（喋り間隔）==０秒、（不可）沈黙させる\f[default]、\__q[OnMenu_TalkInterval_Set,０]沈黙させる\__q）\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,），（ｓ笑）今は（喋り間隔）だ（choice,な,よ,）。）
+＃現在と同じ項目は選択する必要がない（変更しない場合は戻ってもらう）
+
+＊OnMenu_TalkInterval_Set
+＄喋り間隔	（Ｒ０）秒
+＄OnMenu_Sentence_Special	（ｓ笑）（OkayWords）。
+＄_Menu_Curennt	OnMenu_TalkInterval
+＞OnMenu
+
+
+＊OnMenu_TalkMode
+＄_Menu_Curennt	OnMenu_TalkMode
+：\_q（MenuHeader）
+どの本の声を聞くか...
+\![*]（when、（Mode_RandomTalk）==全て、（不可）全ての本の声を聞く\f[default]、\__q[OnMenu_TalkMode_Set,全て]全ての本の声を聞く\__q）
+\![*]（when、（Mode_RandomTalk）==書架、（不可）書架に並べた本の声を聞く\f[default]、\__q[OnMenu_TalkMode_Set,書架]書架に並べた本の声を聞く\__q）
+\![*]（when、（Mode_RandomTalk）==新規、（不可）新規入荷された本の声を聞く\f[default]、（when、（単語群「LatestTalkList」の数）>0、\__q[OnMenu_TalkMode_Set,新規]新規入荷された本の声を聞く\__q、（不可）新規入荷された本の声を聞く\f[default]））\_q
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,），（ｓ笑）今は（Mode_RandomTalk）の声を聞くようになっている（choice,な,よ,ぞ,）。）
+
+
+＊OnMenu_TalkMode_Set
+＄Mode_RandomTalk	（Ｒ０）
+＄OnMenu_Sentence_Special	（ｓ笑）（OkayWords）、声を聞く本は（Mode_RandomTalk）だな。
+＄_Menu_Curennt	OnMenu_AboutTalk
+＞OnMenu
+
+
+＊OnMenu_Payment
+＄_Menu_Curennt	OnMenu_Payment
+：\_q（MenuHeader）
+\![*]（when、（PaymentMethod）==ツケ、（不可）ツケ払いにする\f[default]、\__q[OnMenu_Payment_Set,ツケ]ツケ払いにする\__q）
+\![*]（when、（PaymentMethod）==UNYU、（不可）UNYU払いにする\f[default]、（when、（導入済みプラグイン「Wallet of Unyu」の存在）==1、\__q[OnMenu_Payment_Set,UNYU]UNYUで支払う\__q、（不可）UNYU払いにする\f[default] ※Wallet of Unyu未検出））
+：（when，（変数「OnMenu_Sentence_Special」の存在）==1，（OnMenu_Sentence_Special）（set,OnMenu_Sentence_Special,），（ｓ普）今は（PaymentMethod）払いだ（choice,な,よ,ぞ,）。）
+＃プラグインは導入済かつ無効でも存在しない扱いになるので都度判定する
+＃「縺九?」は「かね」を文字化けさせたもの
+
+＊OnMenu_Payment_Set
+＄PaymentMethod	（R0）
+＞OnMenu_Payment_Set_ExistUnpaidBill	（PaymentMethod）==UNYU&&（UnpaidBill）>0
+＄OnMenu_Sentence_Special	（ｓ普）（OkayWords）、支払いは（PaymentMethod）だな。
+＄_Menu_Curennt	OnMenu_AboutPaymant
+＞OnMenu
+＃ツケがたまっている状態でUNYU払いへ変更した場合、清算するかたずねる
+
+＊OnMenu_Payment_Set_ExistUnpaidBill
+（ｓ普）（OkayWords）。
+ツケが\f[bold,1]（UnpaidBill）縺九?\f[bold,default]溜まってるが、
+ついでに清算しておくか？
+：\_q\![*]\__q[OnMenu_Payment_ClearBill]そうする\__q
+\![*]\__q[OnMenu_Payment_Later]後にする\__q\_q
+
+＊OnMenu_Payment_ClearBill
+＄OnMenu_Sentence_Special	（call,PurchaseByUnyu,-（zen2han,（UnpaidBill））,ツケ払いの清算として）（ｓ普）（OkayWords）、UNYUから引き落としたぞ。
+＄UnpaidBill	0
+＄_Menu_Curennt	OnMenu_AboutPaymant
+＞OnMenu
+＃選択肢をクリックしてからスクリプトを読み上げるまでの短い時間でプラグインを無効に変えれば、引き落としを阻止しつつ支払い完了できてしまう(UNYU払い全般)
+＃が、そこまで考慮する必要あるか？
+
+＊OnMenu_Payment_Later
+＄OnMenu_Sentence_Special	（ｓ普）（OkayWords）、またいつかだな。
+＄_Menu_Curennt	OnMenu_AboutPaymant
+＞OnMenu
+
+
+＊OnMenu_BookShelf
+：（Pagination）
+
+
+＊OnMenu_Synopsis
+：\_q\![*]\__q[OnMenu_Synopsis_Shop]この店について\__q
+\![*]\__q[OnMenu_Synopsis_Books]本をどこで手に入れたか\__q
+\![*]\__q[OnMenu_Synopsis_BookSeller]本売りについて\__q
+\![*]\__q[OnMenu_Synopsis_Humans]人間の本が多すぎる\__q
+\![*]\__q[OnMenu_Synopsis_WorldEnd]世界は終わったのか\__q
+\![*]\__q[OnMenu_Synopsis_Money]支払いの単位がおかしい\__q\n[half]
+\![*]（when、（導入済みプラグイン「スタンプ帳」の存在）==1、\__q[OnMenu_Synopsis_StampPlugin]ノベルティが欲しい\__q、（不可）ノベルティが欲しい\f[default] ※スタンプ帳未検出）φ
+（when,（IsBalloonLarge）==1,（call,LineBreakToEnd,8）,\n）\![*]\__q[OnMenu_Synopsis_Return]質問を終える\__q\_q
+：（ｓ普）…………。
+
+＊OnMenu_Synopsis_Shop
+（１８）本が山ほどある。
+俺一人じゃ、読み切ることはとてもできない。
+（１９）だが、このまま腐らせる、って訳にも行かなくてな。
+……（１６）ってワケで、この店がある。\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_Books
+（１６）遺産を相続した、ってところだ。
+（１５）どれも心がこもってる。
+傑作かどうかはわからんが。\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_BookSeller
+（１７）俺？
+（１８）本売りをやってる俺は、今ここの俺だけだろうな。
+お客サンの時間が流れても、俺はずっとここにいる。\xφ
+\1……（１１）そういうことじゃなくて、自己紹介を？
+（１６）煙草の味以外は忘れたよ。
+身体情報は、いま計ればわかるな。
+計器があれば、だが。\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_Humans
+（１１）俺の認識できない内容は、本の形にさえならなかった。
+人間の声なら必ず認識できるってわけでもないから、
+取りこぼしも多いだろうな。\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_WorldEnd
+（１８）定義による、ってところか。
+少なくとも、今まで通りの物理法則はもう無い。
+（１６）旧式の人間の最後の個体はここで本を売っているが、
+一人じゃ繁殖も何も無えわな。\x\![raise,OnMenu_Synopsis]
+＃「ここにいる」だとユーザも該当するかもしれない
+＃ので、「～ここで本を売っている」へ変更
+
+＊OnMenu_Synopsis_Money
+（１７）うん？　（１１）ああ、それな……。
+直せそうにないから、雰囲気で判ってくれ。
+（１８）俺としては、無償でなければ、幾らでも構わない。\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_StampPlugin
+＞OnMenu_Synopsis_StampPlugin_Exist	（IsStampInStampCollection）==1
+（１８）うん？　そうだな……。
+（１７）こんなのはどうだ？φ
+\![raiseplugin,スタンプ帳,OnStampAdd,ghost\master\bookmarker.png,ワスレナグサの栞,本売りがくれたワスレナグサの押し花の栞。<br>　何故か、全く色褪せていない。<br>《忘れないで。そこに命があったことを》]
+：\_b[bookmarker.png,inline]\n[half]
+ワスレナグサの押し花の栞だ。
+何故か、全く色褪せていない。\n[half]
+《忘れないで。そこに命があったことを》\x\![raise,OnMenu_Synopsis]
+
+＊OnMenu_Synopsis_StampPlugin_Exist
+：\_q\![*]\__q["script:\1この辺りか？\w9\w9\![raiseplugin,スタンプ帳,OnMenuExec,本売りは酔いもせず]"]手伝ってもらう\__q
+\![*]\__q[OnMenu_Synopsis]何もせず戻る\__q\_q
+：（１７）お客サンはもう持っているように思うが。
+探すのを手伝おうか？
+
+＊OnMenu_Synopsis_Return
+＄OnMenu_Sentence_Special	（ｓ笑）（OkayWords）。
+＞OnMenu

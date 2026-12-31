@@ -1,0 +1,162 @@
+＃リスト化関数
+＃もっしょくしさんのスクリプトを大改造
+
+＠Pagination
+（OnBalloonInfoGet）（Pagination_Initialize）（Pagination_Display）
+＃呼び出し受け部分
+
+＠Pagination_Initialize
+（nop,
+（set,_ItemNum,（calc,（トークaの数）+（トークbの数）））
+（set,_Pagination_ItemPerPage,（when,（CurrentBalloonValidLength）<=18,（calc,（CurrentBalloonValidLines）-2）,（calc,(（CurrentBalloonValidLines）-1)*2）））
+（set,_LastPage,
+（calc,（_ItemNum）/（_Pagination_ItemPerPage）+（calc,（_ItemNum）%（_Pagination_ItemPerPage）>0））
+）
+（set,_CurrentPage,1）
+）
+＃リスト初期値設定部分
+
+＊Pagination_Display
+：\_q（Pagination_Display_Navigation_（when,（Pagination_Display_Navigation_Long_IsValid）,Long,Short））\_l[0,0]（Pagination_Display_Body）\_q
+＃リスト表示部分
+
+＠Pagination_Display_Navigation_Long
+（LineBreakToEnd_Body）\f[align,center]（when、（_LastPage）==1、\f[strike,1][φ＜]\f[default](（call,PagerCounter,（_CurrentPage）,（_LastPage））)\f[strike,1][φ＞]\f[default]、\__q[OnTurnOver,-1][φ＜]\__q(（call,PagerCounter,（_CurrentPage）,（_LastPage））)\__q[OnTurnOver,1][φ＞]\__q）\_l[0,]\f[align,right]\__q[OnFavoritesReset][初期化]\__q\__q[OnPagination_ReturnToMenu][戻]\__q\__q[OnMenu_Close][閉]\__q
+
+＠Pagination_Display_Navigation_Long_IsValid
+（calc,（CurrentBalloonValidLength）>=(16*2+(（length,（calc,（トークaの数）+（トークbの数）））*2+7))）
+
+＠Pagination_Display_Navigation_Short
+\_l[0,（calc,(（CurrentBalloonValidHeight）-（CurrentBalloonCharWidth）*（when,（CurrentBalloonValidLength）<=18,4,2）)-2）]\f[align,right]（when、（_LastPage）==1、\f[strike,1]φ<\f[default] （call,PagerCounter,（_CurrentPage）,（_LastPage）） \f[strike,1]φ>\f[default]、\__q[OnTurnOver,-1]φ<\__q （call,PagerCounter,（_CurrentPage）,（_LastPage）） \__q[OnTurnOver,1]φ>\__q）（when、（CurrentBalloonValidLength）<=18、\n\f[align,right]、 ）\__q[OnFavoritesReset]全消\__qφ/\__q[OnPagination_ReturnToMenu]戻\__qφ/\__q[OnMenu_Close]閉\__q
+＃半角で横18字以下のバルーンの場合、折り返しが発生するので改行位置を調整する
+＃自動改行を切るタグもあるが、ナビゲーションがはみ出すのはどうなのか
+
+＠Pagination_Display_Body	（CurrentBalloonValidLength）>18
+（times、（calc,（_Pagination_ItemPerPage）/2）、（calc,（_Pagination_ItemPerPage）*(（_CurrentPage）-1)+1）、（when,（_ItemNum）>=（C0）,（call,Pagination_ListItem,（C0）,\n）,\n））\_l[0,0]\f[align,right]（times、（calc,（_Pagination_ItemPerPage）/2）、（calc,（_Pagination_ItemPerPage）*(（_CurrentPage）-1)+（_Pagination_ItemPerPage）/2+1）、（when，（_ItemNum）>=（C0），（call､Pagination_ListItem､（C0）､\n\f[align,right]）））
+
+＠Pagination_Display_Body	（CurrentBalloonValidLength）<=18
+（times、（_Pagination_ItemPerPage）、（calc,（_Pagination_ItemPerPage）*(（_CurrentPage）-1)+1）、（when,（_ItemNum）>=（C0）,（call,Pagination_ListItem,（C0）,\n）,\n））
+
+＊OnTurnOver
+（set,_x,（_CurrentPage）+（R0））（when,（_x）>（_LastPage）,（set,_CurrentPage,（_x）%（_LastPage））,（when,（_x）<1,（set,_CurrentPage,（_LastPage）+（_x）%（_LastPage））,（set,_CurrentPage,（_x））））（set,_x,）（Pagination_Display）
+＃ページめくり処理
+
+＊OnFavoritesReset
+：\_q専用書架の状態を...
+\![*]\__q[OnFavoritesReset_Execute]初期化する\__q
+\![*]\__q[Pagination_Display]初期化せず戻る\__q\_q
+：（ｓ普）本が購入済かどうかの情報は消せねえ（choice,よ,ぞ）。
+
+＊OnFavoritesReset_Execute
+＄FavoritedList	~
+＄_tmp	（nop,（追加単語の全削除,FavoritedList_ForAvoidDuplication））
+（ｓ普）（OkayWords）、専用書架の状態を初期化したぞ。\x（Pagination_Display）
+
+＊Pagination_EraseVar
+＄_ItemNum	
+＄_LastPage	
+＄_ItemList	
+＄_CurrentPage	
+＄_CurrentBookNumber	
+＄_CurenntBookSerial	
+＄_Pagination_ItemPerPage	
+＃変数削除
+
+＠Pagination_ListItem
+\__q[OnChangeBookStatus_BookShelf,（call,ItemNumToTalkNum,（A0））][（when,（count,（FavoritedList）,~（call,ItemNumToTalkNum,（A0））~）>0,★,☆）]\__q\__q[OnItemDisplay_Pagination,（call,ItemNumToTalkNum,（A0））,0]（call,GetFirstFewLetters,（call,ItemNumToTalkNum,（A0）））\__q（A1）
+
+＠ItemNumToTalkNum
+（when,（A0）<=（トークaの数）,a（A0）,b（calc,（A0）-（トークaの数）））
+
+＠GetFirstFewLetters
+（call､ReplaceWaitCharacters､（substr､（call､RemoveTags､（（A0）））､0､（SingleItemLength）））..
+
+＠SingleItemLength
+（when,（calc,(（CurrentBalloonValidLength）/2-7)/2-1）==0,1,（calc,(（CurrentBalloonValidLength）/2-7)/2-1））
+＃トークの冒頭は全角という決め打ちでカウント
+
+＠RemoveTags
+（nop､（set､_tmp､（A0）
+）（set､_tmp､（erase､（_tmp）､\n[half]）
+）（set､_tmp､（erase､（_tmp）､\n）
+）（set､_tmp､（erase､（_tmp）､\0）
+）（set､_tmp､（erase､（_tmp）､\1）
+）（set､_tmp､（erase､（_tmp）､\s[0]）
+）（set､_tmp､（erase､（_tmp）､\s[10]）
+）（set､_tmp､（erase､（_tmp）､　）
+））（_tmp）（set,_tmp,）
+
+＠ReplaceWaitCharacters
+（nop､（set､_tmp､（A0）
+）（set､_tmp､（replace､（_tmp）､、､\_u[0x3001]）
+）（set､_tmp､（replace､（_tmp）､。､\_u[0x3002]）
+）（set､_tmp､（replace､（_tmp）､…､\_u[0x2026]）
+）（set､_tmp､（replace､（_tmp）､！､\_u[0xff01]）
+）（set､_tmp､（replace､（_tmp）､？､\_u[0xff1f]）
+））（_tmp）（set,_tmp,）
+
+＊OnItemDisplay_Pagination
+＄_CurrentBookNumber	（R0）
+＄_CurenntBookSerial	（calc,（substr,（_CurrentBookNumber）,1）（when,（at,（_CurrentBookNumber）,0）!=a,+（トークaの数）））
+：（when,（Pagination_Display_Navigation_Long_IsValid）==1,（call,OnItemDisplay_Pagination_Footer_Large,（R0）,0）,）（（R0））（whenlist,1==,(（Pagination_Display_Navigation_Long_IsValid）==0),（call,OnItemDisplay_Pagination_Footer_Small,（R0）,last）,）
+
+＠OnItemDisplay_Pagination_Footer_Large
+\0\_q\_l[0,（calc,（CurrentBalloonValidHeight）-（CurrentBalloonCharWidth）*4-2）]\f[align,right]（call,OnItemDisplay_Pagination_Footer_FavBtn,（A0）,（A1））\n（call,Pagination_Detail_Navigation,（A0））\_q\_l[0,0]
+
+＠OnItemDisplay_Pagination_Footer_Small
+\0\_q\n\f[align,right]（call,Pagination_Detail_Navigation,（A0））\n[-200]（call,OnItemDisplay_Pagination_Footer_FavBtn,（A0）,（A1））\_q
+
+＠OnItemDisplay_Pagination_Footer_FavBtn
+\f[align,right]\__q[OnChangeBookStatus_BookDetail,（A0）,（A1）][（when,（count,（FavoritedList）,~（A0）~）>0,★,☆）]\__q
+
+＊OnPagination_DisplayReturn
+＄_CurrentPage	（calc,(（_CurenntBookSerial）-1)/（_Pagination_ItemPerPage）+1）
+＞Pagination_Display
+
+＠Pagination_Detail_Navigation	（Pagination_Display_Navigation_Long_IsValid）==1
+\f[align,center]（call,Pagination_Search_Back,（A0））(（call,PagerCounter,（_CurenntBookSerial）,（calc,（トークaの数）+（トークbの数）））)（call,Pagination_Search_Next,（A0））\_l[,]\f[align,right]\__q[OnPagination_DisplayReturn,（_CurenntBookSerial）][戻]\__q\__q[OnMenu_Close][閉]\__q
+
+＠Pagination_Detail_Navigation	（Pagination_Display_Navigation_Long_IsValid）==0
+\f[align,right]（call,Pagination_Search_Back,（A0）） （call,PagerCounter,（_CurenntBookSerial）,（calc,（トークaの数）+（トークbの数））） （call,Pagination_Search_Next,（A0））\n\__q[OnPagination_DisplayReturn,（_CurenntBookSerial）]戻\__q/\__q[OnMenu_Close]閉\__q
+
+＠PagerCounter	（CurrentBalloonValidLength）>=22
+（sprintf,% （length,（calc,（トークaの数）+（トークbの数）））d/% （length,（calc,（トークaの数）+（トークbの数）））d,（A0）,（A1））
+
+＠PagerCounter	（CurrentBalloonValidLength）<22
+（A0）/（A1）
+
+＠Pagination_Search_Back	（Pagination_Display_Navigation_Long_IsValid）==1
+\__q[OnItemDisplay_Pagination,（whenlist,（A0）,==a1,b（トークbの数）,==b1,a（トークaの数）,（at,（A0）,0）（calc,（substr,（A0）,1）-1））,0][φ＜]\__q
+
+＠Pagination_Search_Back	（Pagination_Display_Navigation_Long_IsValid）==0
+\__q[OnItemDisplay_Pagination,（whenlist,（A0）,==a1,b（トークbの数）,==b1,a（トークaの数）,（at,（A0）,0）（calc,（substr,（A0）,1）-1））,0]φ<\__q
+
+＠Pagination_Search_Next	（Pagination_Display_Navigation_Long_IsValid）==1
+\__q[OnItemDisplay_Pagination,（whenlist,（A0）,==a（トークaの数）,b1,==b（トークbの数）,a1,（at,（A0）,0）（calc,（substr,（A0）,1）+1））,0][φ＞]\__q
+
+＠Pagination_Search_Next	（Pagination_Display_Navigation_Long_IsValid）==0
+\__q[OnItemDisplay_Pagination,（whenlist,（A0）,==a（トークaの数）,b1,==b（トークbの数）,a1,（at,（A0）,0）（calc,（substr,（A0）,1）+1））,0]φ>\__q
+
+＊OnChangeBookStatus_BookDetail
+＄_tmp	（nop,（when,（count,（FavoritedList）,~（R0）~）==0,（set,FavoritedList,（FavoritedList）（R0）~）（単語の追加,FavoritedList_ForAvoidDuplication,（R0））,（set,FavoritedList,（erase,（FavoritedList）,（R0）~））（追加単語の削除,FavoritedList_ForAvoidDuplication,（R0））））
+＄スクリプトの一番頭	\C
+：（when、（R1）==0、\c[line,1,0]（LineBreakToEnd_Body）\n[-100]、\c[line,1]（when、（Pagination_Display_Navigation_Long_IsValid）==0、\n[-200]、（LineBreakToEnd_Body）\n[-100]））\_q（call,OnItemDisplay_Pagination_Footer_FavBtn,（R0）,last）\_q
+＞OnChangeBookStatus_FirstPurchase	（count,（PurchasedList）,~（R0）~）==0
+
+＊OnChangeBookStatus_BookShelf
+＄_tmp	（nop,（when,（count,（FavoritedList）,~（R0）~）==0,（set,FavoritedList,（FavoritedList）（R0）~）（単語の追加,FavoritedList_ForAvoidDuplication,（R0））,（set,FavoritedList,（erase,（FavoritedList）,（R0）~））（追加単語の削除,FavoritedList_ForAvoidDuplication,（R0））））
+：（Pagination_Display）
+＞OnChangeBookStatus_FirstPurchase	（count,（PurchasedList）,~（R0）~）==0
+＃リスト全体を再描画しないと出現順がめちゃくちゃになる
+＃出現順の把握も無理ではないと思うが、里々でやりたくない
+
+＊OnPagination_ReturnToMenu
+＞OnMenu_AboutBookShelf
+
+＠OnPagination_ReturnToMenu_tooltip
+メニューへ戻る
+
+＠OnFavoritesReset_tooltip
+星の状態を初期化する
+
+

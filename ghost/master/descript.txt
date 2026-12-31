@@ -1,0 +1,15 @@
+charset,Shift_JIS
+type,ghost
+
+name,ñ{îÑÇËÇÕêåÇ¢Ç‡ÇπÇ∏
+craftman,lost_nd_xxx
+craftmanw,ÇÎÇ∑Ç¶ÇÒ
+craftmanurl,https://lnx.flop.jp/
+
+sakura.name,ç›å…
+kero.name,ñ{îÑÇË
+
+shiori,satori.dll
+icon,bookseller_icon.ico
+
+homeurl,https://lnx.flop.jp/ukgk/ghost/a_bookseller_of_the_end/
