@@ -1,162 +1,162 @@
-”ƒŠƒXƒg‰»ŠÖ”
-”‚à‚Á‚µ‚å‚­‚µ‚³‚ñ‚ÌƒXƒNƒŠƒvƒg‚ğ‘å‰ü‘¢
+ï¼ƒãƒªã‚¹ãƒˆåŒ–é–¢æ•°
+ï¼ƒã‚‚ã£ã—ã‚‡ãã—ã•ã‚“ã®ã‚¹ã‚¯ãƒªãƒ—ãƒˆã‚’å¤§æ”¹é€ 
 
-—Pagination
-iOnBalloonInfoGetjiPagination_InitializejiPagination_Displayj
-”ŒÄ‚Ño‚µó‚¯•”•ª
+ï¼ Pagination
+ï¼ˆOnBalloonInfoGetï¼‰ï¼ˆPagination_Initializeï¼‰ï¼ˆPagination_Displayï¼‰
+ï¼ƒå‘¼ã³å‡ºã—å—ã‘éƒ¨åˆ†
 
-—Pagination_Initialize
-inop,
-iset,_ItemNum,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjj
-iset,_Pagination_ItemPerPage,iwhen,iCurrentBalloonValidLengthj<=18,icalc,iCurrentBalloonValidLinesj-2j,icalc,(iCurrentBalloonValidLinesj-1)*2jjj
-iset,_LastPage,
-icalc,i_ItemNumj/i_Pagination_ItemPerPagej+icalc,i_ItemNumj%i_Pagination_ItemPerPagej>0jj
-j
-iset,_CurrentPage,1j
-j
-”ƒŠƒXƒg‰Šú’lİ’è•”•ª
+ï¼ Pagination_Initialize
+ï¼ˆnop,
+ï¼ˆset,_ItemNum,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰
+ï¼ˆset,_Pagination_ItemPerPage,ï¼ˆwhen,ï¼ˆCurrentBalloonValidLengthï¼‰<=18,ï¼ˆcalc,ï¼ˆCurrentBalloonValidLinesï¼‰-2ï¼‰,ï¼ˆcalc,(ï¼ˆCurrentBalloonValidLinesï¼‰-1)*2ï¼‰ï¼‰ï¼‰
+ï¼ˆset,_LastPage,
+ï¼ˆcalc,ï¼ˆ_ItemNumï¼‰/ï¼ˆ_Pagination_ItemPerPageï¼‰+ï¼ˆcalc,ï¼ˆ_ItemNumï¼‰%ï¼ˆ_Pagination_ItemPerPageï¼‰>0ï¼‰ï¼‰
+ï¼‰
+ï¼ˆset,_CurrentPage,1ï¼‰
+ï¼‰
+ï¼ƒãƒªã‚¹ãƒˆåˆæœŸå€¤è¨­å®šéƒ¨åˆ†
 
-–Pagination_Display
-F\_qiPagination_Display_Navigation_iwhen,iPagination_Display_Navigation_Long_IsValidj,Long,Shortjj\_l[0,0]iPagination_Display_Bodyj\_q
-”ƒŠƒXƒg•\¦•”•ª
+ï¼ŠPagination_Display
+ï¼š\_qï¼ˆPagination_Display_Navigation_ï¼ˆwhen,ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰,Long,Shortï¼‰ï¼‰\_l[0,0]ï¼ˆPagination_Display_Bodyï¼‰\_q
+ï¼ƒãƒªã‚¹ãƒˆè¡¨ç¤ºéƒ¨åˆ†
 
-—Pagination_Display_Navigation_Long
-iLineBreakToEnd_Bodyj\f[align,center]iwhenAi_LastPagej==1A\f[strike,1][ƒÓƒ]\f[default](icall,PagerCounter,i_CurrentPagej,i_LastPagejj)\f[strike,1][ƒÓ„]\f[default]A\__q[OnTurnOver,-1][ƒÓƒ]\__q(icall,PagerCounter,i_CurrentPagej,i_LastPagejj)\__q[OnTurnOver,1][ƒÓ„]\__qj\_l[0,]\f[align,right]\__q[OnFavoritesReset][‰Šú‰»]\__q\__q[OnPagination_ReturnToMenu][–ß]\__q\__q[OnMenu_Close][•Â]\__q
+ï¼ Pagination_Display_Navigation_Long
+ï¼ˆLineBreakToEnd_Bodyï¼‰\f[align,center]ï¼ˆwhenã€ï¼ˆ_LastPageï¼‰==1ã€\f[strike,1][Ï†ï¼œ]\f[default](ï¼ˆcall,PagerCounter,ï¼ˆ_CurrentPageï¼‰,ï¼ˆ_LastPageï¼‰ï¼‰)\f[strike,1][Ï†ï¼]\f[default]ã€\__q[OnTurnOver,-1][Ï†ï¼œ]\__q(ï¼ˆcall,PagerCounter,ï¼ˆ_CurrentPageï¼‰,ï¼ˆ_LastPageï¼‰ï¼‰)\__q[OnTurnOver,1][Ï†ï¼]\__qï¼‰\_l[0,]\f[align,right]\__q[OnFavoritesReset][åˆæœŸåŒ–]\__q\__q[OnPagination_ReturnToMenu][æˆ»]\__q\__q[OnMenu_Close][é–‰]\__q
 
-—Pagination_Display_Navigation_Long_IsValid
-icalc,iCurrentBalloonValidLengthj>=(16*2+(ilength,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjj*2+7))j
+ï¼ Pagination_Display_Navigation_Long_IsValid
+ï¼ˆcalc,ï¼ˆCurrentBalloonValidLengthï¼‰>=(16*2+(ï¼ˆlength,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰*2+7))ï¼‰
 
-—Pagination_Display_Navigation_Short
-\_l[0,icalc,(iCurrentBalloonValidHeightj-iCurrentBalloonCharWidthj*iwhen,iCurrentBalloonValidLengthj<=18,4,2j)-2j]\f[align,right]iwhenAi_LastPagej==1A\f[strike,1]ƒÓ<\f[default] icall,PagerCounter,i_CurrentPagej,i_LastPagejj \f[strike,1]ƒÓ>\f[default]A\__q[OnTurnOver,-1]ƒÓ<\__q icall,PagerCounter,i_CurrentPagej,i_LastPagejj \__q[OnTurnOver,1]ƒÓ>\__qjiwhenAiCurrentBalloonValidLengthj<=18A\n\f[align,right]A j\__q[OnFavoritesReset]‘SÁ\__qƒÓ/\__q[OnPagination_ReturnToMenu]–ß\__qƒÓ/\__q[OnMenu_Close]•Â\__q
-””¼Šp‚Å‰¡18šˆÈ‰º‚Ìƒoƒ‹[ƒ“‚Ìê‡AÜ‚è•Ô‚µ‚ª”­¶‚·‚é‚Ì‚Å‰üsˆÊ’u‚ğ’²®‚·‚é
-”©“®‰üs‚ğØ‚éƒ^ƒO‚à‚ ‚é‚ªAƒiƒrƒQ[ƒVƒ‡ƒ“‚ª‚Í‚İo‚·‚Ì‚Í‚Ç‚¤‚È‚Ì‚©
+ï¼ Pagination_Display_Navigation_Short
+\_l[0,ï¼ˆcalc,(ï¼ˆCurrentBalloonValidHeightï¼‰-ï¼ˆCurrentBalloonCharWidthï¼‰*ï¼ˆwhen,ï¼ˆCurrentBalloonValidLengthï¼‰<=18,4,2ï¼‰)-2ï¼‰]\f[align,right]ï¼ˆwhenã€ï¼ˆ_LastPageï¼‰==1ã€\f[strike,1]Ï†<\f[default] ï¼ˆcall,PagerCounter,ï¼ˆ_CurrentPageï¼‰,ï¼ˆ_LastPageï¼‰ï¼‰ \f[strike,1]Ï†>\f[default]ã€\__q[OnTurnOver,-1]Ï†<\__q ï¼ˆcall,PagerCounter,ï¼ˆ_CurrentPageï¼‰,ï¼ˆ_LastPageï¼‰ï¼‰ \__q[OnTurnOver,1]Ï†>\__qï¼‰ï¼ˆwhenã€ï¼ˆCurrentBalloonValidLengthï¼‰<=18ã€\n\f[align,right]ã€ ï¼‰\__q[OnFavoritesReset]å…¨æ¶ˆ\__qÏ†/\__q[OnPagination_ReturnToMenu]æˆ»\__qÏ†/\__q[OnMenu_Close]é–‰\__q
+ï¼ƒåŠè§’ã§æ¨ª18å­—ä»¥ä¸‹ã®ãƒãƒ«ãƒ¼ãƒ³ã®å ´åˆã€æŠ˜ã‚Šè¿”ã—ãŒç™ºç”Ÿã™ã‚‹ã®ã§æ”¹è¡Œä½ç½®ã‚’èª¿æ•´ã™ã‚‹
+ï¼ƒè‡ªå‹•æ”¹è¡Œã‚’åˆ‡ã‚‹ã‚¿ã‚°ã‚‚ã‚ã‚‹ãŒã€ãƒŠãƒ“ã‚²ãƒ¼ã‚·ãƒ§ãƒ³ãŒã¯ã¿å‡ºã™ã®ã¯ã©ã†ãªã®ã‹
 
-—Pagination_Display_Body	iCurrentBalloonValidLengthj>18
-itimesAicalc,i_Pagination_ItemPerPagej/2jAicalc,i_Pagination_ItemPerPagej*(i_CurrentPagej-1)+1jAiwhen,i_ItemNumj>=iC0j,icall,Pagination_ListItem,iC0j,\nj,\njj\_l[0,0]\f[align,right]itimesAicalc,i_Pagination_ItemPerPagej/2jAicalc,i_Pagination_ItemPerPagej*(i_CurrentPagej-1)+i_Pagination_ItemPerPagej/2+1jAiwhenCi_ItemNumj>=iC0jCicall¤Pagination_ListItem¤iC0j¤\n\f[align,right]jjj
+ï¼ Pagination_Display_Body	ï¼ˆCurrentBalloonValidLengthï¼‰>18
+ï¼ˆtimesã€ï¼ˆcalc,ï¼ˆ_Pagination_ItemPerPageï¼‰/2ï¼‰ã€ï¼ˆcalc,ï¼ˆ_Pagination_ItemPerPageï¼‰*(ï¼ˆ_CurrentPageï¼‰-1)+1ï¼‰ã€ï¼ˆwhen,ï¼ˆ_ItemNumï¼‰>=ï¼ˆC0ï¼‰,ï¼ˆcall,Pagination_ListItem,ï¼ˆC0ï¼‰,\nï¼‰,\nï¼‰ï¼‰\_l[0,0]\f[align,right]ï¼ˆtimesã€ï¼ˆcalc,ï¼ˆ_Pagination_ItemPerPageï¼‰/2ï¼‰ã€ï¼ˆcalc,ï¼ˆ_Pagination_ItemPerPageï¼‰*(ï¼ˆ_CurrentPageï¼‰-1)+ï¼ˆ_Pagination_ItemPerPageï¼‰/2+1ï¼‰ã€ï¼ˆwhenï¼Œï¼ˆ_ItemNumï¼‰>=ï¼ˆC0ï¼‰ï¼Œï¼ˆcallï½¤Pagination_ListItemï½¤ï¼ˆC0ï¼‰ï½¤\n\f[align,right]ï¼‰ï¼‰ï¼‰
 
-—Pagination_Display_Body	iCurrentBalloonValidLengthj<=18
-itimesAi_Pagination_ItemPerPagejAicalc,i_Pagination_ItemPerPagej*(i_CurrentPagej-1)+1jAiwhen,i_ItemNumj>=iC0j,icall,Pagination_ListItem,iC0j,\nj,\njj
+ï¼ Pagination_Display_Body	ï¼ˆCurrentBalloonValidLengthï¼‰<=18
+ï¼ˆtimesã€ï¼ˆ_Pagination_ItemPerPageï¼‰ã€ï¼ˆcalc,ï¼ˆ_Pagination_ItemPerPageï¼‰*(ï¼ˆ_CurrentPageï¼‰-1)+1ï¼‰ã€ï¼ˆwhen,ï¼ˆ_ItemNumï¼‰>=ï¼ˆC0ï¼‰,ï¼ˆcall,Pagination_ListItem,ï¼ˆC0ï¼‰,\nï¼‰,\nï¼‰ï¼‰
 
-–OnTurnOver
-iset,_x,i_CurrentPagej+iR0jjiwhen,i_xj>i_LastPagej,iset,_CurrentPage,i_xj%i_LastPagejj,iwhen,i_xj<1,iset,_CurrentPage,i_LastPagej+i_xj%i_LastPagejj,iset,_CurrentPage,i_xjjjjiset,_x,jiPagination_Displayj
-”ƒy[ƒW‚ß‚­‚èˆ—
+ï¼ŠOnTurnOver
+ï¼ˆset,_x,ï¼ˆ_CurrentPageï¼‰+ï¼ˆR0ï¼‰ï¼‰ï¼ˆwhen,ï¼ˆ_xï¼‰>ï¼ˆ_LastPageï¼‰,ï¼ˆset,_CurrentPage,ï¼ˆ_xï¼‰%ï¼ˆ_LastPageï¼‰ï¼‰,ï¼ˆwhen,ï¼ˆ_xï¼‰<1,ï¼ˆset,_CurrentPage,ï¼ˆ_LastPageï¼‰+ï¼ˆ_xï¼‰%ï¼ˆ_LastPageï¼‰ï¼‰,ï¼ˆset,_CurrentPage,ï¼ˆ_xï¼‰ï¼‰ï¼‰ï¼‰ï¼ˆset,_x,ï¼‰ï¼ˆPagination_Displayï¼‰
+ï¼ƒãƒšãƒ¼ã‚¸ã‚ãã‚Šå‡¦ç†
 
-–OnFavoritesReset
-F\_qê—p‘‰Ë‚Ìó‘Ô‚ğ...
-\![*]\__q[OnFavoritesReset_Execute]‰Šú‰»‚·‚é\__q
-\![*]\__q[Pagination_Display]‰Šú‰»‚¹‚¸–ß‚é\__q\_q
-Fi‚“•j–{‚ªw“üÏ‚©‚Ç‚¤‚©‚Ìî•ñ‚ÍÁ‚¹‚Ë‚¦ichoice,‚æ,‚¼jB
+ï¼ŠOnFavoritesReset
+ï¼š\_qå°‚ç”¨æ›¸æ¶ã®çŠ¶æ…‹ã‚’...
+\![*]\__q[OnFavoritesReset_Execute]åˆæœŸåŒ–ã™ã‚‹\__q
+\![*]\__q[Pagination_Display]åˆæœŸåŒ–ã›ãšæˆ»ã‚‹\__q\_q
+ï¼šï¼ˆï½“æ™®ï¼‰æœ¬ãŒè³¼å…¥æ¸ˆã‹ã©ã†ã‹ã®æƒ…å ±ã¯æ¶ˆã›ã­ãˆï¼ˆchoice,ã‚ˆ,ãï¼‰ã€‚
 
-–OnFavoritesReset_Execute
-FavoritedList	~
-_tmp	inop,i’Ç‰Á’PŒê‚Ì‘Síœ,FavoritedList_ForAvoidDuplicationjj
-i‚“•jiOkayWordsjAê—p‘‰Ë‚Ìó‘Ô‚ğ‰Šú‰»‚µ‚½‚¼B\xiPagination_Displayj
+ï¼ŠOnFavoritesReset_Execute
+ï¼„FavoritedList	~
+ï¼„_tmp	ï¼ˆnop,ï¼ˆè¿½åŠ å˜èªã®å…¨å‰Šé™¤,FavoritedList_ForAvoidDuplicationï¼‰ï¼‰
+ï¼ˆï½“æ™®ï¼‰ï¼ˆOkayWordsï¼‰ã€å°‚ç”¨æ›¸æ¶ã®çŠ¶æ…‹ã‚’åˆæœŸåŒ–ã—ãŸãã€‚\xï¼ˆPagination_Displayï¼‰
 
-–Pagination_EraseVar
-_ItemNum	
-_LastPage	
-_ItemList	
-_CurrentPage	
-_CurrentBookNumber	
-_CurenntBookSerial	
-_Pagination_ItemPerPage	
-”•Ï”íœ
+ï¼ŠPagination_EraseVar
+ï¼„_ItemNum	
+ï¼„_LastPage	
+ï¼„_ItemList	
+ï¼„_CurrentPage	
+ï¼„_CurrentBookNumber	
+ï¼„_CurenntBookSerial	
+ï¼„_Pagination_ItemPerPage	
+ï¼ƒå¤‰æ•°å‰Šé™¤
 
-—Pagination_ListItem
-\__q[OnChangeBookStatus_BookShelf,icall,ItemNumToTalkNum,iA0jj][iwhen,icount,iFavoritedListj,~icall,ItemNumToTalkNum,iA0jj~j>0,š,™j]\__q\__q[OnItemDisplay_Pagination,icall,ItemNumToTalkNum,iA0jj,0]icall,GetFirstFewLetters,icall,ItemNumToTalkNum,iA0jjj\__qiA1j
+ï¼ Pagination_ListItem
+\__q[OnChangeBookStatus_BookShelf,ï¼ˆcall,ItemNumToTalkNum,ï¼ˆA0ï¼‰ï¼‰][ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆcall,ItemNumToTalkNum,ï¼ˆA0ï¼‰ï¼‰~ï¼‰>0,â˜…,â˜†ï¼‰]\__q\__q[OnItemDisplay_Pagination,ï¼ˆcall,ItemNumToTalkNum,ï¼ˆA0ï¼‰ï¼‰,0]ï¼ˆcall,GetFirstFewLetters,ï¼ˆcall,ItemNumToTalkNum,ï¼ˆA0ï¼‰ï¼‰ï¼‰\__qï¼ˆA1ï¼‰
 
-—ItemNumToTalkNum
-iwhen,iA0j<=iƒg[ƒNa‚Ì”j,aiA0j,bicalc,iA0j-iƒg[ƒNa‚Ì”jjj
+ï¼ ItemNumToTalkNum
+ï¼ˆwhen,ï¼ˆA0ï¼‰<=ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,aï¼ˆA0ï¼‰,bï¼ˆcalc,ï¼ˆA0ï¼‰-ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰ï¼‰ï¼‰
 
-—GetFirstFewLetters
-icall¤ReplaceWaitCharacters¤isubstr¤icall¤RemoveTags¤iiA0jjj¤0¤iSingleItemLengthjjj..
+ï¼ GetFirstFewLetters
+ï¼ˆcallï½¤ReplaceWaitCharactersï½¤ï¼ˆsubstrï½¤ï¼ˆcallï½¤RemoveTagsï½¤ï¼ˆï¼ˆA0ï¼‰ï¼‰ï¼‰ï½¤0ï½¤ï¼ˆSingleItemLengthï¼‰ï¼‰ï¼‰..
 
-—SingleItemLength
-iwhen,icalc,(iCurrentBalloonValidLengthj/2-7)/2-1j==0,1,icalc,(iCurrentBalloonValidLengthj/2-7)/2-1jj
-”ƒg[ƒN‚Ì–`“ª‚Í‘SŠp‚Æ‚¢‚¤Œˆ‚ß‘Å‚¿‚ÅƒJƒEƒ“ƒg
+ï¼ SingleItemLength
+ï¼ˆwhen,ï¼ˆcalc,(ï¼ˆCurrentBalloonValidLengthï¼‰/2-7)/2-1ï¼‰==0,1,ï¼ˆcalc,(ï¼ˆCurrentBalloonValidLengthï¼‰/2-7)/2-1ï¼‰ï¼‰
+ï¼ƒãƒˆãƒ¼ã‚¯ã®å†’é ­ã¯å…¨è§’ã¨ã„ã†æ±ºã‚æ‰“ã¡ã§ã‚«ã‚¦ãƒ³ãƒˆ
 
-—RemoveTags
-inop¤iset¤_tmp¤iA0j
-jiset¤_tmp¤ierase¤i_tmpj¤\n[half]j
-jiset¤_tmp¤ierase¤i_tmpj¤\nj
-jiset¤_tmp¤ierase¤i_tmpj¤\0j
-jiset¤_tmp¤ierase¤i_tmpj¤\1j
-jiset¤_tmp¤ierase¤i_tmpj¤\s[0]j
-jiset¤_tmp¤ierase¤i_tmpj¤\s[10]j
-jiset¤_tmp¤ierase¤i_tmpj¤@j
-jji_tmpjiset,_tmp,j
+ï¼ RemoveTags
+ï¼ˆnopï½¤ï¼ˆsetï½¤_tmpï½¤ï¼ˆA0ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\n[half]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\nï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\0ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\1ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\s[0]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤\s[10]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆeraseï½¤ï¼ˆ_tmpï¼‰ï½¤ã€€ï¼‰
+ï¼‰ï¼‰ï¼ˆ_tmpï¼‰ï¼ˆset,_tmp,ï¼‰
 
-—ReplaceWaitCharacters
-inop¤iset¤_tmp¤iA0j
-jiset¤_tmp¤ireplace¤i_tmpj¤A¤\_u[0x3001]j
-jiset¤_tmp¤ireplace¤i_tmpj¤B¤\_u[0x3002]j
-jiset¤_tmp¤ireplace¤i_tmpj¤c¤\_u[0x2026]j
-jiset¤_tmp¤ireplace¤i_tmpj¤I¤\_u[0xff01]j
-jiset¤_tmp¤ireplace¤i_tmpj¤H¤\_u[0xff1f]j
-jji_tmpjiset,_tmp,j
+ï¼ ReplaceWaitCharacters
+ï¼ˆnopï½¤ï¼ˆsetï½¤_tmpï½¤ï¼ˆA0ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆreplaceï½¤ï¼ˆ_tmpï¼‰ï½¤ã€ï½¤\_u[0x3001]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆreplaceï½¤ï¼ˆ_tmpï¼‰ï½¤ã€‚ï½¤\_u[0x3002]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆreplaceï½¤ï¼ˆ_tmpï¼‰ï½¤â€¦ï½¤\_u[0x2026]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆreplaceï½¤ï¼ˆ_tmpï¼‰ï½¤ï¼ï½¤\_u[0xff01]ï¼‰
+ï¼‰ï¼ˆsetï½¤_tmpï½¤ï¼ˆreplaceï½¤ï¼ˆ_tmpï¼‰ï½¤ï¼Ÿï½¤\_u[0xff1f]ï¼‰
+ï¼‰ï¼‰ï¼ˆ_tmpï¼‰ï¼ˆset,_tmp,ï¼‰
 
-–OnItemDisplay_Pagination
-_CurrentBookNumber	iR0j
-_CurenntBookSerial	icalc,isubstr,i_CurrentBookNumberj,1jiwhen,iat,i_CurrentBookNumberj,0j!=a,+iƒg[ƒNa‚Ì”jjj
-Fiwhen,iPagination_Display_Navigation_Long_IsValidj==1,icall,OnItemDisplay_Pagination_Footer_Large,iR0j,0j,jiiR0jjiwhenlist,1==,(iPagination_Display_Navigation_Long_IsValidj==0),icall,OnItemDisplay_Pagination_Footer_Small,iR0j,lastj,j
+ï¼ŠOnItemDisplay_Pagination
+ï¼„_CurrentBookNumber	ï¼ˆR0ï¼‰
+ï¼„_CurenntBookSerial	ï¼ˆcalc,ï¼ˆsubstr,ï¼ˆ_CurrentBookNumberï¼‰,1ï¼‰ï¼ˆwhen,ï¼ˆat,ï¼ˆ_CurrentBookNumberï¼‰,0ï¼‰!=a,+ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰ï¼‰ï¼‰
+ï¼šï¼ˆwhen,ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==1,ï¼ˆcall,OnItemDisplay_Pagination_Footer_Large,ï¼ˆR0ï¼‰,0ï¼‰,ï¼‰ï¼ˆï¼ˆR0ï¼‰ï¼‰ï¼ˆwhenlist,1==,(ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==0),ï¼ˆcall,OnItemDisplay_Pagination_Footer_Small,ï¼ˆR0ï¼‰,lastï¼‰,ï¼‰
 
-—OnItemDisplay_Pagination_Footer_Large
-\0\_q\_l[0,icalc,iCurrentBalloonValidHeightj-iCurrentBalloonCharWidthj*4-2j]\f[align,right]icall,OnItemDisplay_Pagination_Footer_FavBtn,iA0j,iA1jj\nicall,Pagination_Detail_Navigation,iA0jj\_q\_l[0,0]
+ï¼ OnItemDisplay_Pagination_Footer_Large
+\0\_q\_l[0,ï¼ˆcalc,ï¼ˆCurrentBalloonValidHeightï¼‰-ï¼ˆCurrentBalloonCharWidthï¼‰*4-2ï¼‰]\f[align,right]ï¼ˆcall,OnItemDisplay_Pagination_Footer_FavBtn,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰ï¼‰\nï¼ˆcall,Pagination_Detail_Navigation,ï¼ˆA0ï¼‰ï¼‰\_q\_l[0,0]
 
-—OnItemDisplay_Pagination_Footer_Small
-\0\_q\n\f[align,right]icall,Pagination_Detail_Navigation,iA0jj\n[-200]icall,OnItemDisplay_Pagination_Footer_FavBtn,iA0j,iA1jj\_q
+ï¼ OnItemDisplay_Pagination_Footer_Small
+\0\_q\n\f[align,right]ï¼ˆcall,Pagination_Detail_Navigation,ï¼ˆA0ï¼‰ï¼‰\n[-200]ï¼ˆcall,OnItemDisplay_Pagination_Footer_FavBtn,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰ï¼‰\_q
 
-—OnItemDisplay_Pagination_Footer_FavBtn
-\f[align,right]\__q[OnChangeBookStatus_BookDetail,iA0j,iA1j][iwhen,icount,iFavoritedListj,~iA0j~j>0,š,™j]\__q
+ï¼ OnItemDisplay_Pagination_Footer_FavBtn
+\f[align,right]\__q[OnChangeBookStatus_BookDetail,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰][ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆA0ï¼‰~ï¼‰>0,â˜…,â˜†ï¼‰]\__q
 
-–OnPagination_DisplayReturn
-_CurrentPage	icalc,(i_CurenntBookSerialj-1)/i_Pagination_ItemPerPagej+1j
-„Pagination_Display
+ï¼ŠOnPagination_DisplayReturn
+ï¼„_CurrentPage	ï¼ˆcalc,(ï¼ˆ_CurenntBookSerialï¼‰-1)/ï¼ˆ_Pagination_ItemPerPageï¼‰+1ï¼‰
+ï¼Pagination_Display
 
-—Pagination_Detail_Navigation	iPagination_Display_Navigation_Long_IsValidj==1
-\f[align,center]icall,Pagination_Search_Back,iA0jj(icall,PagerCounter,i_CurenntBookSerialj,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjj)icall,Pagination_Search_Next,iA0jj\_l[,]\f[align,right]\__q[OnPagination_DisplayReturn,i_CurenntBookSerialj][–ß]\__q\__q[OnMenu_Close][•Â]\__q
+ï¼ Pagination_Detail_Navigation	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==1
+\f[align,center]ï¼ˆcall,Pagination_Search_Back,ï¼ˆA0ï¼‰ï¼‰(ï¼ˆcall,PagerCounter,ï¼ˆ_CurenntBookSerialï¼‰,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰)ï¼ˆcall,Pagination_Search_Next,ï¼ˆA0ï¼‰ï¼‰\_l[,]\f[align,right]\__q[OnPagination_DisplayReturn,ï¼ˆ_CurenntBookSerialï¼‰][æˆ»]\__q\__q[OnMenu_Close][é–‰]\__q
 
-—Pagination_Detail_Navigation	iPagination_Display_Navigation_Long_IsValidj==0
-\f[align,right]icall,Pagination_Search_Back,iA0jj icall,PagerCounter,i_CurenntBookSerialj,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjj icall,Pagination_Search_Next,iA0jj\n\__q[OnPagination_DisplayReturn,i_CurenntBookSerialj]–ß\__q/\__q[OnMenu_Close]•Â\__q
+ï¼ Pagination_Detail_Navigation	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==0
+\f[align,right]ï¼ˆcall,Pagination_Search_Back,ï¼ˆA0ï¼‰ï¼‰ ï¼ˆcall,PagerCounter,ï¼ˆ_CurenntBookSerialï¼‰,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰ ï¼ˆcall,Pagination_Search_Next,ï¼ˆA0ï¼‰ï¼‰\n\__q[OnPagination_DisplayReturn,ï¼ˆ_CurenntBookSerialï¼‰]æˆ»\__q/\__q[OnMenu_Close]é–‰\__q
 
-—PagerCounter	iCurrentBalloonValidLengthj>=22
-isprintf,% ilength,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjjd/% ilength,icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjjd,iA0j,iA1jj
+ï¼ PagerCounter	ï¼ˆCurrentBalloonValidLengthï¼‰>=22
+ï¼ˆsprintf,% ï¼ˆlength,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰d/% ï¼ˆlength,ï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰d,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰ï¼‰
 
-—PagerCounter	iCurrentBalloonValidLengthj<22
-iA0j/iA1j
+ï¼ PagerCounter	ï¼ˆCurrentBalloonValidLengthï¼‰<22
+ï¼ˆA0ï¼‰/ï¼ˆA1ï¼‰
 
-—Pagination_Search_Back	iPagination_Display_Navigation_Long_IsValidj==1
-\__q[OnItemDisplay_Pagination,iwhenlist,iA0j,==a1,biƒg[ƒNb‚Ì”j,==b1,aiƒg[ƒNa‚Ì”j,iat,iA0j,0jicalc,isubstr,iA0j,1j-1jj,0][ƒÓƒ]\__q
+ï¼ Pagination_Search_Back	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==1
+\__q[OnItemDisplay_Pagination,ï¼ˆwhenlist,ï¼ˆA0ï¼‰,==a1,bï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰,==b1,aï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,ï¼ˆat,ï¼ˆA0ï¼‰,0ï¼‰ï¼ˆcalc,ï¼ˆsubstr,ï¼ˆA0ï¼‰,1ï¼‰-1ï¼‰ï¼‰,0][Ï†ï¼œ]\__q
 
-—Pagination_Search_Back	iPagination_Display_Navigation_Long_IsValidj==0
-\__q[OnItemDisplay_Pagination,iwhenlist,iA0j,==a1,biƒg[ƒNb‚Ì”j,==b1,aiƒg[ƒNa‚Ì”j,iat,iA0j,0jicalc,isubstr,iA0j,1j-1jj,0]ƒÓ<\__q
+ï¼ Pagination_Search_Back	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==0
+\__q[OnItemDisplay_Pagination,ï¼ˆwhenlist,ï¼ˆA0ï¼‰,==a1,bï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰,==b1,aï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,ï¼ˆat,ï¼ˆA0ï¼‰,0ï¼‰ï¼ˆcalc,ï¼ˆsubstr,ï¼ˆA0ï¼‰,1ï¼‰-1ï¼‰ï¼‰,0]Ï†<\__q
 
-—Pagination_Search_Next	iPagination_Display_Navigation_Long_IsValidj==1
-\__q[OnItemDisplay_Pagination,iwhenlist,iA0j,==aiƒg[ƒNa‚Ì”j,b1,==biƒg[ƒNb‚Ì”j,a1,iat,iA0j,0jicalc,isubstr,iA0j,1j+1jj,0][ƒÓ„]\__q
+ï¼ Pagination_Search_Next	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==1
+\__q[OnItemDisplay_Pagination,ï¼ˆwhenlist,ï¼ˆA0ï¼‰,==aï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,b1,==bï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰,a1,ï¼ˆat,ï¼ˆA0ï¼‰,0ï¼‰ï¼ˆcalc,ï¼ˆsubstr,ï¼ˆA0ï¼‰,1ï¼‰+1ï¼‰ï¼‰,0][Ï†ï¼]\__q
 
-—Pagination_Search_Next	iPagination_Display_Navigation_Long_IsValidj==0
-\__q[OnItemDisplay_Pagination,iwhenlist,iA0j,==aiƒg[ƒNa‚Ì”j,b1,==biƒg[ƒNb‚Ì”j,a1,iat,iA0j,0jicalc,isubstr,iA0j,1j+1jj,0]ƒÓ>\__q
+ï¼ Pagination_Search_Next	ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==0
+\__q[OnItemDisplay_Pagination,ï¼ˆwhenlist,ï¼ˆA0ï¼‰,==aï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,b1,==bï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰,a1,ï¼ˆat,ï¼ˆA0ï¼‰,0ï¼‰ï¼ˆcalc,ï¼ˆsubstr,ï¼ˆA0ï¼‰,1ï¼‰+1ï¼‰ï¼‰,0]Ï†>\__q
 
-–OnChangeBookStatus_BookDetail
-_tmp	inop,iwhen,icount,iFavoritedListj,~iR0j~j==0,iset,FavoritedList,iFavoritedListjiR0j~ji’PŒê‚Ì’Ç‰Á,FavoritedList_ForAvoidDuplication,iR0jj,iset,FavoritedList,ierase,iFavoritedListj,iR0j~jji’Ç‰Á’PŒê‚Ìíœ,FavoritedList_ForAvoidDuplication,iR0jjjj
-ƒXƒNƒŠƒvƒg‚Ìˆê”Ô“ª	\C
-FiwhenAiR1j==0A\c[line,1,0]iLineBreakToEnd_Bodyj\n[-100]A\c[line,1]iwhenAiPagination_Display_Navigation_Long_IsValidj==0A\n[-200]AiLineBreakToEnd_Bodyj\n[-100]jj\_qicall,OnItemDisplay_Pagination_Footer_FavBtn,iR0j,lastj\_q
-„OnChangeBookStatus_FirstPurchase	icount,iPurchasedListj,~iR0j~j==0
+ï¼ŠOnChangeBookStatus_BookDetail
+ï¼„_tmp	ï¼ˆnop,ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0,ï¼ˆset,FavoritedList,ï¼ˆFavoritedListï¼‰ï¼ˆR0ï¼‰~ï¼‰ï¼ˆå˜èªã®è¿½åŠ ,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰,ï¼ˆset,FavoritedList,ï¼ˆerase,ï¼ˆFavoritedListï¼‰,ï¼ˆR0ï¼‰~ï¼‰ï¼‰ï¼ˆè¿½åŠ å˜èªã®å‰Šé™¤,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰ï¼‰ï¼‰
+ï¼„ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ä¸€ç•ªé ­	\C
+ï¼šï¼ˆwhenã€ï¼ˆR1ï¼‰==0ã€\c[line,1,0]ï¼ˆLineBreakToEnd_Bodyï¼‰\n[-100]ã€\c[line,1]ï¼ˆwhenã€ï¼ˆPagination_Display_Navigation_Long_IsValidï¼‰==0ã€\n[-200]ã€ï¼ˆLineBreakToEnd_Bodyï¼‰\n[-100]ï¼‰ï¼‰\_qï¼ˆcall,OnItemDisplay_Pagination_Footer_FavBtn,ï¼ˆR0ï¼‰,lastï¼‰\_q
+ï¼OnChangeBookStatus_FirstPurchase	ï¼ˆcount,ï¼ˆPurchasedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0
 
-–OnChangeBookStatus_BookShelf
-_tmp	inop,iwhen,icount,iFavoritedListj,~iR0j~j==0,iset,FavoritedList,iFavoritedListjiR0j~ji’PŒê‚Ì’Ç‰Á,FavoritedList_ForAvoidDuplication,iR0jj,iset,FavoritedList,ierase,iFavoritedListj,iR0j~jji’Ç‰Á’PŒê‚Ìíœ,FavoritedList_ForAvoidDuplication,iR0jjjj
-FiPagination_Displayj
-„OnChangeBookStatus_FirstPurchase	icount,iPurchasedListj,~iR0j~j==0
-”ƒŠƒXƒg‘S‘Ì‚ğÄ•`‰æ‚µ‚È‚¢‚ÆoŒ»‡‚ª‚ß‚¿‚á‚­‚¿‚á‚É‚È‚é
-”oŒ»‡‚Ì”cˆ¬‚à–³—‚Å‚Í‚È‚¢‚Æv‚¤‚ªA—¢X‚Å‚â‚è‚½‚­‚È‚¢
+ï¼ŠOnChangeBookStatus_BookShelf
+ï¼„_tmp	ï¼ˆnop,ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0,ï¼ˆset,FavoritedList,ï¼ˆFavoritedListï¼‰ï¼ˆR0ï¼‰~ï¼‰ï¼ˆå˜èªã®è¿½åŠ ,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰,ï¼ˆset,FavoritedList,ï¼ˆerase,ï¼ˆFavoritedListï¼‰,ï¼ˆR0ï¼‰~ï¼‰ï¼‰ï¼ˆè¿½åŠ å˜èªã®å‰Šé™¤,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰ï¼‰ï¼‰
+ï¼šï¼ˆPagination_Displayï¼‰
+ï¼OnChangeBookStatus_FirstPurchase	ï¼ˆcount,ï¼ˆPurchasedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0
+ï¼ƒãƒªã‚¹ãƒˆå…¨ä½“ã‚’å†æç”»ã—ãªã„ã¨å‡ºç¾é †ãŒã‚ã¡ã‚ƒãã¡ã‚ƒã«ãªã‚‹
+ï¼ƒå‡ºç¾é †ã®æŠŠæ¡ã‚‚ç„¡ç†ã§ã¯ãªã„ã¨æ€ã†ãŒã€é‡Œã€…ã§ã‚„ã‚ŠãŸããªã„
 
-–OnPagination_ReturnToMenu
-„OnMenu_AboutBookShelf
+ï¼ŠOnPagination_ReturnToMenu
+ï¼OnMenu_AboutBookShelf
 
-—OnPagination_ReturnToMenu_tooltip
-ƒƒjƒ…[‚Ö–ß‚é
+ï¼ OnPagination_ReturnToMenu_tooltip
+ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã¸æˆ»ã‚‹
 
-—OnFavoritesReset_tooltip
-¯‚Ìó‘Ô‚ğ‰Šú‰»‚·‚é
+ï¼ OnFavoritesReset_tooltip
+æ˜Ÿã®çŠ¶æ…‹ã‚’åˆæœŸåŒ–ã™ã‚‹
 
 

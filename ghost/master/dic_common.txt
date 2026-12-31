@@ -1,291 +1,291 @@
-”@ˆÈ‰ºŠJ”­Œn‚Ì”õ–Y
+ï¼ƒã€€ä»¥ä¸‹é–‹ç™ºç³»ã®å‚™å¿˜
 
-”@Q. ‚È‚ñ‚Å–{”„‚è‚ð‚P‚É•\Ž¦‚µ‚Ä‚é‚ÌH
-”@A. SSPƒfƒtƒHƒ‹ƒg{Šî€‚Ìƒoƒ‹[ƒ“‚O”Ô‚ðŽg‚¤‘z’è‚ÅA
-”@–{‚ðƒfƒJ‚ßA–{”„‚è‚ð¬‚³‚ß‚É‚µ‚½‚©‚Á‚½‚ñ‚Å‚·‚æ
+ï¼ƒã€€Q. ãªã‚“ã§æœ¬å£²ã‚Šã‚’ï¿¥ï¼‘ã«è¡¨ç¤ºã—ã¦ã‚‹ã®ï¼Ÿ
+ï¼ƒã€€A. SSPãƒ‡ãƒ•ã‚©ãƒ«ãƒˆï¼‹åŸºæº–ã®ãƒãƒ«ãƒ¼ãƒ³ï¼ç•ªã‚’ä½¿ã†æƒ³å®šã§ã€
+ï¼ƒã€€æœ¬ã‚’ãƒ‡ã‚«ã‚ã€æœ¬å£²ã‚Šã‚’å°ã•ã‚ã«ã—ãŸã‹ã£ãŸã‚“ã§ã™ã‚ˆ
 
-”@IH@‚â@II@‚È‚ÇAŠ´’Q•„‚ª˜A‘±‚·‚éê‡‚Í
-”@––”ö‚É‚Ì‚ÝƒEƒFƒCƒg‚ðŠš‚Ü‚¹‚Ä‚Ù‚µ‚¢‚Ì‚ÅA@ƒÓIH@‚È‚Ç‚Æ‚·‚é
-”@iƒEƒFƒCƒg‚ðŠš‚Ü‚¹‚Ä‚¢‚é•¶Žš‚ð–Y‚ê‚½‚çAreplace_after.txt‚àŠm”F‚·‚é‚±‚Æj
+ï¼ƒã€€ï¼ï¼Ÿã€€ã‚„ã€€ï¼ï¼ã€€ãªã©ã€æ„Ÿå˜†ç¬¦ãŒé€£ç¶šã™ã‚‹å ´åˆã¯
+ï¼ƒã€€æœ«å°¾ã«ã®ã¿ã‚¦ã‚§ã‚¤ãƒˆã‚’å™›ã¾ã›ã¦ã»ã—ã„ã®ã§ã€ã€€Ï†ï¼ï¼Ÿã€€ãªã©ã¨ã™ã‚‹
+ï¼ƒã€€ï¼ˆã‚¦ã‚§ã‚¤ãƒˆã‚’å™›ã¾ã›ã¦ã„ã‚‹æ–‡å­—ã‚’å¿˜ã‚ŒãŸã‚‰ã€replace_after.txtã‚‚ç¢ºèªã™ã‚‹ã“ã¨ï¼‰
 
-”@‚Ü‚½A‚»‚à‚»‚àƒEƒFƒCƒg‚ðŠš‚Ü‚¹‚½‚­‚È‚¢‚ªAƒÓ‚ÌŽg—p‚Å‚Í‚¤‚Ü‚­‚¢‚©‚È‚¢A‚Æ‚¢‚¤ê‡
-”@dic_pagenation.txt‚Ì—ReplaceWaitCharacters‚ðŽQÆ‚·‚é‚±‚Æ
-”@—v‚Í“¯‚¶•¶Žš‚ðƒ†ƒjƒR[ƒh‚Å‹Lq‚µ‚Ä‚¢‚é@‚Í‚¸
-
-
-—‚“•
-i‚P‚Oj
-i‚P‚Sj
-i‚P‚Vj
-i‚P‚Wj
-i‚P‚Xj
-”•’Ê‚Á‚Û‚¢•\î
-
-—‚“Î
-i‚P‚Tj
-i‚P‚Uj
-”Î‚Á‚Ä‚¢‚é•\î
-
-—‚““{
-i‚P‚Qj
-i‚P‚Rj
-i‚P‚Vj
-”“{‚Á‚Ä‚¢‚é•\î
-
-—‚“ˆ£
-i‚P‚Pj
-i‚P‚Uj
-”ˆ£‚µ‚¢•\î
+ï¼ƒã€€ã¾ãŸã€ãã‚‚ãã‚‚ã‚¦ã‚§ã‚¤ãƒˆã‚’å™›ã¾ã›ãŸããªã„ãŒã€Ï†ã®ä½¿ç”¨ã§ã¯ã†ã¾ãã„ã‹ãªã„ã€ã¨ã„ã†å ´åˆ
+ï¼ƒã€€dic_pagenation.txtã®ï¼ ReplaceWaitCharactersã‚’å‚ç…§ã™ã‚‹ã“ã¨
+ï¼ƒã€€è¦ã¯åŒã˜æ–‡å­—ã‚’ãƒ¦ãƒ‹ã‚³ãƒ¼ãƒ‰ã§è¨˜è¿°ã—ã¦ã„ã‚‹ã€€ã¯ãš
 
 
+ï¼ ï½“æ™®
+ï¼ˆï¼‘ï¼ï¼‰
+ï¼ˆï¼‘ï¼”ï¼‰
+ï¼ˆï¼‘ï¼—ï¼‰
+ï¼ˆï¼‘ï¼˜ï¼‰
+ï¼ˆï¼‘ï¼™ï¼‰
+ï¼ƒæ™®é€šã£ã½ã„è¡¨æƒ…
 
-—LineBreakToEnd
-iwhenAiCurrentBalloonValidLinesj>=iA0jAiLineBreakToEnd_BodyjA\nj
-”‰º’[‚ÉƒJ[ƒ\ƒ‹ˆÊ’u‚ðˆÚ“®‚³‚¹‚½‚¢‚ªAƒXƒNƒ[ƒ‹‚ª”­¶‚·‚é‚Å‚ ‚ë‚¤ê‡‚Í•’Ê‚É‰üs‚·‚é
-”ƒ}[ƒJ[‚Ì‚‚³‚ª•¶Žš‚æ‚è‘å‚«‚¢‚ÆƒXƒNƒ[ƒ‹”­¶‚ª‰ñ”ð‚Å‚«‚È‚¢
+ï¼ ï½“ç¬‘
+ï¼ˆï¼‘ï¼•ï¼‰
+ï¼ˆï¼‘ï¼–ï¼‰
+ï¼ƒç¬‘ã£ã¦ã„ã‚‹è¡¨æƒ…
 
-—LineBreakToEnd_Body
-\_l[0,iCurrentBalloonValidHeightj]\_l[,@-1em]
-”ƒJ[ƒ\ƒ‹ˆÊ’u‚ð‰º’[‚ÖˆÚ“®‚³‚¹‚é
-””»’è‚ð”ò‚Î‚·ê‡‚Í‚±‚Á‚¿
+ï¼ ï½“æ€’
+ï¼ˆï¼‘ï¼’ï¼‰
+ï¼ˆï¼‘ï¼“ï¼‰
+ï¼ˆï¼‘ï¼—ï¼‰
+ï¼ƒæ€’ã£ã¦ã„ã‚‹è¡¨æƒ…
+
+ï¼ ï½“å“€
+ï¼ˆï¼‘ï¼‘ï¼‰
+ï¼ˆï¼‘ï¼–ï¼‰
+ï¼ƒå“€ã—ã„è¡¨æƒ…
 
 
 
-—IsBalloonLarge
-iwhen,iCurrentBalloonValidLengthj>18&&iCurrentBalloonValidLinesj>7,1,0j
-”ƒoƒ‹[ƒ“‚ª‘å‚«‚¢‚©‚Ç‚¤‚©
-””’l‚ÍƒAƒoƒEƒg
+ï¼ LineBreakToEnd
+ï¼ˆwhenã€ï¼ˆCurrentBalloonValidLinesï¼‰>=ï¼ˆA0ï¼‰ã€ï¼ˆLineBreakToEnd_Bodyï¼‰ã€\nï¼‰
+ï¼ƒä¸‹ç«¯ã«ã‚«ãƒ¼ã‚½ãƒ«ä½ç½®ã‚’ç§»å‹•ã•ã›ãŸã„ãŒã€ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ãŒç™ºç”Ÿã™ã‚‹ã§ã‚ã‚ã†å ´åˆã¯æ™®é€šã«æ”¹è¡Œã™ã‚‹
+ï¼ƒãƒžãƒ¼ã‚«ãƒ¼ã®é«˜ã•ãŒæ–‡å­—ã‚ˆã‚Šå¤§ãã„ã¨ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ç™ºç”ŸãŒå›žé¿ã§ããªã„
+
+ï¼ LineBreakToEnd_Body
+\_l[0,ï¼ˆCurrentBalloonValidHeightï¼‰]\_l[,@-1em]
+ï¼ƒã‚«ãƒ¼ã‚½ãƒ«ä½ç½®ã‚’ä¸‹ç«¯ã¸ç§»å‹•ã•ã›ã‚‹
+ï¼ƒåˆ¤å®šã‚’é£›ã°ã™å ´åˆã¯ã“ã£ã¡
 
 
 
-–OnTalk
-„i‚q‚Pj	i‚q‚Oj
-RecentTalkNumber	iwhen,i•Ï”u_CurrentTalkNumberv‚Ì‘¶Ýj==1,iRecentTalkNumberji_CurrentTalkNumberj~,iRecentTalkNumberjj
-„OnTalk_New	iMode_RandomTalkj==V‹K
-„OnTalk_Favorited	iMode_RandomTalkj==‘‰Ë
-_AvoidDuplicationTryCount	0
-„OnTalk_All_AvoidDuplication
-”‘O‚Ìƒg[ƒN”Ô†‚ð•Û‘¶‚·‚é
-
-–OnTalk_All_AvoidDuplication
-_CurrentTalkNumber	i—”1`icalc,iƒg[ƒNa‚Ì”j+iƒg[ƒNb‚Ì”jjj
-_CurrentTalkNumber	iwhen,i_CurrentTalkNumberj<=iƒg[ƒNa‚Ì”j,ai_CurrentTalkNumberj,bicalc,i_CurrentTalkNumberj-iƒg[ƒNa‚Ì”jjj
-_AvoidDuplicationTryCounti_AvoidDuplicationTryCountj+1
-„OnTalk_All_Looped100Over	i_AvoidDuplicationTryCountj>99
-„OnTalk_All_AvoidDuplication	icount,iRecentTalkNumberj,~i_CurrentTalkNumberj~j>0
-„OnTalk_Execute
-”ƒg[ƒNŒQA‚ÆB‚ðŒÂ”‚É‰ž‚¶‚½Šm—¦‚Åo‚µ‚½‚¢
-”‚È‚é‚×‚­d•¡‚ð‰ñ”ð‚·‚é
-”100‰ñƒ‹[ƒv‚µ‚Ä‚à‚¾‚ß‚¾‚Á‚½‚ç’ú‚ß‚é
-
-–OnTalk_All_Looped100Over
-RecentTalkNumber	~
-„OnTalk_Execute
-”100‰ñ(ˆÈã)ƒ‹[ƒv‚µ‚½‚Ì‚Å’ú‚ß‚é
-”ƒg[ƒN—š—ð‚ðƒŠƒZƒbƒg‚µ‚Ä‚¨‚­
-”’¼‘O‚Ìƒg[ƒN‚Æ”í‚é‰Â”\«‚ð”rœ‚Å‚«‚Ä‚¢‚È‚¢iƒg[ƒN‘”45‚Å2.2“‚®‚ç‚¢‚ÌŠm—¦j
-
-–OnTalk_Execute
-FiwhenAiIsBalloonLargej==1Aicall,FavoriteButton_RandomTalk,i_CurrentTalkNumberj,0jjii_CurrentTalkNumberjjiwhenAiIsBalloonLargej==0Aicall,FavoriteButton_RandomTalk,i_CurrentTalkNumberj,lastjj
-”ƒg[ƒNŽÀs•”
-
-–OnTalk_New
-„OnTalk_New_NotFound	i’PŒêŒQuLatestTalkListv‚Ì”j==0
-_CurrentTalkNumber	iLatestTalkListj
-„OnTalk_Execute
-”V‹K‚Ì–{‚ðƒg[ƒN
-
-–OnTalk_New_NotFound
-Mode_RandomTalk	‘S‚Ä
-i‚“ˆ£j¡‚ÍAV‹K“ü‰×‚Ì–{‚Í–³‚¢B‚·‚Ü‚ñ‚ÈB
-‘S‚Ä‚Ì–{‚Ìº‚ª•·‚±‚¦‚é‚æ‚¤‚É•ÏX‚µ‚Ä‚¨‚­B
-”V‹Kƒg[ƒN‚ª–³‚¢ê‡
-
-–OnTalk_Favorited
-„OnTalk_Favorited_NotFound	i’PŒêŒQuFavoritedList_ForAvoidDuplicationv‚Ì”j==0
-_CurrentTalkNumber	iFavoritedList_ForAvoidDuplicationj
-„OnTalk_Execute
-”‘‰Ë‚É‚ ‚é–{‚ðƒg[ƒN
-
-–OnTalk_Favorited_NotFound
-Mode_RandomTalk	‘S‚Ä
-i‚“ˆ£j‘‰Ë‚Éˆêû‚à–{‚ª–³‚¦‚¼B
-–{‚ð•À‚×•Ï‚¦‚½‚¢Žž‚ÍA‚»‚Ì–{‚Ìº‚ª•·‚±‚¦‚½Žž‚©A
-‘‰Ë‚Ì”w•\Ž†‚ðŒ©‚È‚ª‚çA‚±‚¤cc¯‚É”O‚¶‚Ä‚­‚êB
-‚Ð‚Æ‚Ü‚¸A‘S‚Ä‚Ì–{‚Ìº‚ª•·‚±‚¦‚é‚æ‚¤‚É•ÏX‚µ‚½B
-”‘‰Ë‚É‚Ð‚Æ‚Â‚à‚È‚¢ê‡
-”Ý’è•ÏXŒã‚Éƒg[ƒN‚©‚ç‚¨‹C‚É“ü‚èó‘Ô‚ð•ÏX‚Å‚«‚é‚Ì‚Å‚±‚¤‚¢‚¤ŽÀ‘•‚ð‚µ‚Ä‚¢‚é
-”ìŽÒ‚Íul·‚µŽw‚É—Í‚ð“ü‚ê‚ëiLƒ{ƒ^ƒ“‚ð‰Ÿ‚¹jv‚È‚Ç‚ÌŒ¾‚¢‰ñ‚µ‚ª‘åD‚«
+ï¼ IsBalloonLarge
+ï¼ˆwhen,ï¼ˆCurrentBalloonValidLengthï¼‰>18&&ï¼ˆCurrentBalloonValidLinesï¼‰>7,1,0ï¼‰
+ï¼ƒãƒãƒ«ãƒ¼ãƒ³ãŒå¤§ãã„ã‹ã©ã†ã‹
+ï¼ƒæ•°å€¤ã¯ã‚¢ãƒã‚¦ãƒˆ
 
 
 
-—FavoriteButton_RandomTalk	iIsBalloonLargej==1
-\0\_q\_l[0,0]\n[icalc,icalc,iCurrentBalloonValidLinesj-1j*100j]\f[align,right]\_a[OnChangeBookStatus,iA0j,iA1j][iwhen,icount,iFavoritedListj,~iA0j~j>0,š,™j]\_a\_q\_l[0,0]
-”’Z•¶Œn‚È‚Ì‚Å‰E‰º‚Ü‚Å‚Ý‚Á‚¿‚è•¶Žš‚ª‹l‚Ü‚é‚±‚Æ‚Í­‚È‚¢A‘½•ª
+ï¼ŠOnTalk
+ï¼žï¼ˆï¼²ï¼‘ï¼‰	ï¼ˆï¼²ï¼ï¼‰
+ï¼„RecentTalkNumber	ï¼ˆwhen,ï¼ˆå¤‰æ•°ã€Œ_CurrentTalkNumberã€ã®å­˜åœ¨ï¼‰==1,ï¼ˆRecentTalkNumberï¼‰ï¼ˆ_CurrentTalkNumberï¼‰~,ï¼ˆRecentTalkNumberï¼‰ï¼‰
+ï¼žOnTalk_New	ï¼ˆMode_RandomTalkï¼‰==æ–°è¦
+ï¼žOnTalk_Favorited	ï¼ˆMode_RandomTalkï¼‰==æ›¸æž¶
+ï¼„_AvoidDuplicationTryCount	0
+ï¼žOnTalk_All_AvoidDuplication
+ï¼ƒå‰ã®ãƒˆãƒ¼ã‚¯ç•ªå·ã‚’ä¿å­˜ã™ã‚‹
 
-—FavoriteButton_RandomTalk	iIsBalloonLargej==0
-\0\_q\f[align,right]\_a[OnChangeBookStatus,iA0j,iA1j][iwhen,icount,iFavoritedListj,~iA0j~j>0,š,™j]\_a\_q
+ï¼ŠOnTalk_All_AvoidDuplication
+ï¼„_CurrentTalkNumber	ï¼ˆä¹±æ•°1ï½žï¼ˆcalc,ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰+ï¼ˆãƒˆãƒ¼ã‚¯bã®æ•°ï¼‰ï¼‰ï¼‰
+ï¼„_CurrentTalkNumber	ï¼ˆwhen,ï¼ˆ_CurrentTalkNumberï¼‰<=ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰,aï¼ˆ_CurrentTalkNumberï¼‰,bï¼ˆcalc,ï¼ˆ_CurrentTalkNumberï¼‰-ï¼ˆãƒˆãƒ¼ã‚¯aã®æ•°ï¼‰ï¼‰ï¼‰
+ï¼„_AvoidDuplicationTryCountï¼ï¼ˆ_AvoidDuplicationTryCountï¼‰+1
+ï¼žOnTalk_All_Looped100Over	ï¼ˆ_AvoidDuplicationTryCountï¼‰>99
+ï¼žOnTalk_All_AvoidDuplication	ï¼ˆcount,ï¼ˆRecentTalkNumberï¼‰,~ï¼ˆ_CurrentTalkNumberï¼‰~ï¼‰>0
+ï¼žOnTalk_Execute
+ï¼ƒãƒˆãƒ¼ã‚¯ç¾¤Aã¨Bã‚’å€‹æ•°ã«å¿œã˜ãŸç¢ºçŽ‡ã§å‡ºã—ãŸã„
+ï¼ƒãªã‚‹ã¹ãé‡è¤‡ã‚’å›žé¿ã™ã‚‹
+ï¼ƒ100å›žãƒ«ãƒ¼ãƒ—ã—ã¦ã‚‚ã ã‚ã ã£ãŸã‚‰è«¦ã‚ã‚‹
+
+ï¼ŠOnTalk_All_Looped100Over
+ï¼„RecentTalkNumber	~
+ï¼žOnTalk_Execute
+ï¼ƒ100å›ž(ä»¥ä¸Š)ãƒ«ãƒ¼ãƒ—ã—ãŸã®ã§è«¦ã‚ã‚‹
+ï¼ƒãƒˆãƒ¼ã‚¯å±¥æ­´ã‚’ãƒªã‚»ãƒƒãƒˆã—ã¦ãŠã
+ï¼ƒç›´å‰ã®ãƒˆãƒ¼ã‚¯ã¨è¢«ã‚‹å¯èƒ½æ€§ã‚’æŽ’é™¤ã§ãã¦ã„ãªã„ï¼ˆãƒˆãƒ¼ã‚¯ç·æ•°45ã§2.2ï¼…ãã‚‰ã„ã®ç¢ºçŽ‡ï¼‰
+
+ï¼ŠOnTalk_Execute
+ï¼šï¼ˆwhenã€ï¼ˆIsBalloonLargeï¼‰==1ã€ï¼ˆcall,FavoriteButton_RandomTalk,ï¼ˆ_CurrentTalkNumberï¼‰,0ï¼‰ï¼‰ï¼ˆï¼ˆ_CurrentTalkNumberï¼‰ï¼‰ï¼ˆwhenã€ï¼ˆIsBalloonLargeï¼‰==0ã€ï¼ˆcall,FavoriteButton_RandomTalk,ï¼ˆ_CurrentTalkNumberï¼‰,lastï¼‰ï¼‰
+ï¼ƒãƒˆãƒ¼ã‚¯å®Ÿè¡Œéƒ¨
+
+ï¼ŠOnTalk_New
+ï¼žOnTalk_New_NotFound	ï¼ˆå˜èªžç¾¤ã€ŒLatestTalkListã€ã®æ•°ï¼‰==0
+ï¼„_CurrentTalkNumber	ï¼ˆLatestTalkListï¼‰
+ï¼žOnTalk_Execute
+ï¼ƒæ–°è¦ã®æœ¬ã‚’ãƒˆãƒ¼ã‚¯
+
+ï¼ŠOnTalk_New_NotFound
+ï¼„Mode_RandomTalk	å…¨ã¦
+ï¼ˆï½“å“€ï¼‰ä»Šã¯ã€æ–°è¦å…¥è·ã®æœ¬ã¯ç„¡ã„ã€‚ã™ã¾ã‚“ãªã€‚
+å…¨ã¦ã®æœ¬ã®å£°ãŒèžã“ãˆã‚‹ã‚ˆã†ã«å¤‰æ›´ã—ã¦ãŠãã€‚
+ï¼ƒæ–°è¦ãƒˆãƒ¼ã‚¯ãŒç„¡ã„å ´åˆ
+
+ï¼ŠOnTalk_Favorited
+ï¼žOnTalk_Favorited_NotFound	ï¼ˆå˜èªžç¾¤ã€ŒFavoritedList_ForAvoidDuplicationã€ã®æ•°ï¼‰==0
+ï¼„_CurrentTalkNumber	ï¼ˆFavoritedList_ForAvoidDuplicationï¼‰
+ï¼žOnTalk_Execute
+ï¼ƒæ›¸æž¶ã«ã‚ã‚‹æœ¬ã‚’ãƒˆãƒ¼ã‚¯
+
+ï¼ŠOnTalk_Favorited_NotFound
+ï¼„Mode_RandomTalk	å…¨ã¦
+ï¼ˆï½“å“€ï¼‰æ›¸æž¶ã«ä¸€å†Šã‚‚æœ¬ãŒç„¡ãˆãžã€‚
+æœ¬ã‚’ä¸¦ã¹å¤‰ãˆãŸã„æ™‚ã¯ã€ãã®æœ¬ã®å£°ãŒèžã“ãˆãŸæ™‚ã‹ã€
+æ›¸æž¶ã®èƒŒè¡¨ç´™ã‚’è¦‹ãªãŒã‚‰ã€ã“ã†â€¦â€¦æ˜Ÿã«å¿µã˜ã¦ãã‚Œã€‚
+ã²ã¨ã¾ãšã€å…¨ã¦ã®æœ¬ã®å£°ãŒèžã“ãˆã‚‹ã‚ˆã†ã«å¤‰æ›´ã—ãŸã€‚
+ï¼ƒæ›¸æž¶ã«ã²ã¨ã¤ã‚‚ãªã„å ´åˆ
+ï¼ƒè¨­å®šå¤‰æ›´å¾Œã«ãƒˆãƒ¼ã‚¯ã‹ã‚‰ãŠæ°—ã«å…¥ã‚ŠçŠ¶æ…‹ã‚’å¤‰æ›´ã§ãã‚‹ã®ã§ã“ã†ã„ã†å®Ÿè£…ã‚’ã—ã¦ã„ã‚‹
+ï¼ƒä½œè€…ã¯ã€Œäººå·®ã—æŒ‡ã«åŠ›ã‚’å…¥ã‚Œã‚ï¼ˆLãƒœã‚¿ãƒ³ã‚’æŠ¼ã›ï¼‰ã€ãªã©ã®è¨€ã„å›žã—ãŒå¤§å¥½ã
 
 
 
-–OnChangeBookStatus
-ƒXƒNƒŠƒvƒg‚Ìˆê”Ô“ª	\C
-_tmp	inop,iwhen,icount,iFavoritedListj,~iR0j~j==0,iset,FavoritedList,iFavoritedListjiR0j~ji’PŒê‚Ì’Ç‰Á,FavoritedList_ForAvoidDuplication,iR0jj,iset,FavoritedList,ierase,iFavoritedListj,iR0j~jji’Ç‰Á’PŒê‚Ìíœ,FavoritedList_ForAvoidDuplication,iR0jjjj
-F\_qiwhenAiR1j==0A\c[line,1,0]A\c[line,1]\njicall,FavoriteButton_RandomTalk,iR0j,lastj\_q
-„OnChangeBookStatus_FirstPurchase	icount,iPurchasedListj,~iR0j~j==0
-”uFavoritedListv‚Í‘¶Ý”»’è—p
-”uFavoritedList_ForAvoidDuplicationv‚Íd•¡‰ñ”ð—p
+ï¼ FavoriteButton_RandomTalk	ï¼ˆIsBalloonLargeï¼‰==1
+\0\_q\_l[0,0]\n[ï¼ˆcalc,ï¼ˆcalc,ï¼ˆCurrentBalloonValidLinesï¼‰-1ï¼‰*100ï¼‰]\f[align,right]\_a[OnChangeBookStatus,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰][ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆA0ï¼‰~ï¼‰>0,â˜…,â˜†ï¼‰]\_a\_q\_l[0,0]
+ï¼ƒçŸ­æ–‡ç³»ãªã®ã§å³ä¸‹ã¾ã§ã¿ã£ã¡ã‚Šæ–‡å­—ãŒè©°ã¾ã‚‹ã“ã¨ã¯å°‘ãªã„ã€å¤šåˆ†
 
-–OnChangeBookStatus_FirstPurchase
-ƒXƒNƒŠƒvƒg‚Ìˆê”Ô“ª	\C
-PurchasedList	iPurchasedListjiwhen,icount,iPurchasedListj,~iR0j~j==0,iR0j~,j
-„OnChangeBookStatus_FirstPurchase_UnyuInvalid	iPaymentMethodj==UNYU&&i“±“üÏ‚Ýƒvƒ‰ƒOƒCƒ“uWallet of Unyuv‚Ì‘¶Ýj==0
-„OnChangeBookStatus_FirstPurchase_UnyuValid	iPaymentMethodj==UNYU&&i“±“üÏ‚Ýƒvƒ‰ƒOƒCƒ“uWallet of Unyuv‚Ì‘¶Ýj==1
-\ci‚“Îj–ˆ“x‚ ‚èB‚¨‘ã‚ÍƒcƒP‚Æ‚­‚æBiset,UnpaidBill,icalc,iUnpaidBillj+21jjisync,set,Žè“®ƒZ[ƒu,ŽÀsj
-
-–OnChangeBookStatus_FirstPurchase_UnyuInvalid
-UnpaidBilliUnpaidBillj+21
-Žè“®ƒZ[ƒu	ŽÀs
-\ci‚“Îj–ˆ“x‚ ‚èB‚¨‘ã‚ÍccAi‚P‚Vj‚¨‚Á‚ÆB
-UNYU‚ªŽg‚¦‚Ë‚¦‚ÈBƒcƒP‚Æ‚­‚¼B
-”Žx•¥‚¢•û–@‚ªUNYUA‚©‚ÂWallet of Unyu‚ª‚»‚à‚»‚à‚È‚¢‚©–³Œø‚É‚È‚Á‚Ä‚¢‚é
-
-–OnChangeBookStatus_FirstPurchase_UnyuValid
-\cicall,PurchaseByUnyu,-21,‘Ð‘ã‚Æ‚µ‚Äji‚“Îj–ˆ“x‚ ‚èB‚¨‘ã‚ÍWallet of Unyu‚©‚çˆø‚«—Ž‚Æ‚µ‚½‚¼B
-”Žx•¥‚¢•û–@‚ªUNYU‚ÅAƒvƒ‰ƒOƒCƒ“‚ªŽg‚¦‚éó‘Ô‚¾‚Á‚½
+ï¼ FavoriteButton_RandomTalk	ï¼ˆIsBalloonLargeï¼‰==0
+\0\_q\f[align,right]\_a[OnChangeBookStatus,ï¼ˆA0ï¼‰,ï¼ˆA1ï¼‰][ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆA0ï¼‰~ï¼‰>0,â˜…,â˜†ï¼‰]\_a\_q
 
 
 
-—PurchaseByUnyu
-iwhenAiA‚Ì”j==2&&iis_digit,iA0j,integerj==1&&ilength,iA1jj>0A\![embed,OnPurchaseByUnyu_Execution,izen2han,iA0jj,iA1j]A\f[italic,1][ERROR]ˆø”‚ª‘z’èŠO‚Ìó‘Ô‚Å‚·\f[italic,default]j
-”ƒvƒ‰ƒOƒCƒ“‚ª—LŒø‚©‚Ç‚¤‚©‚Í‚±‚Ì‘O’iŠK‚Å”»’f‚µ‚Ä‚¨‚­
+ï¼ŠOnChangeBookStatus
+ï¼„ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ä¸€ç•ªé ­	\C
+ï¼„_tmp	ï¼ˆnop,ï¼ˆwhen,ï¼ˆcount,ï¼ˆFavoritedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0,ï¼ˆset,FavoritedList,ï¼ˆFavoritedListï¼‰ï¼ˆR0ï¼‰~ï¼‰ï¼ˆå˜èªžã®è¿½åŠ ,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰,ï¼ˆset,FavoritedList,ï¼ˆerase,ï¼ˆFavoritedListï¼‰,ï¼ˆR0ï¼‰~ï¼‰ï¼‰ï¼ˆè¿½åŠ å˜èªžã®å‰Šé™¤,FavoritedList_ForAvoidDuplication,ï¼ˆR0ï¼‰ï¼‰ï¼‰ï¼‰
+ï¼š\_qï¼ˆwhenã€ï¼ˆR1ï¼‰==0ã€\c[line,1,0]ã€\c[line,1]\nï¼‰ï¼ˆcall,FavoriteButton_RandomTalk,ï¼ˆR0ï¼‰,lastï¼‰\_q
+ï¼žOnChangeBookStatus_FirstPurchase	ï¼ˆcount,ï¼ˆPurchasedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0
+ï¼ƒã€ŒFavoritedListã€ã¯å­˜åœ¨åˆ¤å®šç”¨
+ï¼ƒã€ŒFavoritedList_ForAvoidDuplicationã€ã¯é‡è¤‡å›žé¿ç”¨
 
-—OnPurchaseByUnyu_Execution
-\![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,iR0j,iR1j]iset,Žè“®ƒZ[ƒu,ŽÀsj
+ï¼ŠOnChangeBookStatus_FirstPurchase
+ï¼„ã‚¹ã‚¯ãƒªãƒ—ãƒˆã®ä¸€ç•ªé ­	\C
+ï¼„PurchasedList	ï¼ˆPurchasedListï¼‰ï¼ˆwhen,ï¼ˆcount,ï¼ˆPurchasedListï¼‰,~ï¼ˆR0ï¼‰~ï¼‰==0,ï¼ˆR0ï¼‰~,ï¼‰
+ï¼žOnChangeBookStatus_FirstPurchase_UnyuInvalid	ï¼ˆPaymentMethodï¼‰==UNYU&&ï¼ˆå°Žå…¥æ¸ˆã¿ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã€ŒWallet of Unyuã€ã®å­˜åœ¨ï¼‰==0
+ï¼žOnChangeBookStatus_FirstPurchase_UnyuValid	ï¼ˆPaymentMethodï¼‰==UNYU&&ï¼ˆå°Žå…¥æ¸ˆã¿ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã€ŒWallet of Unyuã€ã®å­˜åœ¨ï¼‰==1
+\cï¼ˆï½“ç¬‘ï¼‰æ¯Žåº¦ã‚ã‚Šã€‚ãŠä»£ã¯ãƒ„ã‚±ã¨ãã‚ˆã€‚ï¼ˆset,UnpaidBill,ï¼ˆcalc,ï¼ˆUnpaidBillï¼‰+21ï¼‰ï¼‰ï¼ˆsync,set,æ‰‹å‹•ã‚»ãƒ¼ãƒ–,å®Ÿè¡Œï¼‰
+
+ï¼ŠOnChangeBookStatus_FirstPurchase_UnyuInvalid
+ï¼„UnpaidBillï¼ï¼ˆUnpaidBillï¼‰+21
+ï¼„æ‰‹å‹•ã‚»ãƒ¼ãƒ–	å®Ÿè¡Œ
+\cï¼ˆï½“ç¬‘ï¼‰æ¯Žåº¦ã‚ã‚Šã€‚ãŠä»£ã¯â€¦â€¦ã€ï¼ˆï¼‘ï¼—ï¼‰ãŠã£ã¨ã€‚
+UNYUãŒä½¿ãˆã­ãˆãªã€‚ãƒ„ã‚±ã¨ããžã€‚
+ï¼ƒæ”¯æ‰•ã„æ–¹æ³•ãŒUNYUã€ã‹ã¤Wallet of UnyuãŒãã‚‚ãã‚‚ãªã„ã‹ç„¡åŠ¹ã«ãªã£ã¦ã„ã‚‹
+
+ï¼ŠOnChangeBookStatus_FirstPurchase_UnyuValid
+\cï¼ˆcall,PurchaseByUnyu,-21,æ›¸ç±ä»£ã¨ã—ã¦ï¼‰ï¼ˆï½“ç¬‘ï¼‰æ¯Žåº¦ã‚ã‚Šã€‚ãŠä»£ã¯Wallet of Unyuã‹ã‚‰å¼•ãè½ã¨ã—ãŸãžã€‚
+ï¼ƒæ”¯æ‰•ã„æ–¹æ³•ãŒUNYUã§ã€ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒä½¿ãˆã‚‹çŠ¶æ…‹ã ã£ãŸ
 
 
 
-–OnUserInput
-_tmp	ivncall,EscapeSakuraScript,R1j
-„iR0j‚ð‹ó‘Å‚¿‚³‚ê‚½	ivncall,is_empty,_tmpj==1
-iR0j	i_tmpj
-„iR0j‚ð‹³‚¦‚Ä‚à‚ç‚Á‚½
-”¡‚Ì‚Æ‚±‚ëƒ†[ƒU‚É•¶Žš“ü—Í‚ð‚³‚¹‚é“®ì‚Í‚È‚¢‚ªA”O‚Ì‚½‚ßPart1
+ï¼ PurchaseByUnyu
+ï¼ˆwhenã€ï¼ˆAã®æ•°ï¼‰==2&&ï¼ˆis_digit,ï¼ˆA0ï¼‰,integerï¼‰==1&&ï¼ˆlength,ï¼ˆA1ï¼‰ï¼‰>0ã€\![embed,OnPurchaseByUnyu_Execution,ï¼ˆzen2han,ï¼ˆA0ï¼‰ï¼‰,ï¼ˆA1ï¼‰]ã€\f[italic,1][ERROR]å¼•æ•°ãŒæƒ³å®šå¤–ã®çŠ¶æ…‹ã§ã™\f[italic,default]ï¼‰
+ï¼ƒãƒ—ãƒ©ã‚°ã‚¤ãƒ³ãŒæœ‰åŠ¹ã‹ã©ã†ã‹ã¯ã“ã®å‰æ®µéšŽã§åˆ¤æ–­ã—ã¦ãŠã
 
-–OnUserInputCancel
-„iR0j‚ð‹ó‘Å‚¿‚³‚ê‚½	iequal,iR1j,closej
-”¡‚Ì‚Æ‚±‚ëƒ†[ƒU‚É•¶Žš“ü—Í‚ð‚³‚¹‚é“®ì‚Í‚È‚¢‚ªA”O‚Ì‚½‚ßPart2
+ï¼ OnPurchaseByUnyu_Execution
+\![raiseplugin,c58b6320-caf8-11ed-a901-0800200c9a66,OnWalletOfUnyu,set,ï¼ˆR0ï¼‰,ï¼ˆR1ï¼‰]ï¼ˆset,æ‰‹å‹•ã‚»ãƒ¼ãƒ–,å®Ÿè¡Œï¼‰
 
-”---------------- ‚³‚­‚çƒXƒNƒŠƒvƒg‚ðƒGƒXƒP[ƒv‚·‚é ----------------
-”ivncall,EscapeSakuraScript,y•¶Žš—ñ‚Ì“ü‚Á‚Ä‚¢‚é•Ï”/’PŒêŒQ‚Ì–¼‘Ozj
-—EscapeSakuraScript
-ivncall,replace,A0,EscapeSakuraScript_Before,EscapeSakuraScript_Afterj
-—EscapeSakuraScript_Before
+
+
+ï¼ŠOnUserInput
+ï¼„_tmp	ï¼ˆvncall,EscapeSakuraScript,R1ï¼‰
+ï¼žï¼ˆR0ï¼‰ã‚’ç©ºæ‰“ã¡ã•ã‚ŒãŸ	ï¼ˆvncall,is_empty,_tmpï¼‰==1
+ï¼„ï¼ˆR0ï¼‰	ï¼ˆ_tmpï¼‰
+ï¼žï¼ˆR0ï¼‰ã‚’æ•™ãˆã¦ã‚‚ã‚‰ã£ãŸ
+ï¼ƒä»Šã®ã¨ã“ã‚ãƒ¦ãƒ¼ã‚¶ã«æ–‡å­—å…¥åŠ›ã‚’ã•ã›ã‚‹å‹•ä½œã¯ãªã„ãŒã€å¿µã®ãŸã‚Part1
+
+ï¼ŠOnUserInputCancel
+ï¼žï¼ˆR0ï¼‰ã‚’ç©ºæ‰“ã¡ã•ã‚ŒãŸ	ï¼ˆequal,ï¼ˆR1ï¼‰,closeï¼‰
+ï¼ƒä»Šã®ã¨ã“ã‚ãƒ¦ãƒ¼ã‚¶ã«æ–‡å­—å…¥åŠ›ã‚’ã•ã›ã‚‹å‹•ä½œã¯ãªã„ãŒã€å¿µã®ãŸã‚Part2
+
+ï¼ƒ---------------- ã•ãã‚‰ã‚¹ã‚¯ãƒªãƒ—ãƒˆã‚’ã‚¨ã‚¹ã‚±ãƒ¼ãƒ—ã™ã‚‹ ----------------
+ï¼ƒï¼ˆvncall,EscapeSakuraScript,ã€æ–‡å­—åˆ—ã®å…¥ã£ã¦ã„ã‚‹å¤‰æ•°/å˜èªžç¾¤ã®åå‰ã€‘ï¼‰
+ï¼ EscapeSakuraScript
+ï¼ˆvncall,replace,A0,EscapeSakuraScript_Before,EscapeSakuraScript_Afterï¼‰
+ï¼ EscapeSakuraScript_Before
 \
-—EscapeSakuraScript_After
+ï¼ EscapeSakuraScript_After
 \\
 
 
-–OnKeyPress
-„iR0j‚ª‰Ÿ‚³‚ê‚½
+ï¼ŠOnKeyPress
+ï¼žï¼ˆR0ï¼‰ãŒæŠ¼ã•ã‚ŒãŸ
 
-–r‚ª‰Ÿ‚³‚ê‚½
-Ž«‘ƒŠƒ[ƒh	ŽÀs
-_tmp	inop,iEraseValuesjj
-_tmp	inop,iOnBalloonInfoGetjj
-Žè“®ƒZ[ƒu	ŽÀs
-F\_q¦shiori reloaded\_q
+ï¼ŠrãŒæŠ¼ã•ã‚ŒãŸ
+ï¼„è¾žæ›¸ãƒªãƒ­ãƒ¼ãƒ‰	å®Ÿè¡Œ
+ï¼„_tmp	ï¼ˆnop,ï¼ˆEraseValuesï¼‰ï¼‰
+ï¼„_tmp	ï¼ˆnop,ï¼ˆOnBalloonInfoGetï¼‰ï¼‰
+ï¼„æ‰‹å‹•ã‚»ãƒ¼ãƒ–	å®Ÿè¡Œ
+ï¼š\_qâ€»shiori reloaded\_q
 
-–t‚ª‰Ÿ‚³‚ê‚½
-„OnTalk
+ï¼ŠtãŒæŠ¼ã•ã‚ŒãŸ
+ï¼žOnTalk
 
-–m‚ª‰Ÿ‚³‚ê‚½
-„OnMenu
-
-
-
-–OnBalloonInfoGet
-CurrentBalloonValidLines	iget_property,currentghost.balloon.scope(0).lines.initialj
-CurrentBalloonCharWidth	iget_property,currentghost.balloon.scope(0).char_widthj
-CurrentBalloonValidHeight	iget_property,currentghost.balloon.scope(0).validheight.initialj
-CurrentBalloonValidWidth	iget_property,currentghost.balloon.scope(0).validwidth.initialj
-CurrentBalloonValidLength	icalc,iCurrentBalloonValidWidthj/iCurrentBalloonCharWidthjj
-”ƒoƒ‹[ƒ“î•ñ‚ðŽæ“¾‚·‚é
-”’ZŽžŠÔ‚É‰½\‰ñ‚àget_property‚·‚é‚Æˆ—ŽžŠÔ‚ª­‚µ‚©‚³‚Þi‘‰Ë‚ÌƒŠƒXƒg•\Ž¦‚È‚Çj
-”‚Ì‚ÅAƒLƒƒƒbƒVƒ…iHj‚µ‚Ä‚¨‚­
-
-–OnBalloonChange
-_tmp	inop,iOnBalloonInfoGetjj
+ï¼ŠmãŒæŠ¼ã•ã‚ŒãŸ
+ï¼žOnMenu
 
 
 
-–OnStampInfo
-_StampCollectionInfo	isprintf,%c,2jiR3j
+ï¼ŠOnBalloonInfoGet
+ï¼„CurrentBalloonValidLines	ï¼ˆget_property,currentghost.balloon.scope(0).lines.initialï¼‰
+ï¼„CurrentBalloonCharWidth	ï¼ˆget_property,currentghost.balloon.scope(0).char_widthï¼‰
+ï¼„CurrentBalloonValidHeight	ï¼ˆget_property,currentghost.balloon.scope(0).validheight.initialï¼‰
+ï¼„CurrentBalloonValidWidth	ï¼ˆget_property,currentghost.balloon.scope(0).validwidth.initialï¼‰
+ï¼„CurrentBalloonValidLength	ï¼ˆcalc,ï¼ˆCurrentBalloonValidWidthï¼‰/ï¼ˆCurrentBalloonCharWidthï¼‰ï¼‰
+ï¼ƒãƒãƒ«ãƒ¼ãƒ³æƒ…å ±ã‚’å–å¾—ã™ã‚‹
+ï¼ƒçŸ­æ™‚é–“ã«ä½•åå›žã‚‚get_propertyã™ã‚‹ã¨å‡¦ç†æ™‚é–“ãŒå°‘ã—ã‹ã•ã‚€ï¼ˆæ›¸æž¶ã®ãƒªã‚¹ãƒˆè¡¨ç¤ºãªã©ï¼‰
+ï¼ƒã®ã§ã€ã‚­ãƒ£ãƒƒã‚·ãƒ¥ï¼ˆï¼Ÿï¼‰ã—ã¦ãŠã
 
-—IsStampInStampCollection	i•Ï”u_StampCollectionInfov‚Ì‘¶Ýj==1
-isetAˆø”‹æØ‚è’Ç‰ÁAisprintf,%c,3jjicountisprintf,%c,3ji_StampCollectionInfojisprintf,%c,3jisprintf,%c,2j–{”„‚è‚ÍŒ‚¢‚à‚¹‚¸isprintf,%c,1jjisetAˆø”‹æØ‚èíœAisprintf,%c,3jj
-”ƒvƒ‰ƒOƒCƒ“‘¤‚Ì“®ì‚ªuƒXƒ^ƒ“ƒv‚ÍƒS[ƒXƒg1‘Ì‚É‚Â‚«1ŒÂ‚Ü‚Åv
-”‚È‚Ì‚ÅA‚±‚ÌŠÖ”‚ÌŒ‹‰Ê‚Í0‚©1‚Ì‚Ç‚¿‚ç‚©‚Ì‚Ý
-”‚»‚êˆÈŠO‚¾‚Á‚½‚ç‰½‚©‚ª‚¨‚©‚µ‚¢
+ï¼ŠOnBalloonChange
+ï¼„_tmp	ï¼ˆnop,ï¼ˆOnBalloonInfoGetï¼‰ï¼‰
 
-—IsStampInStampCollection	i•Ï”u_StampCollectionInfov‚Ì‘¶Ýj==0
+
+
+ï¼ŠOnStampInfo
+ï¼„_StampCollectionInfo	ï¼ˆsprintf,%c,2ï¼‰ï¼ˆR3ï¼‰
+
+ï¼ IsStampInStampCollection	ï¼ˆå¤‰æ•°ã€Œ_StampCollectionInfoã€ã®å­˜åœ¨ï¼‰==1
+ï¼ˆsetã€å¼•æ•°åŒºåˆ‡ã‚Šè¿½åŠ ã€ï¼ˆsprintf,%c,3ï¼‰ï¼‰ï¼ˆcountï¼ˆsprintf,%c,3ï¼‰ï¼ˆ_StampCollectionInfoï¼‰ï¼ˆsprintf,%c,3ï¼‰ï¼ˆsprintf,%c,2ï¼‰æœ¬å£²ã‚Šã¯é…”ã„ã‚‚ã›ãšï¼ˆsprintf,%c,1ï¼‰ï¼‰ï¼ˆsetã€å¼•æ•°åŒºåˆ‡ã‚Šå‰Šé™¤ã€ï¼ˆsprintf,%c,3ï¼‰ï¼‰
+ï¼ƒãƒ—ãƒ©ã‚°ã‚¤ãƒ³å´ã®å‹•ä½œãŒã€Œã‚¹ã‚¿ãƒ³ãƒ—ã¯ã‚´ãƒ¼ã‚¹ãƒˆ1ä½“ã«ã¤ã1å€‹ã¾ã§ã€
+ï¼ƒãªã®ã§ã€ã“ã®é–¢æ•°ã®çµæžœã¯0ã‹1ã®ã©ã¡ã‚‰ã‹ã®ã¿
+ï¼ƒãã‚Œä»¥å¤–ã ã£ãŸã‚‰ä½•ã‹ãŒãŠã‹ã—ã„
+
+ï¼ IsStampInStampCollection	ï¼ˆå¤‰æ•°ã€Œ_StampCollectionInfoã€ã®å­˜åœ¨ï¼‰==0
 0
-”ŽÀsƒ^ƒCƒ~ƒ“ƒO‚È‚Ç‚Å•Ï”‚ª—ˆ‚Ä‚¢‚È‚¢‚Ì‚Å–³‚¢‚à‚Ì‚Æ‚·‚é
-”ƒvƒ‰ƒOƒCƒ“‘¤‚ÌƒZ[ƒuƒf[ƒ^‚ÉŠù‚É‚ ‚éƒXƒ^ƒ“ƒv‚Æ“¯‚¶‚à‚Ì‚ð‘—‚é‚Æ‰½‚à•ÏX‚³‚ê‚È‚¢
+ï¼ƒå®Ÿè¡Œã‚¿ã‚¤ãƒŸãƒ³ã‚°ãªã©ã§å¤‰æ•°ãŒæ¥ã¦ã„ãªã„ã®ã§ç„¡ã„ã‚‚ã®ã¨ã™ã‚‹
+ï¼ƒãƒ—ãƒ©ã‚°ã‚¤ãƒ³å´ã®ã‚»ãƒ¼ãƒ–ãƒ‡ãƒ¼ã‚¿ã«æ—¢ã«ã‚ã‚‹ã‚¹ã‚¿ãƒ³ãƒ—ã¨åŒã˜ã‚‚ã®ã‚’é€ã‚‹ã¨ä½•ã‚‚å¤‰æ›´ã•ã‚Œãªã„
 
 
-–OnUpdateComplete
-„OnUpdateComplete_None	iR0j==none
-Ž«‘ƒŠƒ[ƒh	ŽÀs
-_tmp	inop,iEraseValuesjj
-_tmp	inop,iOnBalloonInfoGetjj
-Žè“®ƒZ[ƒu	ŽÀs
-F\_q¦XV¬Œ÷ƒÓAŠ®—¹\_q
+ï¼ŠOnUpdateComplete
+ï¼žOnUpdateComplete_None	ï¼ˆR0ï¼‰==none
+ï¼„è¾žæ›¸ãƒªãƒ­ãƒ¼ãƒ‰	å®Ÿè¡Œ
+ï¼„_tmp	ï¼ˆnop,ï¼ˆEraseValuesï¼‰ï¼‰
+ï¼„_tmp	ï¼ˆnop,ï¼ˆOnBalloonInfoGetï¼‰ï¼‰
+ï¼„æ‰‹å‹•ã‚»ãƒ¼ãƒ–	å®Ÿè¡Œ
+ï¼š\_qâ€»æ›´æ–°æˆåŠŸÏ†ã€å®Œäº†\_q
 
-–OnUpdateComplete_None
-F\_q¦Šm”FŠ®—¹ƒÓAXV–³‚µ\_q
+ï¼ŠOnUpdateComplete_None
+ï¼š\_qâ€»ç¢ºèªå®Œäº†Ï†ã€æ›´æ–°ç„¡ã—\_q
 
-–OnUpdateFailure
-F\_q¦Šm”FŽ¸”sƒÓAuiR0jv\_q
+ï¼ŠOnUpdateFailure
+ï¼š\_qâ€»ç¢ºèªå¤±æ•—Ï†ã€ã€Œï¼ˆR0ï¼‰ã€\_q
 
 
-””””””””””””””””””””””””””””””””””””””””
-”ƒ\ƒƒS[ƒXƒgŒü‚¯ƒXƒNƒŠƒvƒgB‰ðà‚ÍˆÈ‰ºURL
-”http://earlduant.blog.fc2.com/blog-entry-230.html
+ï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒ
+ï¼ƒã‚½ãƒ­ã‚´ãƒ¼ã‚¹ãƒˆå‘ã‘ã‚¹ã‚¯ãƒªãƒ—ãƒˆã€‚è§£èª¬ã¯ä»¥ä¸‹URL
+ï¼ƒhttp://earlduant.blog.fc2.com/blog-entry-230.html
 
-—ˆê‘Ì‰»
+ï¼ ä¸€ä½“åŒ–
 \1\s[10]\0\s[0]\![move,--X=0,--Y=0,--time=0,--base=1,--base-offset=left.top,--move-offset=left.top]\_w[10]\![set,sticky-window,0,1]
-—ˆê‘Ì‰»‰ðœ
+ï¼ ä¸€ä½“åŒ–è§£é™¤
 \![reset,sticky-window]
 
-”””ˆê‘Ì‰»‚·‚éê‡A‹N“®ƒCƒxƒ“ƒg‚Ås‚¤‚Ì‚ª—Ç‚¢‚Å‚·B
-”””dic_boot_and_end.txt‚ðˆÈ‰º‚Ì‚æ‚¤‚É‘‚«Š·‚¦‚Ä‚­‚¾‚³‚¢B
-”–OnFirstBoot
-”iˆê‘Ì‰»ji‰‰ñj
-”–‰‰ñ
-”‚Í‚¶‚ß‚Ü‚µ‚ÄB
-”
-”–OnBoot
-”iˆê‘Ì‰»ji‹N“®j
-”–‹N“®
-”‚±‚ñ‚É‚¿‚ÍB
-”
-”””‚à‚µAƒS[ƒXƒgŒð‘ãƒCƒxƒ“ƒg‚ð‚Â‚¯‚é‚È‚ç‚±‚Ì‚æ‚¤‚É‚µ‚Ä‚­‚¾‚³‚¢B
-”–OnGhostChanged
-”iˆê‘Ì‰»jiŒð‘ãj
-”–Œð‘ã
-”„iR0j‚©‚çŒð‘ã
-”„’ÊíŒð‘ã
-”
-”””‚à‚µAƒVƒFƒ‹•ÏXƒCƒxƒ“ƒg‚ð‘‚­‚È‚çˆÈ‰º‚Ì‚æ‚¤‚É‚µ‚Ä‚­‚¾‚³‚¢B
-”–OnShellChanging
-”iˆê‘Ì‰»‰ðœjiƒVƒFƒ‹•ÏX‘Oƒg[ƒNj
-”–ƒVƒFƒ‹•ÏX‘Oƒg[ƒN
-”F¡‚ÌiR1j‚Á‚ÄƒVƒFƒ‹‚©‚çAiR0j‚Á‚ÄƒVƒFƒ‹‚Ö•ÏX‚·‚é‚æB
-”
-”–OnShellChanged
-”iˆê‘Ì‰»jiƒVƒFƒ‹•ÏXŒãƒg[ƒNj
-”–ƒVƒFƒ‹•ÏXŒãƒg[ƒN
-”FiR0j‚Á‚ÄƒVƒFƒ‹‚É•Ï‚í‚Á‚½‚æB
-”
-””””””””””””””””””””””””””””””””””””””””
+ï¼ƒï¼ƒï¼ƒä¸€ä½“åŒ–ã™ã‚‹å ´åˆã€èµ·å‹•ã‚¤ãƒ™ãƒ³ãƒˆã§è¡Œã†ã®ãŒè‰¯ã„ã§ã™ã€‚
+ï¼ƒï¼ƒï¼ƒdic_boot_and_end.txtã‚’ä»¥ä¸‹ã®ã‚ˆã†ã«æ›¸ãæ›ãˆã¦ãã ã•ã„ã€‚
+ï¼ƒï¼ŠOnFirstBoot
+ï¼ƒï¼ˆä¸€ä½“åŒ–ï¼‰ï¼ˆåˆå›žï¼‰
+ï¼ƒï¼Šåˆå›ž
+ï¼ƒã¯ã˜ã‚ã¾ã—ã¦ã€‚
+ï¼ƒ
+ï¼ƒï¼ŠOnBoot
+ï¼ƒï¼ˆä¸€ä½“åŒ–ï¼‰ï¼ˆèµ·å‹•ï¼‰
+ï¼ƒï¼Šèµ·å‹•
+ï¼ƒã“ã‚“ã«ã¡ã¯ã€‚
+ï¼ƒ
+ï¼ƒï¼ƒï¼ƒã‚‚ã—ã€ã‚´ãƒ¼ã‚¹ãƒˆäº¤ä»£ã‚¤ãƒ™ãƒ³ãƒˆã‚’ã¤ã‘ã‚‹ãªã‚‰ã“ã®ã‚ˆã†ã«ã—ã¦ãã ã•ã„ã€‚
+ï¼ƒï¼ŠOnGhostChanged
+ï¼ƒï¼ˆä¸€ä½“åŒ–ï¼‰ï¼ˆäº¤ä»£ï¼‰
+ï¼ƒï¼Šäº¤ä»£
+ï¼ƒï¼žï¼ˆR0ï¼‰ã‹ã‚‰äº¤ä»£
+ï¼ƒï¼žé€šå¸¸äº¤ä»£
+ï¼ƒ
+ï¼ƒï¼ƒï¼ƒã‚‚ã—ã€ã‚·ã‚§ãƒ«å¤‰æ›´ã‚¤ãƒ™ãƒ³ãƒˆã‚’æ›¸ããªã‚‰ä»¥ä¸‹ã®ã‚ˆã†ã«ã—ã¦ãã ã•ã„ã€‚
+ï¼ƒï¼ŠOnShellChanging
+ï¼ƒï¼ˆä¸€ä½“åŒ–è§£é™¤ï¼‰ï¼ˆã‚·ã‚§ãƒ«å¤‰æ›´å‰ãƒˆãƒ¼ã‚¯ï¼‰
+ï¼ƒï¼Šã‚·ã‚§ãƒ«å¤‰æ›´å‰ãƒˆãƒ¼ã‚¯
+ï¼ƒï¼šä»Šã®ï¼ˆR1ï¼‰ã£ã¦ã‚·ã‚§ãƒ«ã‹ã‚‰ã€ï¼ˆR0ï¼‰ã£ã¦ã‚·ã‚§ãƒ«ã¸å¤‰æ›´ã™ã‚‹ã‚ˆã€‚
+ï¼ƒ
+ï¼ƒï¼ŠOnShellChanged
+ï¼ƒï¼ˆä¸€ä½“åŒ–ï¼‰ï¼ˆã‚·ã‚§ãƒ«å¤‰æ›´å¾Œãƒˆãƒ¼ã‚¯ï¼‰
+ï¼ƒï¼Šã‚·ã‚§ãƒ«å¤‰æ›´å¾Œãƒˆãƒ¼ã‚¯
+ï¼ƒï¼šï¼ˆR0ï¼‰ã£ã¦ã‚·ã‚§ãƒ«ã«å¤‰ã‚ã£ãŸã‚ˆã€‚
+ï¼ƒ
+ï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒï¼ƒ

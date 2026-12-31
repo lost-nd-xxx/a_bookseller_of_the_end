@@ -1,300 +1,300 @@
-Ѓ”ѓЃѓjѓ…Ѓ[
+пјѓгѓЎгѓ‹гѓҐгѓј
 
-Ѓ—balloon_tooltip
-Ѓiwhen,Ѓi’PЊкЊQЃuЃiR1Ѓj_tooltipЃv‚М‘¶ЌЭЃj==1,ЃiЃiR1Ѓj_tooltipЃj,Ѓj
+пј balloon_tooltip
+пј€when,пј€еЌиЄћзѕ¤гЂЊпј€R1пј‰_tooltipгЂЌгЃ®е­ењЁпј‰==1,пј€пј€R1пј‰_tooltipпј‰,пј‰
 
-Ѓ–OnMenu
-ЃђOnMenu_Sentence_Special	ЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃCЃiOnMenu_Sentence_DefaultЃjЃj
-Ѓ„Ѓi_Menu_CurenntЃj	Ѓi•Пђ”Ѓu_Menu_CurenntЃv‚М‘¶ЌЭЃj==1
-Ѓ„OnMenu_AboutTalk
+пјЉOnMenu
+пј„OnMenu_Sentence_Special	пј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пјЊпј€OnMenu_Sentence_Defaultпј‰пј‰
+пјћпј€_Menu_Curenntпј‰	пј€е¤‰ж•°гЂЊ_Menu_CurenntгЂЌгЃ®е­ењЁпј‰==1
+пјћOnMenu_AboutTalk
 
-Ѓ—MenuHeader
-\![set,autoscroll,disable]\f[name,"џаѓSѓVѓbѓN‘М",YuGothic,"џаѓSѓVѓbѓN Medium","Yu Gothic Medium","џаѓSѓVѓbѓN","Yu Gothic"]\f[valign,center]\f[height,175%]ѓУ
-ЃiwhenЃAЃi_Menu_CurenntЃj==OnMenu_AboutTalkЃAЃi•s‰ВЃjЃiMenuIcon_TalkЃjЃi•s‰В–ЯЃjЃA\__q[OnMenu_AboutTalk]ЃiMenuIcon_TalkЃj\__qЃjѓУ
-ЃiwhenЃAЃi_Menu_CurenntЃj==OnMenu_AboutBookShelfЃAЃi•s‰ВЃjЃiMenuIcon_BookShelfЃjЃi•s‰В–ЯЃjЃA\__q[OnMenu_AboutBookShelf]ЃiMenuIcon_BookShelfЃj\__qЃjѓУ
-ЃiwhenЃAЃi_Menu_CurenntЃj==OnMenu_AboutPaymantЃAЃi•s‰ВЃjЃiMenuIcon_PaymantЃjЃi•s‰В–ЯЃjЃA\__q[OnMenu_AboutPaymant]ЃiMenuIcon_PaymantЃj\__qЃjѓУ
-ЃiwhenЃAЃi_Menu_CurenntЃj==OnMenu_AboutBooksellerЃAЃi•s‰ВЃjЃiMenuIcon_BooksellerЃjЃi•s‰В–ЯЃjЃA\__q[OnMenu_AboutBookseller]ЃiMenuIcon_BooksellerЃj\__qЃjѓУ
-ЃiwhenЃAЃiCurrentBalloonValidLengthЃj>=20ЃA\_l[,]\f[align,right]ЃjѓУ
-\__q[OnMenu_Close]ЃiMenuIcon_CloseЃj\__q\f[default]\n\f[valign,bottom]
+пј MenuHeader
+\![set,autoscroll,disable]\f[name,"жёёг‚ґг‚·гѓѓг‚ЇдЅ“",YuGothic,"жёёг‚ґг‚·гѓѓг‚Ї Medium","Yu Gothic Medium","жёёг‚ґг‚·гѓѓг‚Ї","Yu Gothic"]\f[valign,center]\f[height,175%]П†
+пј€whenгЂЃпј€_Menu_Curenntпј‰==OnMenu_AboutTalkгЂЃпј€дёЌеЏЇпј‰пј€MenuIcon_Talkпј‰пј€дёЌеЏЇж€»пј‰гЂЃ\__q[OnMenu_AboutTalk]пј€MenuIcon_Talkпј‰\__qпј‰П†
+пј€whenгЂЃпј€_Menu_Curenntпј‰==OnMenu_AboutBookShelfгЂЃпј€дёЌеЏЇпј‰пј€MenuIcon_BookShelfпј‰пј€дёЌеЏЇж€»пј‰гЂЃ\__q[OnMenu_AboutBookShelf]пј€MenuIcon_BookShelfпј‰\__qпј‰П†
+пј€whenгЂЃпј€_Menu_Curenntпј‰==OnMenu_AboutPaymantгЂЃпј€дёЌеЏЇпј‰пј€MenuIcon_Paymantпј‰пј€дёЌеЏЇж€»пј‰гЂЃ\__q[OnMenu_AboutPaymant]пј€MenuIcon_Paymantпј‰\__qпј‰П†
+пј€whenгЂЃпј€_Menu_Curenntпј‰==OnMenu_AboutBooksellerгЂЃпј€дёЌеЏЇпј‰пј€MenuIcon_Booksellerпј‰пј€дёЌеЏЇж€»пј‰гЂЃ\__q[OnMenu_AboutBookseller]пј€MenuIcon_Booksellerпј‰\__qпј‰П†
+пј€whenгЂЃпј€CurrentBalloonValidLengthпј‰>=20гЂЃ\_l[,]\f[align,right]пј‰П†
+\__q[OnMenu_Close]пј€MenuIcon_Closeпј‰\__q\f[default]\n\f[valign,bottom]
 
 
-Ѓ—•s‰В
+пј дёЌеЏЇ
 \f[color,disable]\f[shadowcolor,none]
-Ѓ—•s‰В–Я
+пј дёЌеЏЇж€»
 \f[color,default]\f[shadowcolor,default]
 
-Ѓ—MenuIcon_Talk
+пј MenuIcon_Talk
 \_u[0x1F4AD]
-Ѓ—MenuIcon_BookShelf
+пј MenuIcon_BookShelf
 \_u[0x1F4DA]
-Ѓ—MenuIcon_Paymant
+пј MenuIcon_Paymant
 \_u[0x1F48E]
-Ѓ—MenuIcon_Bookseller
+пј MenuIcon_Bookseller
 \_u[0x2753]
-Ѓ—MenuIcon_Close
+пј MenuIcon_Close
 \_u[0x274E]
 
 
-Ѓ–OnMenu_AboutTalk
-Ѓђ_Menu_Curennt	OnMenu_AboutTalk
-ЃF\_qЃiMenuHeaderЃj
-\![*]\__q[OnTalk]–{‚Мђє‚р’®‚­Ѓ@Ѓ@Ѓ@Ѓ@\__q
-\![*]\__q[OnMenu_TalkInterval]–{‚Мђє‚М•p“x‚р•П‚¦‚й(Њ»:Ѓiwhen,Ѓi’ќ‚иЉФЉuЃj==‚O•b,’ѕ–Щ’†,Ѓi’ќ‚иЉФЉuЃjЃj)\__q
-\![*]\__q[OnMenu_TalkMode]’®‚«‚Ѕ‚ў–{‚р‘I‚ФЃ@Ѓ@(Њ»:ЃiMode_RandomTalkЃj)\__q\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃj
+пјЉOnMenu_AboutTalk
+пј„_Menu_Curennt	OnMenu_AboutTalk
+пјљ\_qпј€MenuHeaderпј‰
+\![*]\__q[OnTalk]жњ¬гЃ®еЈ°г‚’иЃґгЃЏгЂЂгЂЂгЂЂгЂЂ\__q
+\![*]\__q[OnMenu_TalkInterval]жњ¬гЃ®еЈ°гЃ®й »еє¦г‚’е¤‰гЃ€г‚‹(зЏѕ:пј€when,пј€е–‹г‚Љй–“йљ”пј‰==пјђз§’,жІ€й»™дё­,пј€е–‹г‚Љй–“йљ”пј‰пј‰)\__q
+\![*]\__q[OnMenu_TalkMode]иЃґгЃЌгЃџгЃ„жњ¬г‚’йЃёгЃ¶гЂЂгЂЂ(зЏѕ:пј€Mode_RandomTalkпј‰)\__q\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пј‰
 
-Ѓ—OnMenu_AboutTalk_tooltip
-–{‚Мђє‚Й‚В‚ў‚Д
-
-
-Ѓ–OnMenu_AboutBookShelf
-Ѓђ_Menu_Curennt	OnMenu_AboutBookShelf
-Ѓђ_tmp	Ѓicalc,(ЃiѓgЃ[ѓNa‚Мђ”Ѓj+ЃiѓgЃ[ѓNb‚Мђ”Ѓj)>(Ѓicount,ЃiPurchasedListЃj,~Ѓj-1)Ѓj
-ЃF\_qЃiMenuHeaderЃj
-\![*]\__q[OnMenu_BookShelf]ђк—pЏ‘‰Л‚рЊ©‚йЃ@Ѓ@\__q
-\![*]ЃiwhenЃAЃi_tmpЃj==1ЃA\__q[OnMenu_AllPurchase]ЉщЉ§‚р‘S‚ДЌw“ь‚·‚й\__qЃAЃi•s‰ВЃjЉщЉ§‚р‘SЌw“ь‚·‚й\f[degault]Ѓj\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃj
-
-Ѓ—OnMenu_AboutBookShelf_tooltip
-Џ‘‰Л‚Й‚В‚ў‚Д
-
-Ѓ–OnMenu_AllPurchase
-Ѓђ_tmp	Ѓicalc,ЃiѓgЃ[ѓNa‚Мђ”Ѓj+ЃiѓgЃ[ѓNb‚Мђ”Ѓj-(Ѓicount,ЃiPurchasedListЃj,~Ѓj-1)Ѓj
-ЃF\_qЃiMenuHeaderЃj
-ЉщЉ§‚р‘S‚ДЌw“ь‚·‚й‚©‚З‚¤‚©...
-\![*]\__q[OnMenu_AllPurchase_Set]Ќw“ь‚·‚йЃ@\__q
-\![*]\__q[OnMenu]Ќw“ь‚µ‚И‚ў\__q\_q
-ЃF–ўЌw“ь‚М–{‚Н\f[bold,1]Ѓicalc,Ѓi_tmpЃjЃjЌы\f[bold,default](Ѓicalc,ЃiѓgЃ[ѓNa‚Мђ”Ѓj+ЃiѓgЃ[ѓNb‚Мђ”ЃjЃjЌы’†)ЃA‘ЌЉz\f[bold,1]Ѓicalc,Ѓi_tmpЃj*21ЃjгЃ‹г?\f[bold,default]‚ѕЃB
-
-Ѓ–OnMenu_AllPurchase_Set
-Ѓђ_tmp	Ѓicalc,ЃiѓgЃ[ѓNa‚Мђ”Ѓj+ЃiѓgЃ[ѓNb‚Мђ”Ѓj-(Ѓicount,ЃiPurchasedListЃj,~Ѓj-1)Ѓj
-Ѓђ_tmp	Ѓicalc,Ѓi_tmpЃj*21Ѓj
-ЃђPurchasedList	~Ѓitimes,ЃiѓgЃ[ѓNa‚Мђ”Ѓj,1,aЃiC0Ѓj~ЃjЃitimes,ЃiѓgЃ[ѓNb‚Мђ”Ѓj,1,bЃiC0Ѓj~Ѓj
-ЃђUnpaidBill	Ѓiwhen,ЃiPaymentMethodЃj==ѓcѓP,Ѓicalc,ЃiUnpaidBillЃj+Ѓi_tmpЃjЃj,ЃiUnpaidBillЃjЃj
-ЃF\_q\![*]\__q[OnMenu_AllPurchase_FavSet]”O‚¶‚Д‚Ё‚­(‘S‚Д‚ЙђЇѓ}Ѓ[ѓN‚р•t‚Ї‚й)Ѓ@\__q
-\![*]\__q[OnMenu]”O‚¶‚И‚ў(ђЇѓ}Ѓ[ѓN‚МЏу‘Ф‚р•ПЌX‚µ‚И‚ў)\__q\_q
-ЃFЃiwhenЃAЃiPaymentMethodЃj==UNYUЃAЃicall,PurchaseByUnyu,-Ѓi_tmpЃj,Џ‘ђР‘г‚Ж‚µ‚ДЃjЃAЃjЃi‚“ЏОЃjЃiOkayWordsЃjЃAЃichoice,‚Ё”ѓ‚ўЏг‚°‚З‚¤‚а,–€“x‚ ‚иЃjЃB
-‚В‚ў‚Е‚ЙЃAђЇ‚Й”O‚¶‚Д‚Ё‚­‚©ЃH
-
-Ѓ–OnMenu_AllPurchase_FavSet
-Ѓђ_tmp	Ѓinop,Ѓi’З‰Б’PЊк‚М‘SЌнЏњ,FavoritedList_ForAvoidDuplicationЃjЃj
-Ѓђ_tmp	ЃitimesЃAЃiѓgЃ[ѓNa‚Мђ”ЃjЃA1ЃAЃi’PЊк‚М’З‰Б,FavoritedList_ForAvoidDuplication,aЃiC0ЃjЃjЃj
-Ѓђ_tmp	ЃitimesЃAЃiѓgЃ[ѓNb‚Мђ”ЃjЃA1ЃAЃi’PЊк‚М’З‰Б,FavoritedList_ForAvoidDuplication,bЃiC0ЃjЃjЃj
-ЃђFavoritedList	~Ѓitimes,ЃiѓgЃ[ѓNa‚Мђ”Ѓj,1,aЃiC0Ѓj~ЃjЃitimes,ЃiѓgЃ[ѓNb‚Мђ”Ѓj,1,bЃiC0Ѓj~Ѓj
-ЃђOnMenu_Sentence_Special	Ѓi‚“ЏОЃj‚ж‚­‚н‚©‚з‚с‚ЄЃAЉ®—№‚µ‚Ѕ‚јЃB
-Ѓ„OnMenu
+пј OnMenu_AboutTalk_tooltip
+жњ¬гЃ®еЈ°гЃ«гЃ¤гЃ„гЃ¦
 
 
+пјЉOnMenu_AboutBookShelf
+пј„_Menu_Curennt	OnMenu_AboutBookShelf
+пј„_tmp	пј€calc,(пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰+пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰)>(пј€count,пј€PurchasedListпј‰,~пј‰-1)пј‰
+пјљ\_qпј€MenuHeaderпј‰
+\![*]\__q[OnMenu_BookShelf]е°‚з”Ёж›ёжћ¶г‚’и¦‹г‚‹гЂЂгЂЂ\__q
+\![*]пј€whenгЂЃпј€_tmpпј‰==1гЂЃ\__q[OnMenu_AllPurchase]ж—ўе€Љг‚’е…ЁгЃ¦иіје…ҐгЃ™г‚‹\__qгЂЃпј€дёЌеЏЇпј‰ж—ўе€Љг‚’е…Ёиіје…ҐгЃ™г‚‹\f[degault]пј‰\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пј‰
 
-Ѓ–OnMenu_AboutPaymant
-Ѓђ_Menu_Curennt	OnMenu_AboutPaymant
-ЃF\_qЃiMenuHeaderЃj
-\![*]\__q[OnMenu_Payment]Ћx•Ґ•ы–@‚р•ПЌX‚·‚йЃ@(Њ»:ЃiPaymentMethodЃj)\__q
-\![*]ЃiwhenlistЃA1==ЃA(ЃiPaymentMethodЃj==UNYU&&Ѓi“±“ьЌП‚Эѓvѓ‰ѓOѓCѓ“ЃuWallet of UnyuЃv‚М‘¶ЌЭЃj==1&&ЃiUnpaidBillЃj>0)ЃA\__q[OnMenu_Payment_ClearBill]UNYU‚ЕѓcѓP‚рђґЋZ‚·‚й(‘Ќ:Ѓizen2han,ЃiUnpaidBillЃjЃjгЃ‹г?)\__qЃAЃi•s‰ВЃjUNYU‚ЕѓcѓP‚рђґЋZ‚·‚й(‘Ќ:Ѓiwhen,ЃiUnpaidBillЃj!=0,Ѓizen2han,ЃiUnpaidBillЃjЃjгЃ‹г?,–іЃj)\f[default]Ѓj\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃj
+пј OnMenu_AboutBookShelf_tooltip
+ж›ёжћ¶гЃ«гЃ¤гЃ„гЃ¦
 
-Ѓ—OnMenu_AboutPaymant_tooltip
-Ћx•Ґ‚ў•ы–@‚Й‚В‚ў‚Д
+пјЉOnMenu_AllPurchase
+пј„_tmp	пј€calc,пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰+пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰-(пј€count,пј€PurchasedListпј‰,~пј‰-1)пј‰
+пјљ\_qпј€MenuHeaderпј‰
+ж—ўе€Љг‚’е…ЁгЃ¦иіје…ҐгЃ™г‚‹гЃ‹гЃ©гЃ†гЃ‹...
+\![*]\__q[OnMenu_AllPurchase_Set]иіје…ҐгЃ™г‚‹гЂЂ\__q
+\![*]\__q[OnMenu]иіје…ҐгЃ—гЃЄгЃ„\__q\_q
+пјљжњЄиіје…ҐгЃ®жњ¬гЃЇ\f[bold,1]пј€calc,пј€_tmpпј‰пј‰е†Љ\f[bold,default](пј€calc,пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰+пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰пј‰е†Љдё­)гЂЃз·ЏйЎЌ\f[bold,1]пј€calc,пј€_tmpпј‰*21пј‰зёєд№ќ?\f[bold,default]гЃ гЂ‚
 
+пјЉOnMenu_AllPurchase_Set
+пј„_tmp	пј€calc,пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰+пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰-(пј€count,пј€PurchasedListпј‰,~пј‰-1)пј‰
+пј„_tmp	пј€calc,пј€_tmpпј‰*21пј‰
+пј„PurchasedList	~пј€times,пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰,1,aпј€C0пј‰~пј‰пј€times,пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰,1,bпј€C0пј‰~пј‰
+пј„UnpaidBill	пј€when,пј€PaymentMethodпј‰==гѓ„г‚±,пј€calc,пј€UnpaidBillпј‰+пј€_tmpпј‰пј‰,пј€UnpaidBillпј‰пј‰
+пјљ\_q\![*]\__q[OnMenu_AllPurchase_FavSet]еїµгЃгЃ¦гЃЉгЃЏ(е…ЁгЃ¦гЃ«жџгѓћгѓјг‚Їг‚’д»гЃ‘г‚‹)гЂЂ\__q
+\![*]\__q[OnMenu]еїµгЃгЃЄгЃ„(жџгѓћгѓјг‚ЇгЃ®зЉ¶ж…‹г‚’е¤‰ж›ґгЃ—гЃЄгЃ„)\__q\_q
+пјљпј€whenгЂЃпј€PaymentMethodпј‰==UNYUгЂЃпј€call,PurchaseByUnyu,-пј€_tmpпј‰,ж›ёз±Ќд»ЈгЃЁгЃ—гЃ¦пј‰гЂЃпј‰пј€пЅ“з¬‘пј‰пј€OkayWordsпј‰гЂЃпј€choice,гЃЉиІ·гЃ„дёЉгЃ’гЃ©гЃ†г‚‚,жЇЋеє¦гЃ‚г‚Љпј‰гЂ‚
+гЃ¤гЃ„гЃ§гЃ«гЂЃжџгЃ«еїµгЃгЃ¦гЃЉгЃЏгЃ‹пјџ
 
-Ѓ–OnMenu_AboutBookseller
-Ѓђ_Menu_Curennt	OnMenu_AboutBookseller
-ЃF\_qЃiMenuHeaderЃj
-\![*]\__q[OnMenu_Synopsis]“X‚в–{‚Й‚В‚ў‚Дђu‚­\__q
-\![*]\__q[OnMenu_OpenReadMe]Ћж€µђа–ѕЏ‘‚р“З‚ЮЃ@\__q\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃj
-
-Ѓ—OnMenu_AboutBookseller_tooltip
-Ћжђа‚ЖЋї‹^‰ћ“љ‚И‚З
-
-
-Ѓ—OnMenu_Close_tooltip
-‚±‚МѓЃѓjѓ…Ѓ[‚р•В‚¶‚й
-
-
-Ѓ—OnMenu_Sentence_Default
-Ѓi‚“ЏОЃjЃiResponseInterjectionЃjЃA‰ЅЃichoice,‚©‚И,‚ѕЃjЃB
-Ѓi‚“ЏОЃj‚З‚¤‚©‚µ‚Ѕ‚©ЃB
-Ѓi‚“ЏОЃjЃichoice,‚Н‚ў‚ж,‚ ‚ў‚ж,‚Ё‚¤‚ж,‚Ё‚¤ЃjЃB
-
-Ѓ—ResponseInterjection
-‚ ‚ 
-‚Ё‚¤
-‚Н‚ў‚ж
-‚ ‚ў‚ж
-‚Ё‚¤‚ж
-‚с
-Ѓ”‚±‚±‚Й‚Н•\ЏоЋw’и‚в––”ц‚М‹е“З“_‚р“ь‚к‚И‚ў
-
-Ѓ—OkayWords
-‚ ‚ 
-‚Ё‚¤
-‚Н‚ў‚ж
-‚ ‚ў‚ж
-‚Ё‚¤‚ж
-Џі’m
-—№‰р
-Ѓ”‚±‚±‚Й‚Н•\ЏоЋw’и‚в––”ц‚М‹е“З“_‚р“ь‚к‚И‚ў
+пјЉOnMenu_AllPurchase_FavSet
+пј„_tmp	пј€nop,пј€иїЅеЉ еЌиЄћгЃ®е…Ёе‰Љй™¤,FavoritedList_ForAvoidDuplicationпј‰пј‰
+пј„_tmp	пј€timesгЂЃпј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰гЂЃ1гЂЃпј€еЌиЄћгЃ®иїЅеЉ ,FavoritedList_ForAvoidDuplication,aпј€C0пј‰пј‰пј‰
+пј„_tmp	пј€timesгЂЃпј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰гЂЃ1гЂЃпј€еЌиЄћгЃ®иїЅеЉ ,FavoritedList_ForAvoidDuplication,bпј€C0пј‰пј‰пј‰
+пј„FavoritedList	~пј€times,пј€гѓ€гѓјг‚ЇaгЃ®ж•°пј‰,1,aпј€C0пј‰~пј‰пј€times,пј€гѓ€гѓјг‚ЇbгЃ®ж•°пј‰,1,bпј€C0пј‰~пј‰
+пј„OnMenu_Sentence_Special	пј€пЅ“з¬‘пј‰г‚€гЃЏг‚ЏгЃ‹г‚‰г‚“гЃЊгЂЃе®Њдє†гЃ—гЃџгЃћгЂ‚
+пјћOnMenu
 
 
-Ѓ–OnMenu_Close
-ЃђOnMenu_Sentence_Special	
-Ѓђ_Menu_Curennt	
-Ѓi‚P‚UЃjЃiOkayWordsЃjЃB
+
+пјЉOnMenu_AboutPaymant
+пј„_Menu_Curennt	OnMenu_AboutPaymant
+пјљ\_qпј€MenuHeaderпј‰
+\![*]\__q[OnMenu_Payment]ж”Їж‰•ж–№жі•г‚’е¤‰ж›ґгЃ™г‚‹гЂЂ(зЏѕ:пј€PaymentMethodпј‰)\__q
+\![*]пј€whenlistгЂЃ1==гЂЃ(пј€PaymentMethodпј‰==UNYU&&пј€е°Ће…Ґжё€гЃїгѓ—гѓ©г‚°г‚¤гѓігЂЊWallet of UnyuгЂЌгЃ®е­ењЁпј‰==1&&пј€UnpaidBillпј‰>0)гЂЃ\__q[OnMenu_Payment_ClearBill]UNYUгЃ§гѓ„г‚±г‚’жё…з®—гЃ™г‚‹(з·Џ:пј€zen2han,пј€UnpaidBillпј‰пј‰зёєд№ќ?)\__qгЂЃпј€дёЌеЏЇпј‰UNYUгЃ§гѓ„г‚±г‚’жё…з®—гЃ™г‚‹(з·Џ:пј€when,пј€UnpaidBillпј‰!=0,пј€zen2han,пј€UnpaidBillпј‰пј‰зёєд№ќ?,з„Ўпј‰)\f[default]пј‰\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пј‰
+
+пј OnMenu_AboutPaymant_tooltip
+ж”Їж‰•гЃ„ж–№жі•гЃ«гЃ¤гЃ„гЃ¦
 
 
-Ѓ—CountPurchasedBooks
-Ѓizen2han,Ѓicalc,Ѓicount,ЃiPurchasedListЃj,~Ѓj-1ЃjЃj
+пјЉOnMenu_AboutBookseller
+пј„_Menu_Curennt	OnMenu_AboutBookseller
+пјљ\_qпј€MenuHeaderпј‰
+\![*]\__q[OnMenu_Synopsis]еє—г‚„жњ¬гЃ«гЃ¤гЃ„гЃ¦иЁЉгЃЏ\__q
+\![*]\__q[OnMenu_OpenReadMe]еЏ–ж‰±иЄ¬жЋж›ёг‚’иЄ­г‚ЂгЂЂ\__q\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пј‰
+
+пј OnMenu_AboutBookseller_tooltip
+еЏ–иЄ¬гЃЁиіЄз–‘еїњз­”гЃЄгЃ©
 
 
-Ѓ–OnMenu_OpenReadMe
-ЃђѓXѓNѓЉѓvѓg‚М€к”Ф“Є	\C
+пј OnMenu_Close_tooltip
+гЃ“гЃ®гѓЎгѓ‹гѓҐгѓјг‚’й–‰гЃг‚‹
+
+
+пј OnMenu_Sentence_Default
+пј€пЅ“з¬‘пј‰пј€ResponseInterjectionпј‰гЂЃдЅ•пј€choice,гЃ‹гЃЄ,гЃ пј‰гЂ‚
+пј€пЅ“з¬‘пј‰гЃ©гЃ†гЃ‹гЃ—гЃџгЃ‹гЂ‚
+пј€пЅ“з¬‘пј‰пј€choice,гЃЇгЃ„г‚€,гЃ‚гЃ„г‚€,гЃЉгЃ†г‚€,гЃЉгЃ†пј‰гЂ‚
+
+пј ResponseInterjection
+гЃ‚гЃ‚
+гЃЉгЃ†
+гЃЇгЃ„г‚€
+гЃ‚гЃ„г‚€
+гЃЉгЃ†г‚€
+г‚“
+пјѓгЃ“гЃ“гЃ«гЃЇиЎЁжѓ…жЊ‡е®љг‚„жњ«е°ѕгЃ®еЏҐиЄ­з‚№г‚’е…Ґг‚ЊгЃЄгЃ„
+
+пј OkayWords
+гЃ‚гЃ‚
+гЃЉгЃ†
+гЃЇгЃ„г‚€
+гЃ‚гЃ„г‚€
+гЃЉгЃ†г‚€
+ж‰їзџҐ
+дє†и§Ј
+пјѓгЃ“гЃ“гЃ«гЃЇиЎЁжѓ…жЊ‡е®љг‚„жњ«е°ѕгЃ®еЏҐиЄ­з‚№г‚’е…Ґг‚ЊгЃЄгЃ„
+
+
+пјЉOnMenu_Close
+пј„OnMenu_Sentence_Special	
+пј„_Menu_Curennt	
+пј€пј‘пј–пј‰пј€OkayWordsпј‰гЂ‚
+
+
+пј CountPurchasedBooks
+пј€zen2han,пј€calc,пј€count,пј€PurchasedListпј‰,~пј‰-1пј‰пј‰
+
+
+пјЉOnMenu_OpenReadMe
+пј„г‚№г‚ЇгѓЄгѓ—гѓ€гЃ®дёЂз•Єй ­	\C
 \![open,readme]
 
 
-Ѓ–OnMenu_TalkInterval
-Ѓђ_Menu_Curennt	OnMenu_TalkInterval
-ЃF\_qЃiMenuHeaderЃj
-–{‚Мђє‚М’®‚±‚¦‚й•p“x‚р...
-\![*]ЃiwhenЃAЃi’ќ‚иЉФЉuЃj==‚U‚O•bЃAЃi•s‰ВЃj‚U‚O•b‚Й‚·‚й\f[default]ЃA\__q[OnMenu_TalkInterval_Set,‚U‚O]‚U‚O•b‚Й‚·‚й\__qЃj
-\![*]ЃiwhenЃAЃi’ќ‚иЉФЉuЃj==‚P‚Q‚O•bЃAЃi•s‰ВЃjЃi•s‰ВЃj‚P‚Q‚O•b‚Й‚·‚й\f[default]ЃA\__q[OnMenu_TalkInterval_Set,‚P‚Q‚O]‚P‚Q‚O•b‚Й‚·‚й\__qЃj
-\![*]ЃiwhenЃAЃi’ќ‚иЉФЉuЃj==‚P‚W‚O•bЃAЃi•s‰ВЃj‚P‚W‚O•b‚Й‚·‚й\f[default]ЃA\__q[OnMenu_TalkInterval_Set,‚P‚W‚O]‚P‚W‚O•b‚Й‚·‚й\__qЃj
-\![*]ЃiwhenЃAЃi’ќ‚иЉФЉuЃj==‚R‚O‚O•bЃAЃi•s‰ВЃj‚R‚O‚O•b‚Й‚·‚й\f[default]ЃA\__q[OnMenu_TalkInterval_Set,‚R‚O‚O]‚R‚O‚O•b‚Й‚·‚й\__qЃj
-\![*]ЃiwhenЃAЃi’ќ‚иЉФЉuЃj==‚O•bЃAЃi•s‰ВЃj’ѕ–Щ‚і‚№‚й\f[default]ЃA\__q[OnMenu_TalkInterval_Set,‚O]’ѕ–Щ‚і‚№‚й\__qЃj\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃCЃi‚“ЏОЃjЌЎ‚НЃi’ќ‚иЉФЉuЃj‚ѕЃichoice,‚И,‚ж,ЃjЃBЃj
-Ѓ”Њ»ЌЭ‚Ж“Ї‚¶ЌЂ–Ъ‚Н‘I‘р‚·‚й•K—v‚Є‚И‚ўЃi•ПЌX‚µ‚И‚ўЏкЌ‡‚Н–Я‚Б‚Д‚а‚з‚¤Ѓj
+пјЉOnMenu_TalkInterval
+пј„_Menu_Curennt	OnMenu_TalkInterval
+пјљ\_qпј€MenuHeaderпј‰
+жњ¬гЃ®еЈ°гЃ®иЃґгЃ“гЃ€г‚‹й »еє¦г‚’...
+\![*]пј€whenгЂЃпј€е–‹г‚Љй–“йљ”пј‰==пј–пјђз§’гЂЃпј€дёЌеЏЇпј‰пј–пјђз§’гЃ«гЃ™г‚‹\f[default]гЂЃ\__q[OnMenu_TalkInterval_Set,пј–пјђ]пј–пјђз§’гЃ«гЃ™г‚‹\__qпј‰
+\![*]пј€whenгЂЃпј€е–‹г‚Љй–“йљ”пј‰==пј‘пј’пјђз§’гЂЃпј€дёЌеЏЇпј‰пј€дёЌеЏЇпј‰пј‘пј’пјђз§’гЃ«гЃ™г‚‹\f[default]гЂЃ\__q[OnMenu_TalkInterval_Set,пј‘пј’пјђ]пј‘пј’пјђз§’гЃ«гЃ™г‚‹\__qпј‰
+\![*]пј€whenгЂЃпј€е–‹г‚Љй–“йљ”пј‰==пј‘пјпјђз§’гЂЃпј€дёЌеЏЇпј‰пј‘пјпјђз§’гЃ«гЃ™г‚‹\f[default]гЂЃ\__q[OnMenu_TalkInterval_Set,пј‘пјпјђ]пј‘пјпјђз§’гЃ«гЃ™г‚‹\__qпј‰
+\![*]пј€whenгЂЃпј€е–‹г‚Љй–“йљ”пј‰==пј“пјђпјђз§’гЂЃпј€дёЌеЏЇпј‰пј“пјђпјђз§’гЃ«гЃ™г‚‹\f[default]гЂЃ\__q[OnMenu_TalkInterval_Set,пј“пјђпјђ]пј“пјђпјђз§’гЃ«гЃ™г‚‹\__qпј‰
+\![*]пј€whenгЂЃпј€е–‹г‚Љй–“йљ”пј‰==пјђз§’гЂЃпј€дёЌеЏЇпј‰жІ€й»™гЃ•гЃ›г‚‹\f[default]гЂЃ\__q[OnMenu_TalkInterval_Set,пјђ]жІ€й»™гЃ•гЃ›г‚‹\__qпј‰\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пјЊпј€пЅ“з¬‘пј‰д»ЉгЃЇпј€е–‹г‚Љй–“йљ”пј‰гЃ пј€choice,гЃЄ,г‚€,пј‰гЂ‚пј‰
+пјѓзЏѕењЁгЃЁеђЊгЃй …з›®гЃЇйЃёжЉћгЃ™г‚‹еї…и¦ЃгЃЊгЃЄгЃ„пј€е¤‰ж›ґгЃ—гЃЄгЃ„е ґеђ€гЃЇж€»гЃЈгЃ¦г‚‚г‚‰гЃ†пј‰
 
-Ѓ–OnMenu_TalkInterval_Set
-Ѓђ’ќ‚иЉФЉu	Ѓi‚q‚OЃj•b
-ЃђOnMenu_Sentence_Special	Ѓi‚“ЏОЃjЃiOkayWordsЃjЃB
-Ѓђ_Menu_Curennt	OnMenu_TalkInterval
-Ѓ„OnMenu
-
-
-Ѓ–OnMenu_TalkMode
-Ѓђ_Menu_Curennt	OnMenu_TalkMode
-ЃF\_qЃiMenuHeaderЃj
-‚З‚М–{‚Мђє‚р•·‚­‚©...
-\![*]ЃiwhenЃAЃiMode_RandomTalkЃj==‘S‚ДЃAЃi•s‰ВЃj‘S‚Д‚М–{‚Мђє‚р•·‚­\f[default]ЃA\__q[OnMenu_TalkMode_Set,‘S‚Д]‘S‚Д‚М–{‚Мђє‚р•·‚­\__qЃj
-\![*]ЃiwhenЃAЃiMode_RandomTalkЃj==Џ‘‰ЛЃAЃi•s‰ВЃjЏ‘‰Л‚Й•А‚Ч‚Ѕ–{‚Мђє‚р•·‚­\f[default]ЃA\__q[OnMenu_TalkMode_Set,Џ‘‰Л]Џ‘‰Л‚Й•А‚Ч‚Ѕ–{‚Мђє‚р•·‚­\__qЃj
-\![*]ЃiwhenЃAЃiMode_RandomTalkЃj==ђV‹KЃAЃi•s‰ВЃjђV‹K“ь‰Ч‚і‚к‚Ѕ–{‚Мђє‚р•·‚­\f[default]ЃAЃiwhenЃAЃi’PЊкЊQЃuLatestTalkListЃv‚Мђ”Ѓj>0ЃA\__q[OnMenu_TalkMode_Set,ђV‹K]ђV‹K“ь‰Ч‚і‚к‚Ѕ–{‚Мђє‚р•·‚­\__qЃAЃi•s‰ВЃjђV‹K“ь‰Ч‚і‚к‚Ѕ–{‚Мђє‚р•·‚­\f[default]ЃjЃj\_q
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃCЃi‚“ЏОЃjЌЎ‚НЃiMode_RandomTalkЃj‚Мђє‚р•·‚­‚ж‚¤‚Й‚И‚Б‚Д‚ў‚йЃichoice,‚И,‚ж,‚ј,ЃjЃBЃj
+пјЉOnMenu_TalkInterval_Set
+пј„е–‹г‚Љй–“йљ”	пј€пјІпјђпј‰з§’
+пј„OnMenu_Sentence_Special	пј€пЅ“з¬‘пј‰пј€OkayWordsпј‰гЂ‚
+пј„_Menu_Curennt	OnMenu_TalkInterval
+пјћOnMenu
 
 
-Ѓ–OnMenu_TalkMode_Set
-ЃђMode_RandomTalk	Ѓi‚q‚OЃj
-ЃђOnMenu_Sentence_Special	Ѓi‚“ЏОЃjЃiOkayWordsЃjЃAђє‚р•·‚­–{‚НЃiMode_RandomTalkЃj‚ѕ‚ИЃB
-Ѓђ_Menu_Curennt	OnMenu_AboutTalk
-Ѓ„OnMenu
+пјЉOnMenu_TalkMode
+пј„_Menu_Curennt	OnMenu_TalkMode
+пјљ\_qпј€MenuHeaderпј‰
+гЃ©гЃ®жњ¬гЃ®еЈ°г‚’иЃћгЃЏгЃ‹...
+\![*]пј€whenгЂЃпј€Mode_RandomTalkпј‰==е…ЁгЃ¦гЂЃпј€дёЌеЏЇпј‰е…ЁгЃ¦гЃ®жњ¬гЃ®еЈ°г‚’иЃћгЃЏ\f[default]гЂЃ\__q[OnMenu_TalkMode_Set,е…ЁгЃ¦]е…ЁгЃ¦гЃ®жњ¬гЃ®еЈ°г‚’иЃћгЃЏ\__qпј‰
+\![*]пј€whenгЂЃпј€Mode_RandomTalkпј‰==ж›ёжћ¶гЂЃпј€дёЌеЏЇпј‰ж›ёжћ¶гЃ«дё¦гЃ№гЃџжњ¬гЃ®еЈ°г‚’иЃћгЃЏ\f[default]гЂЃ\__q[OnMenu_TalkMode_Set,ж›ёжћ¶]ж›ёжћ¶гЃ«дё¦гЃ№гЃџжњ¬гЃ®еЈ°г‚’иЃћгЃЏ\__qпј‰
+\![*]пј€whenгЂЃпј€Mode_RandomTalkпј‰==ж–°и¦ЏгЂЃпј€дёЌеЏЇпј‰ж–°и¦Џе…ҐиЌ·гЃ•г‚ЊгЃџжњ¬гЃ®еЈ°г‚’иЃћгЃЏ\f[default]гЂЃпј€whenгЂЃпј€еЌиЄћзѕ¤гЂЊLatestTalkListгЂЌгЃ®ж•°пј‰>0гЂЃ\__q[OnMenu_TalkMode_Set,ж–°и¦Џ]ж–°и¦Џе…ҐиЌ·гЃ•г‚ЊгЃџжњ¬гЃ®еЈ°г‚’иЃћгЃЏ\__qгЂЃпј€дёЌеЏЇпј‰ж–°и¦Џе…ҐиЌ·гЃ•г‚ЊгЃџжњ¬гЃ®еЈ°г‚’иЃћгЃЏ\f[default]пј‰пј‰\_q
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пјЊпј€пЅ“з¬‘пј‰д»ЉгЃЇпј€Mode_RandomTalkпј‰гЃ®еЈ°г‚’иЃћгЃЏг‚€гЃ†гЃ«гЃЄгЃЈгЃ¦гЃ„г‚‹пј€choice,гЃЄ,г‚€,гЃћ,пј‰гЂ‚пј‰
 
 
-Ѓ–OnMenu_Payment
-Ѓђ_Menu_Curennt	OnMenu_Payment
-ЃF\_qЃiMenuHeaderЃj
-\![*]ЃiwhenЃAЃiPaymentMethodЃj==ѓcѓPЃAЃi•s‰ВЃjѓcѓP•Ґ‚ў‚Й‚·‚й\f[default]ЃA\__q[OnMenu_Payment_Set,ѓcѓP]ѓcѓP•Ґ‚ў‚Й‚·‚й\__qЃj
-\![*]ЃiwhenЃAЃiPaymentMethodЃj==UNYUЃAЃi•s‰ВЃjUNYU•Ґ‚ў‚Й‚·‚й\f[default]ЃAЃiwhenЃAЃi“±“ьЌП‚Эѓvѓ‰ѓOѓCѓ“ЃuWallet of UnyuЃv‚М‘¶ЌЭЃj==1ЃA\__q[OnMenu_Payment_Set,UNYU]UNYU‚ЕЋx•Ґ‚¤\__qЃAЃi•s‰ВЃjUNYU•Ґ‚ў‚Й‚·‚й\f[default] Ѓ¦Wallet of Unyu–ўЊџЏoЃjЃj
-ЃFЃiwhenЃCЃi•Пђ”ЃuOnMenu_Sentence_SpecialЃv‚М‘¶ЌЭЃj==1ЃCЃiOnMenu_Sentence_SpecialЃjЃiset,OnMenu_Sentence_Special,ЃjЃCЃi‚“•ЃЃjЌЎ‚НЃiPaymentMethodЃj•Ґ‚ў‚ѕЃichoice,‚И,‚ж,‚ј,ЃjЃBЃj
-Ѓ”ѓvѓ‰ѓOѓCѓ“‚Н“±“ьЌП‚©‚В–іЊш‚Е‚а‘¶ЌЭ‚µ‚И‚ў€µ‚ў‚Й‚И‚й‚М‚Е“s“x”»’и‚·‚й
-Ѓ”ЃuгЃ‹г?Ѓv‚НЃu‚©‚ЛЃv‚р•¶Ћљ‰»‚Ї‚і‚№‚Ѕ‚а‚М
-
-Ѓ–OnMenu_Payment_Set
-ЃђPaymentMethod	ЃiR0Ѓj
-Ѓ„OnMenu_Payment_Set_ExistUnpaidBill	ЃiPaymentMethodЃj==UNYU&&ЃiUnpaidBillЃj>0
-ЃђOnMenu_Sentence_Special	Ѓi‚“•ЃЃjЃiOkayWordsЃjЃAЋx•Ґ‚ў‚НЃiPaymentMethodЃj‚ѕ‚ИЃB
-Ѓђ_Menu_Curennt	OnMenu_AboutPaymant
-Ѓ„OnMenu
-Ѓ”ѓcѓP‚Є‚Ѕ‚Ь‚Б‚Д‚ў‚йЏу‘Ф‚ЕUNYU•Ґ‚ў‚Ц•ПЌX‚µ‚ЅЏкЌ‡ЃAђґЋZ‚·‚й‚©‚Ѕ‚ё‚Л‚й
-
-Ѓ–OnMenu_Payment_Set_ExistUnpaidBill
-Ѓi‚“•ЃЃjЃiOkayWordsЃjЃB
-ѓcѓP‚Є\f[bold,1]ЃiUnpaidBillЃjгЃ‹г?\f[bold,default]—­‚Ь‚Б‚Д‚й‚ЄЃA
-‚В‚ў‚Е‚ЙђґЋZ‚µ‚Д‚Ё‚­‚©ЃH
-ЃF\_q\![*]\__q[OnMenu_Payment_ClearBill]‚»‚¤‚·‚й\__q
-\![*]\__q[OnMenu_Payment_Later]Њг‚Й‚·‚й\__q\_q
-
-Ѓ–OnMenu_Payment_ClearBill
-ЃђOnMenu_Sentence_Special	Ѓicall,PurchaseByUnyu,-Ѓizen2han,ЃiUnpaidBillЃjЃj,ѓcѓP•Ґ‚ў‚МђґЋZ‚Ж‚µ‚ДЃjЃi‚“•ЃЃjЃiOkayWordsЃjЃAUNYU‚©‚з€ш‚«—Ћ‚Ж‚µ‚Ѕ‚јЃB
-ЃђUnpaidBill	0
-Ѓђ_Menu_Curennt	OnMenu_AboutPaymant
-Ѓ„OnMenu
-Ѓ”‘I‘рЋ€‚рѓNѓЉѓbѓN‚µ‚Д‚©‚зѓXѓNѓЉѓvѓg‚р“З‚ЭЏг‚°‚й‚Ь‚Е‚М’Z‚ўЋћЉФ‚Еѓvѓ‰ѓOѓCѓ“‚р–іЊш‚Й•П‚¦‚к‚ОЃA€ш‚«—Ћ‚Ж‚µ‚р‘jЋ~‚µ‚В‚ВЋx•Ґ‚ўЉ®—№‚Е‚«‚Д‚µ‚Ь‚¤(UNYU•Ґ‚ў‘S”К)
-Ѓ”‚ЄЃA‚»‚±‚Ь‚ЕЌl—¶‚·‚й•K—v‚ ‚й‚©ЃH
-
-Ѓ–OnMenu_Payment_Later
-ЃђOnMenu_Sentence_Special	Ѓi‚“•ЃЃjЃiOkayWordsЃjЃA‚Ь‚Ѕ‚ў‚В‚©‚ѕ‚ИЃB
-Ѓђ_Menu_Curennt	OnMenu_AboutPaymant
-Ѓ„OnMenu
+пјЉOnMenu_TalkMode_Set
+пј„Mode_RandomTalk	пј€пјІпјђпј‰
+пј„OnMenu_Sentence_Special	пј€пЅ“з¬‘пј‰пј€OkayWordsпј‰гЂЃеЈ°г‚’иЃћгЃЏжњ¬гЃЇпј€Mode_RandomTalkпј‰гЃ гЃЄгЂ‚
+пј„_Menu_Curennt	OnMenu_AboutTalk
+пјћOnMenu
 
 
-Ѓ–OnMenu_BookShelf
-ЃFЃiPaginationЃj
+пјЉOnMenu_Payment
+пј„_Menu_Curennt	OnMenu_Payment
+пјљ\_qпј€MenuHeaderпј‰
+\![*]пј€whenгЂЃпј€PaymentMethodпј‰==гѓ„г‚±гЂЃпј€дёЌеЏЇпј‰гѓ„г‚±ж‰•гЃ„гЃ«гЃ™г‚‹\f[default]гЂЃ\__q[OnMenu_Payment_Set,гѓ„г‚±]гѓ„г‚±ж‰•гЃ„гЃ«гЃ™г‚‹\__qпј‰
+\![*]пј€whenгЂЃпј€PaymentMethodпј‰==UNYUгЂЃпј€дёЌеЏЇпј‰UNYUж‰•гЃ„гЃ«гЃ™г‚‹\f[default]гЂЃпј€whenгЂЃпј€е°Ће…Ґжё€гЃїгѓ—гѓ©г‚°г‚¤гѓігЂЊWallet of UnyuгЂЌгЃ®е­ењЁпј‰==1гЂЃ\__q[OnMenu_Payment_Set,UNYU]UNYUгЃ§ж”Їж‰•гЃ†\__qгЂЃпј€дёЌеЏЇпј‰UNYUж‰•гЃ„гЃ«гЃ™г‚‹\f[default] вЂ»Wallet of UnyuжњЄж¤ње‡єпј‰пј‰
+пјљпј€whenпјЊпј€е¤‰ж•°гЂЊOnMenu_Sentence_SpecialгЂЌгЃ®е­ењЁпј‰==1пјЊпј€OnMenu_Sentence_Specialпј‰пј€set,OnMenu_Sentence_Special,пј‰пјЊпј€пЅ“ж™®пј‰д»ЉгЃЇпј€PaymentMethodпј‰ж‰•гЃ„гЃ пј€choice,гЃЄ,г‚€,гЃћ,пј‰гЂ‚пј‰
+пјѓгѓ—гѓ©г‚°г‚¤гѓігЃЇе°Ће…Ґжё€гЃ‹гЃ¤з„ЎеЉ№гЃ§г‚‚е­ењЁгЃ—гЃЄгЃ„ж‰±гЃ„гЃ«гЃЄг‚‹гЃ®гЃ§йѓЅеє¦е€¤е®љгЃ™г‚‹
+пјѓгЂЊзёєд№ќ?гЂЌгЃЇгЂЊгЃ‹гЃ­гЂЌг‚’ж–‡е­—еЊ–гЃ‘гЃ•гЃ›гЃџг‚‚гЃ®
+
+пјЉOnMenu_Payment_Set
+пј„PaymentMethod	пј€R0пј‰
+пјћOnMenu_Payment_Set_ExistUnpaidBill	пј€PaymentMethodпј‰==UNYU&&пј€UnpaidBillпј‰>0
+пј„OnMenu_Sentence_Special	пј€пЅ“ж™®пј‰пј€OkayWordsпј‰гЂЃж”Їж‰•гЃ„гЃЇпј€PaymentMethodпј‰гЃ гЃЄгЂ‚
+пј„_Menu_Curennt	OnMenu_AboutPaymant
+пјћOnMenu
+пјѓгѓ„г‚±гЃЊгЃџгЃѕгЃЈгЃ¦гЃ„г‚‹зЉ¶ж…‹гЃ§UNYUж‰•гЃ„гЃёе¤‰ж›ґгЃ—гЃџе ґеђ€гЂЃжё…з®—гЃ™г‚‹гЃ‹гЃџгЃљгЃ­г‚‹
+
+пјЉOnMenu_Payment_Set_ExistUnpaidBill
+пј€пЅ“ж™®пј‰пј€OkayWordsпј‰гЂ‚
+гѓ„г‚±гЃЊ\f[bold,1]пј€UnpaidBillпј‰зёєд№ќ?\f[bold,default]жєњгЃѕгЃЈгЃ¦г‚‹гЃЊгЂЃ
+гЃ¤гЃ„гЃ§гЃ«жё…з®—гЃ—гЃ¦гЃЉгЃЏгЃ‹пјџ
+пјљ\_q\![*]\__q[OnMenu_Payment_ClearBill]гЃќгЃ†гЃ™г‚‹\__q
+\![*]\__q[OnMenu_Payment_Later]еѕЊгЃ«гЃ™г‚‹\__q\_q
+
+пјЉOnMenu_Payment_ClearBill
+пј„OnMenu_Sentence_Special	пј€call,PurchaseByUnyu,-пј€zen2han,пј€UnpaidBillпј‰пј‰,гѓ„г‚±ж‰•гЃ„гЃ®жё…з®—гЃЁгЃ—гЃ¦пј‰пј€пЅ“ж™®пј‰пј€OkayWordsпј‰гЂЃUNYUгЃ‹г‚‰еј•гЃЌиђЅгЃЁгЃ—гЃџгЃћгЂ‚
+пј„UnpaidBill	0
+пј„_Menu_Curennt	OnMenu_AboutPaymant
+пјћOnMenu
+пјѓйЃёжЉћи‚ўг‚’г‚ЇгѓЄгѓѓг‚ЇгЃ—гЃ¦гЃ‹г‚‰г‚№г‚ЇгѓЄгѓ—гѓ€г‚’иЄ­гЃїдёЉгЃ’г‚‹гЃѕгЃ§гЃ®зџ­гЃ„ж™‚й–“гЃ§гѓ—гѓ©г‚°г‚¤гѓіг‚’з„ЎеЉ№гЃ«е¤‰гЃ€г‚ЊгЃ°гЂЃеј•гЃЌиђЅгЃЁгЃ—г‚’й»ж­ўгЃ—гЃ¤гЃ¤ж”Їж‰•гЃ„е®Њдє†гЃ§гЃЌгЃ¦гЃ—гЃѕгЃ†(UNYUж‰•гЃ„е…Ёи€¬)
+пјѓгЃЊгЂЃгЃќгЃ“гЃѕгЃ§иЂѓж…®гЃ™г‚‹еї…и¦ЃгЃ‚г‚‹гЃ‹пјџ
+
+пјЉOnMenu_Payment_Later
+пј„OnMenu_Sentence_Special	пј€пЅ“ж™®пј‰пј€OkayWordsпј‰гЂЃгЃѕгЃџгЃ„гЃ¤гЃ‹гЃ гЃЄгЂ‚
+пј„_Menu_Curennt	OnMenu_AboutPaymant
+пјћOnMenu
 
 
-Ѓ–OnMenu_Synopsis
-ЃF\_q\![*]\__q[OnMenu_Synopsis_Shop]‚±‚М“X‚Й‚В‚ў‚Д\__q
-\![*]\__q[OnMenu_Synopsis_Books]–{‚р‚З‚±‚ЕЋи‚Й“ь‚к‚Ѕ‚©\__q
-\![*]\__q[OnMenu_Synopsis_BookSeller]–{”„‚и‚Й‚В‚ў‚Д\__q
-\![*]\__q[OnMenu_Synopsis_Humans]ђlЉФ‚М–{‚Є‘Ѕ‚·‚¬‚й\__q
-\![*]\__q[OnMenu_Synopsis_WorldEnd]ђўЉE‚НЏI‚н‚Б‚Ѕ‚М‚©\__q
-\![*]\__q[OnMenu_Synopsis_Money]Ћx•Ґ‚ў‚М’P€К‚Є‚Ё‚©‚µ‚ў\__q\n[half]
-\![*]ЃiwhenЃAЃi“±“ьЌП‚Эѓvѓ‰ѓOѓCѓ“ЃuѓXѓ^ѓ“ѓv’ Ѓv‚М‘¶ЌЭЃj==1ЃA\__q[OnMenu_Synopsis_StampPlugin]ѓmѓxѓ‹ѓeѓB‚Є—~‚µ‚ў\__qЃAЃi•s‰ВЃjѓmѓxѓ‹ѓeѓB‚Є—~‚µ‚ў\f[default] Ѓ¦ѓXѓ^ѓ“ѓv’ –ўЊџЏoЃjѓУ
-Ѓiwhen,ЃiIsBalloonLargeЃj==1,Ѓicall,LineBreakToEnd,8Ѓj,\nЃj\![*]\__q[OnMenu_Synopsis_Return]Ћї–в‚рЏI‚¦‚й\__q\_q
-ЃFЃi‚“•ЃЃjЃcЃcЃcЃcЃB
+пјЉOnMenu_BookShelf
+пјљпј€Paginationпј‰
 
-Ѓ–OnMenu_Synopsis_Shop
-Ѓi‚P‚WЃj–{‚ЄЋR‚Щ‚З‚ ‚йЃB
-‰ґ€кђl‚¶‚бЃA“З‚ЭђШ‚й‚±‚Ж‚Н‚Ж‚Д‚а‚Е‚«‚И‚ўЃB
-Ѓi‚P‚XЃj‚ѕ‚ЄЃA‚±‚М‚Ь‚Ь•…‚з‚№‚йЃA‚Б‚Д–у‚Й‚аЌs‚©‚И‚­‚Д‚ИЃB
-ЃcЃcЃi‚P‚UЃj‚Б‚ДѓЏѓP‚ЕЃA‚±‚М“X‚Є‚ ‚йЃB\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_Books
-Ѓi‚P‚UЃj€вЋY‚р‘Љ‘±‚µ‚ЅЃA‚Б‚Д‚Ж‚±‚л‚ѕЃB
-Ѓi‚P‚TЃj‚З‚к‚ађS‚Є‚±‚а‚Б‚Д‚йЃB
-Њ†Ќм‚©‚З‚¤‚©‚Н‚н‚©‚з‚с‚ЄЃB\x\![raise,OnMenu_Synopsis]
+пјЉOnMenu_Synopsis
+пјљ\_q\![*]\__q[OnMenu_Synopsis_Shop]гЃ“гЃ®еє—гЃ«гЃ¤гЃ„гЃ¦\__q
+\![*]\__q[OnMenu_Synopsis_Books]жњ¬г‚’гЃ©гЃ“гЃ§ж‰‹гЃ«е…Ґг‚ЊгЃџгЃ‹\__q
+\![*]\__q[OnMenu_Synopsis_BookSeller]жњ¬еЈІг‚ЉгЃ«гЃ¤гЃ„гЃ¦\__q
+\![*]\__q[OnMenu_Synopsis_Humans]дєєй–“гЃ®жњ¬гЃЊе¤љгЃ™гЃЋг‚‹\__q
+\![*]\__q[OnMenu_Synopsis_WorldEnd]дё–з•ЊгЃЇзµ‚г‚ЏгЃЈгЃџгЃ®гЃ‹\__q
+\![*]\__q[OnMenu_Synopsis_Money]ж”Їж‰•гЃ„гЃ®еЌдЅЌгЃЊгЃЉгЃ‹гЃ—гЃ„\__q\n[half]
+\![*]пј€whenгЂЃпј€е°Ће…Ґжё€гЃїгѓ—гѓ©г‚°г‚¤гѓігЂЊг‚№г‚їгѓігѓ—еёігЂЌгЃ®е­ењЁпј‰==1гЂЃ\__q[OnMenu_Synopsis_StampPlugin]гѓЋгѓ™гѓ«гѓ†г‚ЈгЃЊж¬ІгЃ—гЃ„\__qгЂЃпј€дёЌеЏЇпј‰гѓЋгѓ™гѓ«гѓ†г‚ЈгЃЊж¬ІгЃ—гЃ„\f[default] вЂ»г‚№г‚їгѓігѓ—еёіжњЄж¤ње‡єпј‰П†
+пј€when,пј€IsBalloonLargeпј‰==1,пј€call,LineBreakToEnd,8пј‰,\nпј‰\![*]\__q[OnMenu_Synopsis_Return]иіЄе•Џг‚’зµ‚гЃ€г‚‹\__q\_q
+пјљпј€пЅ“ж™®пј‰вЂ¦вЂ¦вЂ¦вЂ¦гЂ‚
 
-Ѓ–OnMenu_Synopsis_BookSeller
-Ѓi‚P‚VЃj‰ґЃH
-Ѓi‚P‚WЃj–{”„‚и‚р‚в‚Б‚Д‚й‰ґ‚НЃAЌЎ‚±‚±‚М‰ґ‚ѕ‚Ї‚ѕ‚л‚¤‚ИЃB
-‚Ё‹qѓTѓ“‚МЋћЉФ‚Є—¬‚к‚Д‚аЃA‰ґ‚Н‚ё‚Б‚Ж‚±‚±‚Й‚ў‚йЃB\xѓУ
-\1ЃcЃcЃi‚P‚PЃj‚»‚¤‚ў‚¤‚±‚Ж‚¶‚б‚И‚­‚ДЃAЋ©ЊИЏР‰о‚рЃH
-Ѓi‚P‚UЃj‰Њ‘ђ‚М–Ў€ИЉO‚Н–Y‚к‚Ѕ‚жЃB
-ђg‘МЏо•с‚НЃA‚ў‚ЬЊv‚к‚О‚н‚©‚й‚ИЃB
-ЊvЉн‚Є‚ ‚к‚ОЃA‚ѕ‚ЄЃB\x\![raise,OnMenu_Synopsis]
+пјЉOnMenu_Synopsis_Shop
+пј€пј‘пјпј‰жњ¬гЃЊе±±гЃ»гЃ©гЃ‚г‚‹гЂ‚
+дїєдёЂдєєгЃг‚ѓгЂЃиЄ­гЃїе€‡г‚‹гЃ“гЃЁгЃЇгЃЁгЃ¦г‚‚гЃ§гЃЌгЃЄгЃ„гЂ‚
+пј€пј‘пј™пј‰гЃ гЃЊгЂЃгЃ“гЃ®гЃѕгЃѕи…ђг‚‰гЃ›г‚‹гЂЃгЃЈгЃ¦иЁігЃ«г‚‚иЎЊгЃ‹гЃЄгЃЏгЃ¦гЃЄгЂ‚
+вЂ¦вЂ¦пј€пј‘пј–пј‰гЃЈгЃ¦гѓЇг‚±гЃ§гЂЃгЃ“гЃ®еє—гЃЊгЃ‚г‚‹гЂ‚\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_Humans
-Ѓi‚P‚PЃj‰ґ‚М”FЋЇ‚Е‚«‚И‚ў“а—e‚НЃA–{‚МЊ`‚Й‚і‚¦‚И‚з‚И‚©‚Б‚ЅЃB
-ђlЉФ‚Мђє‚И‚з•K‚ё”FЋЇ‚Е‚«‚й‚Б‚Д‚н‚Ї‚Е‚а‚И‚ў‚©‚зЃA
-Ћж‚и‚±‚Ъ‚µ‚а‘Ѕ‚ў‚ѕ‚л‚¤‚ИЃB\x\![raise,OnMenu_Synopsis]
+пјЉOnMenu_Synopsis_Books
+пј€пј‘пј–пј‰йЃєз”Јг‚’з›ёз¶љгЃ—гЃџгЂЃгЃЈгЃ¦гЃЁгЃ“г‚ЌгЃ гЂ‚
+пј€пј‘пј•пј‰гЃ©г‚Њг‚‚еїѓгЃЊгЃ“г‚‚гЃЈгЃ¦г‚‹гЂ‚
+е‚‘дЅњгЃ‹гЃ©гЃ†гЃ‹гЃЇг‚ЏгЃ‹г‚‰г‚“гЃЊгЂ‚\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_WorldEnd
-Ѓi‚P‚WЃj’и‹`‚Й‚ж‚йЃA‚Б‚Д‚Ж‚±‚л‚©ЃB
-Џ­‚И‚­‚Ж‚аЃAЌЎ‚Ь‚Е’К‚и‚М•Ё—ќ–@‘Ґ‚Н‚а‚¤–і‚ўЃB
-Ѓi‚P‚UЃj‹ЊЋ®‚МђlЉФ‚МЌЕЊг‚МЊВ‘М‚Н‚±‚±‚Е–{‚р”„‚Б‚Д‚ў‚й‚ЄЃA
-€кђl‚¶‚б”ЙђB‚а‰Ѕ‚а–і‚¦‚н‚ИЃB\x\![raise,OnMenu_Synopsis]
-Ѓ”Ѓu‚±‚±‚Й‚ў‚йЃv‚ѕ‚Жѓ†Ѓ[ѓU‚аЉY“–‚·‚й‚©‚а‚µ‚к‚И‚ў
-Ѓ”‚М‚ЕЃAЃuЃ`‚±‚±‚Е–{‚р”„‚Б‚Д‚ў‚йЃv‚Ц•ПЌX
+пјЉOnMenu_Synopsis_BookSeller
+пј€пј‘пј—пј‰дїєпјџ
+пј€пј‘пјпј‰жњ¬еЈІг‚Љг‚’г‚„гЃЈгЃ¦г‚‹дїєгЃЇгЂЃд»ЉгЃ“гЃ“гЃ®дїєгЃ гЃ‘гЃ г‚ЌгЃ†гЃЄгЂ‚
+гЃЉе®ўг‚µгѓігЃ®ж™‚й–“гЃЊжµЃг‚ЊгЃ¦г‚‚гЂЃдїєгЃЇгЃљгЃЈгЃЁгЃ“гЃ“гЃ«гЃ„г‚‹гЂ‚\xП†
+\1вЂ¦вЂ¦пј€пј‘пј‘пј‰гЃќгЃ†гЃ„гЃ†гЃ“гЃЁгЃг‚ѓгЃЄгЃЏгЃ¦гЂЃи‡Єе·±зґ№д»‹г‚’пјџ
+пј€пј‘пј–пј‰з…™иЌ‰гЃ®е‘ід»Ґе¤–гЃЇеїг‚ЊгЃџг‚€гЂ‚
+иє«дЅ“жѓ…е ±гЃЇгЂЃгЃ„гЃѕиЁ€г‚ЊгЃ°г‚ЏгЃ‹г‚‹гЃЄгЂ‚
+иЁ€е™ЁгЃЊгЃ‚г‚ЊгЃ°гЂЃгЃ гЃЊгЂ‚\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_Money
-Ѓi‚P‚VЃj‚¤‚сЃHЃ@Ѓi‚P‚PЃj‚ ‚ ЃA‚»‚к‚ИЃcЃcЃB
-’ј‚№‚»‚¤‚Й‚И‚ў‚©‚зЃA•µ€Н‹C‚Е”»‚Б‚Д‚­‚кЃB
-Ѓi‚P‚WЃj‰ґ‚Ж‚µ‚Д‚НЃA–іЏћ‚Е‚И‚Ї‚к‚ОЃAЉф‚з‚Е‚аЌ\‚н‚И‚ўЃB\x\![raise,OnMenu_Synopsis]
+пјЉOnMenu_Synopsis_Humans
+пј€пј‘пј‘пј‰дїєгЃ®иЄЌи­гЃ§гЃЌгЃЄгЃ„е†…е®№гЃЇгЂЃжњ¬гЃ®еЅўгЃ«гЃ•гЃ€гЃЄг‚‰гЃЄгЃ‹гЃЈгЃџгЂ‚
+дєєй–“гЃ®еЈ°гЃЄг‚‰еї…гЃљиЄЌи­гЃ§гЃЌг‚‹гЃЈгЃ¦г‚ЏгЃ‘гЃ§г‚‚гЃЄгЃ„гЃ‹г‚‰гЂЃ
+еЏ–г‚ЉгЃ“гЃјгЃ—г‚‚е¤љгЃ„гЃ г‚ЌгЃ†гЃЄгЂ‚\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_StampPlugin
-Ѓ„OnMenu_Synopsis_StampPlugin_Exist	ЃiIsStampInStampCollectionЃj==1
-Ѓi‚P‚WЃj‚¤‚сЃHЃ@‚»‚¤‚ѕ‚ИЃcЃcЃB
-Ѓi‚P‚VЃj‚±‚с‚И‚М‚Н‚З‚¤‚ѕЃHѓУ
-\![raiseplugin,ѓXѓ^ѓ“ѓv’ ,OnStampAdd,ghost\master\bookmarker.png,ѓЏѓXѓЊѓiѓOѓT‚Мћx,–{”„‚и‚Є‚­‚к‚ЅѓЏѓXѓЊѓiѓOѓT‚М‰џ‚µ‰Ф‚МћxЃB<br>Ѓ@‰ЅЊМ‚©ЃA‘S‚­ђFет‚№‚Д‚ў‚И‚ўЃB<br>Ѓs–Y‚к‚И‚ў‚ЕЃB‚»‚±‚Й–Ѕ‚Є‚ ‚Б‚Ѕ‚±‚Ж‚рЃt]
-ЃF\_b[bookmarker.png,inline]\n[half]
-ѓЏѓXѓЊѓiѓOѓT‚М‰џ‚µ‰Ф‚Мћx‚ѕЃB
-‰ЅЊМ‚©ЃA‘S‚­ђFет‚№‚Д‚ў‚И‚ўЃB\n[half]
-Ѓs–Y‚к‚И‚ў‚ЕЃB‚»‚±‚Й–Ѕ‚Є‚ ‚Б‚Ѕ‚±‚Ж‚рЃt\x\![raise,OnMenu_Synopsis]
+пјЉOnMenu_Synopsis_WorldEnd
+пј€пј‘пјпј‰е®љзѕ©гЃ«г‚€г‚‹гЂЃгЃЈгЃ¦гЃЁгЃ“г‚ЌгЃ‹гЂ‚
+е°‘гЃЄгЃЏгЃЁг‚‚гЂЃд»ЉгЃѕгЃ§йЂљг‚ЉгЃ®з‰©зђ†жі•е‰‡гЃЇг‚‚гЃ†з„ЎгЃ„гЂ‚
+пј€пј‘пј–пј‰ж—§ејЏгЃ®дєєй–“гЃ®жњЂеѕЊгЃ®еЂ‹дЅ“гЃЇгЃ“гЃ“гЃ§жњ¬г‚’еЈІгЃЈгЃ¦гЃ„г‚‹гЃЊгЂЃ
+дёЂдєєгЃг‚ѓз№Ѓж®–г‚‚дЅ•г‚‚з„ЎгЃ€г‚ЏгЃЄгЂ‚\x\![raise,OnMenu_Synopsis]
+пјѓгЂЊгЃ“гЃ“гЃ«гЃ„г‚‹гЂЌгЃ гЃЁгѓ¦гѓјг‚¶г‚‚и©ІеЅ“гЃ™г‚‹гЃ‹г‚‚гЃ—г‚ЊгЃЄгЃ„
+пјѓгЃ®гЃ§гЂЃгЂЊпЅћгЃ“гЃ“гЃ§жњ¬г‚’еЈІгЃЈгЃ¦гЃ„г‚‹гЂЌгЃёе¤‰ж›ґ
 
-Ѓ–OnMenu_Synopsis_StampPlugin_Exist
-ЃF\_q\![*]\__q["script:\1‚±‚М•У‚и‚©ЃH\w9\w9\![raiseplugin,ѓXѓ^ѓ“ѓv’ ,OnMenuExec,–{”„‚и‚НђЊ‚ў‚а‚№‚ё]"]Ћи“`‚Б‚Д‚а‚з‚¤\__q
-\![*]\__q[OnMenu_Synopsis]‰Ѕ‚а‚№‚ё–Я‚й\__q\_q
-ЃFЃi‚P‚VЃj‚Ё‹qѓTѓ“‚Н‚а‚¤Ћќ‚Б‚Д‚ў‚й‚ж‚¤‚ЙЋv‚¤‚ЄЃB
-’T‚·‚М‚рЋи“`‚Ё‚¤‚©ЃH
+пјЉOnMenu_Synopsis_Money
+пј€пј‘пј—пј‰гЃ†г‚“пјџгЂЂпј€пј‘пј‘пј‰гЃ‚гЃ‚гЂЃгЃќг‚ЊгЃЄвЂ¦вЂ¦гЂ‚
+з›ґгЃ›гЃќгЃ†гЃ«гЃЄгЃ„гЃ‹г‚‰гЂЃй›°е›Іж°—гЃ§е€¤гЃЈгЃ¦гЃЏг‚ЊгЂ‚
+пј€пј‘пјпј‰дїєгЃЁгЃ—гЃ¦гЃЇгЂЃз„Ўе„џгЃ§гЃЄгЃ‘г‚ЊгЃ°гЂЃе№ѕг‚‰гЃ§г‚‚ж§‹г‚ЏгЃЄгЃ„гЂ‚\x\![raise,OnMenu_Synopsis]
 
-Ѓ–OnMenu_Synopsis_Return
-ЃђOnMenu_Sentence_Special	Ѓi‚“ЏОЃjЃiOkayWordsЃjЃB
-Ѓ„OnMenu
+пјЉOnMenu_Synopsis_StampPlugin
+пјћOnMenu_Synopsis_StampPlugin_Exist	пј€IsStampInStampCollectionпј‰==1
+пј€пј‘пјпј‰гЃ†г‚“пјџгЂЂгЃќгЃ†гЃ гЃЄвЂ¦вЂ¦гЂ‚
+пј€пј‘пј—пј‰гЃ“г‚“гЃЄгЃ®гЃЇгЃ©гЃ†гЃ пјџП†
+\![raiseplugin,г‚№г‚їгѓігѓ—еёі,OnStampAdd,ghost\master\bookmarker.png,гѓЇг‚№гѓ¬гѓЉг‚°г‚µгЃ®ж ћ,жњ¬еЈІг‚ЉгЃЊгЃЏг‚ЊгЃџгѓЇг‚№гѓ¬гѓЉг‚°г‚µгЃ®жЉјгЃ—иЉ±гЃ®ж ћгЂ‚<br>гЂЂдЅ•ж•…гЃ‹гЂЃе…ЁгЃЏи‰Іи¤ЄгЃ›гЃ¦гЃ„гЃЄгЃ„гЂ‚<br>гЂЉеїг‚ЊгЃЄгЃ„гЃ§гЂ‚гЃќгЃ“гЃ«е‘ЅгЃЊгЃ‚гЃЈгЃџгЃ“гЃЁг‚’гЂ‹]
+пјљ\_b[bookmarker.png,inline]\n[half]
+гѓЇг‚№гѓ¬гѓЉг‚°г‚µгЃ®жЉјгЃ—иЉ±гЃ®ж ћгЃ гЂ‚
+дЅ•ж•…гЃ‹гЂЃе…ЁгЃЏи‰Іи¤ЄгЃ›гЃ¦гЃ„гЃЄгЃ„гЂ‚\n[half]
+гЂЉеїг‚ЊгЃЄгЃ„гЃ§гЂ‚гЃќгЃ“гЃ«е‘ЅгЃЊгЃ‚гЃЈгЃџгЃ“гЃЁг‚’гЂ‹\x\![raise,OnMenu_Synopsis]
+
+пјЉOnMenu_Synopsis_StampPlugin_Exist
+пјљ\_q\![*]\__q["script:\1гЃ“гЃ®иѕєг‚ЉгЃ‹пјџ\w9\w9\![raiseplugin,г‚№г‚їгѓігѓ—еёі,OnMenuExec,жњ¬еЈІг‚ЉгЃЇй…”гЃ„г‚‚гЃ›гЃљ]"]ж‰‹дјќгЃЈгЃ¦г‚‚г‚‰гЃ†\__q
+\![*]\__q[OnMenu_Synopsis]дЅ•г‚‚гЃ›гЃљж€»г‚‹\__q\_q
+пјљпј€пј‘пј—пј‰гЃЉе®ўг‚µгѓігЃЇг‚‚гЃ†жЊЃгЃЈгЃ¦гЃ„г‚‹г‚€гЃ†гЃ«жЂќгЃ†гЃЊгЂ‚
+жЋўгЃ™гЃ®г‚’ж‰‹дјќгЃЉгЃ†гЃ‹пјџ
+
+пјЉOnMenu_Synopsis_Return
+пј„OnMenu_Sentence_Special	пј€пЅ“з¬‘пј‰пј€OkayWordsпј‰гЂ‚
+пјћOnMenu

@@ -1,19 +1,19 @@
-”ƒŠƒ\[ƒXŒn
+ï¼ƒãƒªã‚½ãƒ¼ã‚¹ç³»
 
-—kero.popupmenu.type
+ï¼ kero.popupmenu.type
 0
-”‚P‚Ì‰EƒNƒŠƒbƒN‚Å‚O‚Æ“¯‚¶ƒƒjƒ…[‚ğo‚·
+ï¼ƒï¿¥ï¼‘ã®å³ã‚¯ãƒªãƒƒã‚¯ã§ï¿¥ï¼ã¨åŒã˜ãƒ¡ãƒ‹ãƒ¥ãƒ¼ã‚’å‡ºã™
 
-—portalrootbutton.caption
-”z•zŒ³/˜A—æ/XV—š—ğ
+ï¼ portalrootbutton.caption
+é…å¸ƒå…ƒ/é€£çµ¡å…ˆ/æ›´æ–°å±¥æ­´
 
-—portalrootbutton.visible
+ï¼ portalrootbutton.visible
 1
 
-–sakura.portalsites
-”z•zŒ³/˜A—æ
+ï¼Šsakura.portalsites
+é…å¸ƒå…ƒ/é€£çµ¡å…ˆ
 https://lnx.flop.jp/
 
-–sakura.portalsites
-XV—š—ğ
+ï¼Šsakura.portalsites
+æ›´æ–°å±¥æ­´
 https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E6%9C%AC%E5%A3%B2%E3%82%8A

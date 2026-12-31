@@ -1,112 +1,112 @@
-���N���ƏI��
+＃起動と終了
 
 
 
-���O��N�����Ɠ������n��ł͂Ȃ��i���[�U���j
-�����񂩂ǂ����̓��[�U�̕��͋C��\��Ŕ��f���Ă���
-���N��
-�i�����j�i�N���̈��A�P�j
-�i���΁j�i�N���̈��A�Q�j
+＃前回起動時と同じ時系列ではない（ユーザが）
+＃初回かどうかはユーザの雰囲気や表情で判断している
+＊起動
+（ｓ普）（起動の挨拶１）
+（ｓ笑）（起動の挨拶２）
 
-���N���̈��A�P
-�ichoice,�₠,�悤�j�A��������Ⴂ�B
-�ichoice,�₠,�悤�j�A�����Ă��ichoice,��,�ȁj�B
-�悤�����B
+＠起動の挨拶１
+（choice,やあ,よう）、いらっしゃい。
+（choice,やあ,よう）、生きてた（choice,か,な）。
+ようこそ。
 
-���N���̈��A�Q
-�܂���������H
-�܂����Ă���āA���肪�Ƃ��ȁB
-�X��{�̐������K�v�Ȃ�A�Ă�ł���ȁB
-���͑O��̂��q�T���̎����o���Ă��Ȃ����A\n�܂��A��낵���ȁB
-
-
-
-�����N�����鎞�͕ʂ̎��n��ɂȂ��Ă���i���[�U���j
-���I��
-�i���΁j���Ⴀ�ȁB\w9
-
-���I��
-�i���΁j�B�҂łȁB\w9
-
-���I��
-�i���΁j�˂�˂񂱂��A��������B\w9
-
-���I��
-�i���΁j���ɉ���͍���̂��q�T���̎����o���Ă��Ȃ����A
-�܂��A��낵���ȁB\w9
+＠起動の挨拶２
+また会ったか？
+また来てくれて、ありがとうな。
+店や本の説明が必要なら、呼んでくれな。
+俺は前回のお客サンの事を覚えていないが、\nまあ、よろしくな。
 
 
 
-������
-�i�P�W�j��c�c�A�i�P�V�j��������Ⴂ�B�E�`�̓X�͏��߂Ă��H
-�i�P�T�j�X��{�̐������K�v��������A
-�������Ȃ艽�Ȃ肵�ČĂ�ł���B
-�i�P�U�j����A�܂��A��낵���ȁB
+＃次起動する時は別の時系列になっている（ユーザが）
+＊終了
+（ｓ笑）じゃあな。\w9
+
+＊終了
+（ｓ笑）達者でな。\w9
+
+＊終了
+（ｓ笑）ねんねんころり、おころりよ。\w9
+
+＊終了
+（ｓ笑）次に会う俺は今回のお客サンの事を覚えていないが、
+まあ、よろしくな。\w9
 
 
-��OnFirstBoot
-��_tmp	�inop,�iEraseValues�j�j
-��_tmp	�inop,�iOnBalloonInfoGet�j�j
-\1\s[10]\0\s[0]\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\1\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\![set,sticky-window,0,1]�i����j
-���u��̉��v��̍��W�����P�ɍ��킳���Ă��܂��̂ŁA����̂݋����ړ����Ă���
 
-��OnBoot
-��_tmp	�inop,�iEraseValues�j�j
-��_tmp	�inop,�iOnBalloonInfoGet�j�j
-�i��̉��j�i�N���j
-
-��OnGhostChanged
-��_tmp	�inop,�iEraseValues�j�j
-��_tmp	�inop,�iOnBalloonInfoGet�j�j
-�i��̉��j�i���̃S�[�X�g������j
-
-�����̃S�[�X�g������
-���iR0�j����ύX
-���N��
-
-��OnSatoriLoad
-�����u���v�̏d�����	�L���A�N����
-���P��Q�u���v�̏d�����	�L���A�N����
-���P��Q�u�����v�̏d�����	���O�A�N����
-���P��Q�u���΁v�̏d�����	����
-���P��Q�u���{�v�̏d�����	���O�A�N����
-���P��Q�u�����v�̏d�����	���O�A�N����
-���f�t�H���g�T�[�t�F�X1	20
-���Q�����Ȃ��u���΁v���d�����L���ɂ���Ƃ���a��������
+＊初回
+（１８）ん……、（１７）いらっしゃい。ウチの店は初めてか？
+（１５）店や本の説明が必要だったら、
+俺をつつくなり何なりして呼んでくれ。
+（１６）じゃ、まあ、よろしくな。
 
 
-��OnClose
-��_tmp	�inop,�iEraseValues�j�j
-�i�I���j
+＊OnFirstBoot
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+\1\s[10]\0\s[0]\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\1\![move,--X=0,--Y=0,--time=0,--base=screen,--base-offset=right.bottom,--move-offset=right.bottom]\_w[10]\![set,sticky-window,0,1]（初回）
+＃「一体化」後の座標が￥１に合わさってしまうので、初回のみ強制移動しておく
 
-��OnGhostChanging
-��_tmp	�inop,�iEraseValues�j�j
-�i���̃S�[�X�g�֕ύX�j
+＊OnBoot
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+（一体化）（起動）
 
-�����̃S�[�X�g�֕ύX
-���iR0�j�֕ύX
-���I��
+＊OnGhostChanged
+＄_tmp	（nop,（EraseValues））
+＄_tmp	（nop,（OnBalloonInfoGet））
+（一体化）（他のゴーストから交代）
+
+＊他のゴーストから交代
+＞（R0）から変更
+＞起動
+
+＊OnSatoriLoad
+＄文「＊」の重複回避	有効、起動中
+＄単語群「＊」の重複回避	有効、起動中
+＄単語群「ｓ普」の重複回避	直前、起動中
+＄単語群「ｓ笑」の重複回避	無効
+＄単語群「ｓ怒」の重複回避	直前、起動中
+＄単語群「ｓ哀」の重複回避	直前、起動中
+＄デフォルトサーフェス1	20
+＃２個しかない「ｓ笑」を重複回避有効にするとやや違和感がある
 
 
-��EraseValues
-��CurrentBalloonCharWidth	
-��CurrentBalloonMaxHeight	
-��CurrentBalloonMaxLength	
-��CurrentBalloonMaxLines	
-��CurrentBalloonValidHeight	
-��CurrentBalloonValidLength	
-��CurrentBalloonValidLines	
-��CurrentBalloonValidWidth	
-��OnMenu_Sentence_Special	
-��RecentTalkNumber	~
-��_AvoidDuplicationTryCount	
-��_CurrentTalkNumber	
-��_Menu_Curennt	
-��_StampCollectionInfo	
-���X�N���v�g�̈�ԓ�	
-���I�����x��	
-���I��ԍ�	
-���I���h�c	
-��_tmp	�inop,�iPagination_EraseVar�j�j
-���u�X�N���v�g�̈�ԓ��v�͏����Ȃ��Ă�����ɓ��삵�Ă���C�����邪�A����Ă����K�v���Ȃ�
-��CurrentBalloonMax�`�`��3�͔p�~�ς�
+＊OnClose
+＄_tmp	（nop,（EraseValues））
+（終了）
+
+＊OnGhostChanging
+＄_tmp	（nop,（EraseValues））
+（他のゴーストへ変更）
+
+＊他のゴーストへ変更
+＞（R0）へ変更
+＞終了
+
+
+＊EraseValues
+＄CurrentBalloonCharWidth	
+＄CurrentBalloonMaxHeight	
+＄CurrentBalloonMaxLength	
+＄CurrentBalloonMaxLines	
+＄CurrentBalloonValidHeight	
+＄CurrentBalloonValidLength	
+＄CurrentBalloonValidLines	
+＄CurrentBalloonValidWidth	
+＄OnMenu_Sentence_Special	
+＄RecentTalkNumber	~
+＄_AvoidDuplicationTryCount	
+＄_CurrentTalkNumber	
+＄_Menu_Curennt	
+＄_StampCollectionInfo	
+＄スクリプトの一番頭	
+＄選択ラベル	
+＄選択番号	
+＄選択ＩＤ	
+＄_tmp	（nop,（Pagination_EraseVar））
+＃「スクリプトの一番頭」は消さなくても正常に動作している気がするが、取っておく必要もない
+＃CurrentBalloonMax～～の3つは廃止済み

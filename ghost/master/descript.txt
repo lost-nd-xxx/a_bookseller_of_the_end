@@ -1,13 +1,14 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,ghost
 
-name,–{”„‚è‚ÍŒ‚¢‚à‚¹‚¸
+name,æœ¬å£²ã‚Šã¯é…”ã„ã‚‚ã›ãš
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
 craftmanurl,https://lnx.flop.jp/
 
-sakura.name,İŒÉ
-kero.name,–{”„‚è
+sakura.name,åœ¨åº«
+kero.name,æœ¬å£²ã‚Š
 
 shiori,satori.dll
 icon,bookseller_icon.ico

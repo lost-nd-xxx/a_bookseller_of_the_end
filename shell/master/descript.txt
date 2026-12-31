@@ -1,6 +1,7 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 craftman,ruricho
-craftmanw,—Ú—’±
+craftmanw,ç‘ ç’ƒè¶
 craftmanurl,https://izayou.blog.shinobi.jp
 id,kuyurasusyoke
 name,master

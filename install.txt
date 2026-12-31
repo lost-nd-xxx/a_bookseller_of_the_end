@@ -1,5 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
 
-name,–{”„‚è‚ÍŒ‚¢‚à‚¹‚¸
+name,æœ¬å£²ã‚Šã¯é…”ã„ã‚‚ã›ãš
 directory,a_bookseller_of_the_end_gmqr5
