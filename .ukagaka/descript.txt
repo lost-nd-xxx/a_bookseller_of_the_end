@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,本売りは酔いもせず
+uuid,AJOtKgOXXNEyNecg+uz3Fw==
+sakura.name,在庫
+kero.name,本売り
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/a_bookseller_of_the_end/main/
+languages,Japanese
+tags,original

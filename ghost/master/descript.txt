@@ -13,4 +13,6 @@ kero.name,本売り
 shiori,satori.dll
 icon,bookseller_icon.ico
 
-homeurl,https://lnx.flop.jp/ukgk/ghost/a_bookseller_of_the_end/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/a_bookseller_of_the_end/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/a_bookseller_of_the_end/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/a_bookseller_of_the_end
